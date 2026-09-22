@@ -1,0 +1,41 @@
+# --- Model data: licensed GTAP databases and run outputs ---------------------
+# The GTAP Data Base licence does not permit redistribution. Never commit these.
+*.har
+*.prm
+*.sl4
+*.slc
+*.sli
+*.sol
+*.udc
+*.avc
+*.upd
+*.rsl
+*.seq
+*.cmf
+*.bot
+*.ds3
+*.ds4
+*.ds5
+aahist
+xxfltime.xxx
+
+# --- Results and internal work product --------------------------------------
+*.xlsx
+*.xls
+*.docx
+*.pdf
+scripts/reference_values.local.R
+*.local.R
+
+# Keep the data folder, but not what goes in it
+data/*
+!data/README.txt
+
+# --- R and editor clutter ---------------------------------------------------
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
+rsconnect/
