@@ -8,7 +8,7 @@
 ##  effective tariff rates, trade intensities).
 ##
 ##  Run with:  shiny::runApp("gtap-explorer")
-##  Point it at a folder of files, or upload them in the first tab.
+##  Point it at up to three folders of files in the first tab, one per database.
 ## ---------------------------------------------------------------------------
 
 library(shiny)
@@ -25,8 +25,6 @@ if (!requireNamespace("HARr", quietly = TRUE)) {
        "  install.packages('HARr')  # or\n",
        "  remotes::install_github('mivanic/HARr')")
 }
-
-options(shiny.maxRequestSize = 1024 * 1024^2)   # 1 GB uploads
 
 VALUE_NOTE <- "Values are in the units of the database itself: US$ million unless stated otherwise."
 
@@ -203,6 +201,60 @@ apply_filters <- function(df, roles, input, prefix) {
 }
 
 ## ---------------------------------------------------------------------------
+##  Databases
+## ---------------------------------------------------------------------------
+
+## The app holds up to three databases side by side, each one a folder of HAR
+## files. Database 1 is the working database that every analysis tab reads;
+## databases 2 and 3 are optional and exist so that one database can be held
+## against another - a different vintage, a different aggregation, or the
+## updated database a simulation wrote.
+DB_N <- 3L
+
+db_title <- function(k) paste("Database", k)
+
+## Where a database's parts sit in rv. Database 1 is unsuffixed, so every tab
+## written against rv$dat, rv$sets and rv$prm keeps reading the working one.
+db_key <- function(k, part) if (k == 1L) part else paste0(part, k)
+
+## Input and output ids are suffixed for all three, including the first.
+db_id <- function(k, what) paste0(what, k)
+
+## Folder to open a database from at startup, if the environment names one.
+db_env_dir <- function(k) {
+  Sys.getenv(if (k == 1L) "GTAP_DATA_DIR" else paste0("GTAP_DATA_DIR_", k),
+             unset = if (k == 1L) "data" else "")
+}
+
+## One folder panel. All three are identical apart from the wording, which is
+## the point: a database is a folder of HAR files, whichever slot it goes in.
+db_panel <- function(k) {
+  wellPanel(
+    h4(if (k == 1L) db_title(k) else paste0(db_title(k), " (optional)")),
+    p(class = "small-note",
+      if (k == 1L)
+        "The working database. Every analysis tab reads this one."
+      else
+        paste("A further folder, held alongside database 1 for comparison:",
+              "another vintage, another aggregation, or the updated database",
+              "a simulation wrote.")),
+    textInput(db_id(k, "dir"), "Folder containing the HAR files",
+              value = db_env_dir(k), width = "100%"),
+    actionButton(db_id(k, "scan"), "Scan folder", class = "btn-primary"),
+    br(), br(),
+    uiOutput(db_id(k, "dir_assign"))
+  )
+}
+
+## File choices for the header browser: every part of every database.
+hb_file_choices <- function() {
+  parts <- c("Base data" = "dat", "Sets" = "sets", "Parameters" = "prm")
+  stats::setNames(
+    lapply(seq_len(DB_N), function(k) vapply(parts, function(p) db_key(k, p), "")),
+    vapply(seq_len(DB_N), db_title, ""))
+}
+
+## ---------------------------------------------------------------------------
 ##  UI
 ## ---------------------------------------------------------------------------
 
@@ -226,31 +278,14 @@ ui <- navbarPage(
     fluidRow(
       column(
         5,
-        wellPanel(
-          h4("Option A: point at a folder"),
-          textInput("dir", "Folder containing the HAR files",
-                    value = Sys.getenv("GTAP_DATA_DIR", unset = "data"), width = "100%"),
-          actionButton("scan", "Scan folder", class = "btn-primary"),
-          br(), br(),
-          uiOutput("dir_assign")
-        ),
-        wellPanel(
-          h4("Option B: upload"),
-          fileInput("up_base", "Base data (.har)", accept = c(".har", ".upd", ".dat")),
-          fileInput("up_sets", "Sets (.har)", accept = c(".har")),
-          fileInput("up_prm",  "Parameters (.prm)", accept = c(".prm", ".har")),
-          fileInput("up_cmp",  "Comparison / updated database (.har, .upd, .slc), optional",
-                    accept = c(".har", ".upd", ".slc", ".udc", ".avc", ".sol")),
-          fileInput("up_sol",  "Solution files (.sl4), optional - several allowed",
-                    accept = c(".sl4", ".sol", ".slc", ".har"), multiple = TRUE)
-        )
+        do.call(tagList, lapply(seq_len(DB_N), db_panel))
       ),
       column(
         7,
         h4("What is loaded"),
         verbatimTextOutput("load_status"),
         hr(),
-        h4("Headers found in the base data"),
+        h4("Headers found in the database 1 base data"),
         p(class = "small-note",
           "Long names come from the file itself where GEMPACK stored them; the plain-language",
           " labels and dimension roles come from the built-in dictionary."),
@@ -567,9 +602,7 @@ ui <- navbarPage(
     fluidRow(
       column(3,
         wellPanel(
-          selectInput("hb_file", "File",
-                      c("Base data" = "dat", "Sets" = "sets", "Parameters" = "prm",
-                        "Comparison database" = "cmp")),
+          selectInput("hb_file", "File", hb_file_choices()),
           uiOutput("hb_header_ui"),
           hr(),
           uiOutput("hb_filter_ui"),
@@ -622,13 +655,15 @@ ui <- navbarPage(
   tabPanel(
     "Compare databases",
     fluidRow(
-      column(4, uiOutput("cmp_header_ui")),
-      column(4, selectInput("cmp_metric", "Show",
+      column(3, uiOutput("cmp_pair_ui")),
+      column(3, uiOutput("cmp_header_ui")),
+      column(3, selectInput("cmp_metric", "Show",
                             c("Percentage change" = "pct", "Level change" = "lev",
                               "Both plus levels" = "both"))),
-      column(4, br(), p(class = "small-note",
-                        "Load an updated database, for example the post-simulation file",
-                        " RunDynam writes for a given year, on the first tab."))
+      column(3, br(), p(class = "small-note",
+                        "Point two of the folder panels on the first tab at the databases",
+                        " you want to hold against each other, for example the base data",
+                        " and the post-simulation file RunDynam writes for a given year."))
     ),
     DT::dataTableOutput("cmp_tbl"),
     br(), iplotOutput("cmp_plot", "460px")
@@ -667,8 +702,12 @@ ui <- navbarPage(
 
 server <- function(input, output, session) {
 
-  rv <- reactiveValues(dat = NULL, sets = NULL, prm = NULL, cmp = NULL,
-                       sol = list(), meta = NULL, files = character(0),
+  rv <- reactiveValues(dat  = NULL, sets  = NULL, prm  = NULL, meta  = NULL,
+                       dat2 = NULL, sets2 = NULL, prm2 = NULL, meta2 = NULL,
+                       dat3 = NULL, sets3 = NULL, prm3 = NULL, meta3 = NULL,
+                       files = character(0), files2 = character(0),
+                       files3 = character(0),
+                       sol = list(),
                        log = character(0), rd_idx = NULL, rd_hist = NULL,
                        rd_panel = NULL, rd_qa = NULL, sl_filt = list(),
                        sol_meta = data.frame(Label = character(0), Case = character(0),
@@ -686,7 +725,13 @@ server <- function(input, output, session) {
     invisible(msg)
   }
 
-  load_one <- function(path, role, label = basename(path), case = NULL) {
+  ## Solutions from every database share one pool, so tag the ones that did
+  ## not come from database 1.
+  sol_label <- function(k, path) {
+    if (k == 1L) basename(path) else paste0("[", db_title(k), "] ", basename(path))
+  }
+
+  load_one <- function(path, role, label = basename(path), case = NULL, db = 1L) {
     tryCatch({
       if (role == "sol") {
         obj <- read_sl4_file(path)
@@ -712,35 +757,36 @@ server <- function(input, output, session) {
         obj <- read_har_file(path, coef_names = coefs)
         meta <- if (role == "dat") har_file_meta(path) else NULL
         isolate({
-          if (role == "dat") { rv$dat <- obj; rv$meta <- meta }
-          if (role == "sets") rv$sets <- obj
-          if (role == "prm")  rv$prm  <- obj
-          if (role == "cmp")  rv$cmp  <- obj
+          rv[[db_key(db, role)]] <- obj
+          if (role == "dat") rv[[db_key(db, "meta")]] <- meta
         })
-        say(sprintf("%s: %s (%d headers).",
-                    switch(role, dat = "Base data", sets = "Sets",
-                           prm = "Parameters", cmp = "Comparison database"),
+        say(sprintf("%s %s: %s (%d headers).", db_title(db),
+                    switch(role, dat = "base data", sets = "sets",
+                           prm = "parameters", role),
                     basename(path), length(obj)))
       }
     }, error = function(e) say(sprintf("Could not read %s: %s", basename(path), conditionMessage(e))))
   }
 
-  ## Auto-load on start if the folder is there
+  ## Auto-load on start every database whose folder is already there
   local({
-    dir0 <- Sys.getenv("GTAP_DATA_DIR", unset = "data")
-    if (dir.exists(dir0)) {
+    for (k in seq_len(DB_N)) {
+      dir0 <- db_env_dir(k)
+      if (!nzchar(dir0) || !dir.exists(dir0)) next
       fs <- list.files(dir0, pattern = "[.](har|prm|sl4)$", ignore.case = TRUE,
                        full.names = TRUE)
       pick <- function(pat) {
         hit <- fs[grepl(pat, basename(fs), ignore.case = TRUE)]
         if (length(hit)) hit[1] else NULL
       }
-      b <- pick("^basedata|^gsd.*dat|dat[.]har$"); s <- pick("set")
-      p <- fs[grepl("[.]prm$", fs, ignore.case = TRUE)]
-      if (!is.null(b)) load_one(b, "dat")
-      if (!is.null(s)) load_one(s, "sets")
-      if (length(p))   load_one(p[1], "prm")
-      for (f in fs[grepl("[.]sl4$", fs, ignore.case = TRUE)]) load_one(f, "sol")
+      b <- pick("^basedata|^gsd.*dat|dat[.]har$"); st <- pick("set")
+      pr <- fs[grepl("[.]prm$", fs, ignore.case = TRUE)]
+      if (!is.null(b))  load_one(b,  "dat",  db = k)
+      if (!is.null(st)) load_one(st, "sets", db = k)
+      if (length(pr))   load_one(pr[1], "prm", db = k)
+      for (f in fs[grepl("[.]sl4$", fs, ignore.case = TRUE)]) {
+        load_one(f, "sol", sol_label(k, f), db = k)
+      }
     }
   })
 
@@ -754,58 +800,69 @@ server <- function(input, output, session) {
     }
   })
 
-  ## Folder scan and role assignment
-  observeEvent(input$scan, {
-    fs <- list.files(input$dir, pattern = "[.](har|prm|sl4|slc|udc|avc|upd)$",
-                     ignore.case = TRUE, full.names = TRUE)
-    isolate(rv$files <- fs)
-    if (!length(fs)) say(sprintf("No HAR-type files found in '%s'.", input$dir))
+  ## Folder scan and role assignment, wired once per database. local() pins k
+  ## inside each iteration, so the three panels do not share one observer.
+  for (k in seq_len(DB_N)) local({
+    kk <- k
+
+    observeEvent(input[[db_id(kk, "scan")]], {
+      d  <- input[[db_id(kk, "dir")]] %||% ""
+      fs <- if (nzchar(d)) {
+        list.files(d, pattern = "[.](har|prm|sl4|slc|udc|avc|upd)$",
+                   ignore.case = TRUE, full.names = TRUE)
+      } else character(0)
+      isolate(rv[[db_key(kk, "files")]] <- fs)
+      if (!length(fs)) {
+        say(sprintf("%s: no HAR-type files found in '%s'.", db_title(kk), d))
+      }
+    })
+
+    output[[db_id(kk, "dir_assign")]] <- renderUI({
+      fs <- rv[[db_key(kk, "files")]]
+      if (!length(fs)) return(p(class = "small-note", "Scan a folder to list its files."))
+      nm <- stats::setNames(fs, basename(fs))
+      guess <- function(pat) { h <- fs[grepl(pat, basename(fs), ignore.case = TRUE)]; if (length(h)) h[1] else "" }
+      tagList(
+        selectInput(db_id(kk, "f_dat"), "Base data", c("(none)" = "", nm),
+                    selected = guess("^basedata|dat")),
+        selectInput(db_id(kk, "f_sets"), "Sets", c("(none)" = "", nm),
+                    selected = guess("set")),
+        selectInput(db_id(kk, "f_prm"), "Parameters", c("(none)" = "", nm),
+                    selected = guess("[.]prm$")),
+        selectInput(db_id(kk, "f_sol"), "Solution files", nm, multiple = TRUE,
+                    selected = fs[grepl("[.]sl4$", fs, ignore.case = TRUE)]),
+        actionButton(db_id(kk, "load_dir"), "Load selected", class = "btn-success")
+      )
+    })
+
+    observeEvent(input[[db_id(kk, "load_dir")]], {
+      for (role in c("dat", "sets", "prm")) {
+        f <- input[[db_id(kk, paste0("f_", role))]] %||% ""
+        if (nzchar(f)) load_one(f, role, db = kk)
+      }
+      for (f in input[[db_id(kk, "f_sol")]] %||% character(0)) {
+        load_one(f, "sol", sol_label(kk, f), db = kk)
+      }
+    })
   })
 
-  output$dir_assign <- renderUI({
-    fs <- rv$files
-    if (!length(fs)) return(p(class = "small-note", "Scan a folder to list its files."))
-    nm <- stats::setNames(fs, basename(fs))
-    guess <- function(pat) { h <- fs[grepl(pat, basename(fs), ignore.case = TRUE)]; if (length(h)) h[1] else "" }
-    tagList(
-      selectInput("f_dat", "Base data", c("(none)" = "", nm), selected = guess("^basedata|dat")),
-      selectInput("f_sets", "Sets", c("(none)" = "", nm), selected = guess("set")),
-      selectInput("f_prm", "Parameters", c("(none)" = "", nm), selected = guess("[.]prm$")),
-      selectInput("f_cmp", "Comparison database", c("(none)" = "", nm), selected = ""),
-      selectInput("f_sol", "Solution files", nm, multiple = TRUE,
-                  selected = fs[grepl("[.]sl4$", fs, ignore.case = TRUE)]),
-      actionButton("load_dir", "Load selected", class = "btn-success")
-    )
-  })
-
-  observeEvent(input$load_dir, {
-    if (nzchar(input$f_dat  %||% "")) load_one(input$f_dat,  "dat")
-    if (nzchar(input$f_sets %||% "")) load_one(input$f_sets, "sets")
-    if (nzchar(input$f_prm  %||% "")) load_one(input$f_prm,  "prm")
-    if (nzchar(input$f_cmp  %||% "")) load_one(input$f_cmp,  "cmp")
-    for (f in input$f_sol %||% character(0)) load_one(f, "sol")
-  })
-
-  observeEvent(input$up_base, load_one(input$up_base$datapath, "dat", input$up_base$name))
-  observeEvent(input$up_sets, load_one(input$up_sets$datapath, "sets", input$up_sets$name))
-  observeEvent(input$up_prm,  load_one(input$up_prm$datapath,  "prm",  input$up_prm$name))
-  observeEvent(input$up_cmp,  load_one(input$up_cmp$datapath,  "cmp",  input$up_cmp$name))
-  observeEvent(input$up_sol, {
-    for (i in seq_len(nrow(input$up_sol))) {
-      load_one(input$up_sol$datapath[i], "sol", input$up_sol$name[i])
-    }
+  ## Which databases actually hold data right now.
+  db_loaded <- reactive({
+    Filter(function(k) !is.null(rv[[db_key(k, "dat")]]), seq_len(DB_N))
   })
 
   output$load_status <- renderText({
-    rel <- if (!is.null(rv$dat) && !is.null(rv$dat$drel)) paste(rv$dat$drel, collapse = " ") else "unknown"
-    hdr <- c(sprintf("Database release: %s", rel),
-             sprintf("Regions: %d   Commodities: %d   Activities: %d   Factors: %d",
-                     length(set_elements(rv$dat, rv$sets, "reg")),
-                     length(set_elements(rv$dat, rv$sets, "comm")),
-                     length(set_elements(rv$dat, rv$sets, "acts")),
-                     length(set_elements(rv$dat, rv$sets, "endw"))),
-             "")
-    paste(c(if (is.null(rv$dat)) "No base data loaded yet." else hdr, rv$log),
+    hdr <- unlist(lapply(db_loaded(), function(k) {
+      d <- rv[[db_key(k, "dat")]]; st <- rv[[db_key(k, "sets")]]
+      rel <- if (!is.null(d$drel)) paste(d$drel, collapse = " ") else "unknown"
+      c(sprintf("%s - release %s", db_title(k), rel),
+        sprintf("  Regions: %d   Commodities: %d   Activities: %d   Factors: %d",
+                length(set_elements(d, st, "reg")),
+                length(set_elements(d, st, "comm")),
+                length(set_elements(d, st, "acts")),
+                length(set_elements(d, st, "endw"))))
+    }))
+    paste(c(if (!length(hdr)) "No base data loaded yet." else c(hdr, ""), rv$log),
           collapse = "\n")
   })
 
@@ -1711,7 +1768,9 @@ server <- function(input, output, session) {
 
   ## --- Header browser -------------------------------------------------------
   hb_obj <- reactive({
-    switch(input$hb_file, dat = rv$dat, sets = rv$sets, prm = rv$prm, cmp = rv$cmp)
+    key <- input$hb_file %||% "dat"
+    if (!key %in% unlist(hb_file_choices(), use.names = FALSE)) return(NULL)
+    rv[[key]]
   })
 
   output$hb_header_ui <- renderUI({
@@ -1929,12 +1988,39 @@ server <- function(input, output, session) {
   )
 
   ## --- Compare databases ----------------------------------------------------
+
+  ## Any two of the loaded databases, not just the first against the second.
+  output$cmp_pair_ui <- renderUI({
+    have <- db_loaded()
+    validate(need(length(have) >= 2,
+                  "Load a second database on the first tab to compare against."))
+    ch <- stats::setNames(as.character(have), vapply(have, db_title, ""))
+    a  <- isolate(input$cmp_a) %||% ""
+    b  <- isolate(input$cmp_b) %||% ""
+    sel_a <- if (a %in% ch) a else ch[[1]]
+    rest  <- setdiff(ch, sel_a)
+    sel_b <- if (b %in% rest) b else rest[[1]]
+    tagList(
+      selectInput("cmp_a", "Compare", ch, selected = sel_a),
+      selectInput("cmp_b", "Against", ch, selected = sel_b)
+    )
+  })
+
+  cmp_pair <- reactive({
+    req(input$cmp_a, input$cmp_b)
+    ka <- as.integer(input$cmp_a); kb <- as.integer(input$cmp_b)
+    validate(need(!is.na(ka) && !is.na(kb) && ka != kb,
+                  "Choose two different databases."))
+    x <- rv[[db_key(ka, "dat")]]; y <- rv[[db_key(kb, "dat")]]
+    req(x, y)
+    list(ka = ka, kb = kb, x = x, y = y)
+  })
+
   output$cmp_header_ui <- renderUI({
-    validate(need(!is.null(rv$dat) && !is.null(rv$cmp),
-                  "Load both a base database and a comparison database."))
-    common <- intersect(names(rv$dat), names(rv$cmp))
+    pr <- cmp_pair()
+    common <- intersect(names(pr$x), names(pr$y))
     same <- common[vapply(common, function(z) {
-      a <- rv$dat[[z]]; b <- rv$cmp[[z]]
+      a <- pr$x[[z]]; b <- pr$y[[z]]
       is.numeric(a) && is.numeric(b) && identical(dim(a), dim(b))
     }, logical(1))]
     validate(need(length(same) > 0, "No numeric headers with matching dimensions."))
@@ -1945,13 +2031,17 @@ server <- function(input, output, session) {
   })
 
   cmp_long <- reactive({
-    req(rv$dat, rv$cmp, input$cmp_header)
-    a <- rv$dat[[input$cmp_header]]; b <- rv$cmp[[input$cmp_header]]
-    df <- har_long(a, input$cmp_header, value_name = "Base")
-    df$Updated <- as.vector(b)
-    df$Change <- df$Updated - df$Base
-    df$`Per cent change` <- zdiv(df$Change, df$Base, 100)
-    if (identical(input$cmp_metric, "pct")) df$Base <- df$Updated <- NULL
+    pr <- cmp_pair(); req(input$cmp_header)
+    a <- pr$x[[input$cmp_header]]; b <- pr$y[[input$cmp_header]]
+    req(a, b)
+    validate(need(is.numeric(a) && is.numeric(b) && identical(dim(a), dim(b)),
+                  "That header is not comparable across the two databases."))
+    na <- db_title(pr$ka); nb <- db_title(pr$kb)
+    df <- har_long(a, input$cmp_header, value_name = na)
+    df[[nb]] <- as.vector(b)
+    df$Change <- df[[nb]] - df[[na]]
+    df$`Per cent change` <- zdiv(df$Change, df[[na]], 100)
+    if (identical(input$cmp_metric, "pct")) { df[[na]] <- NULL; df[[nb]] <- NULL }
     if (identical(input$cmp_metric, "lev")) df$`Per cent change` <- NULL
     df[order(-abs(df$Change)), , drop = FALSE]
   })
@@ -1960,11 +2050,14 @@ server <- function(input, output, session) {
 
   output$cmp_plot <- renderIPlot({
     df <- cmp_long(); req(df)
+    pr <- cmp_pair()
     vcol <- if ("Per cent change" %in% names(df)) "Per cent change" else "Change"
     lab_cols <- grep(" name$", names(df), value = TRUE)
     lab <- if (length(lab_cols)) do.call(paste, c(df[lab_cols], sep = " / ")) else seq_len(nrow(df))
     bar_chart(lab, df[[vcol]],
-              paste0(header_label(input$cmp_header), ": base versus updated"), vcol, n = 25)
+              sprintf("%s: %s versus %s", header_label(input$cmp_header),
+                      tolower(db_title(pr$ka)), tolower(db_title(pr$kb))),
+              vcol, n = 25)
   })
 
   ## --- Checks and sets ------------------------------------------------------
@@ -2019,8 +2112,8 @@ with plain-language names alongside the four-character header codes.</p>
 <h4>How it fits the RunDynam workflow</h4>
 <ol>
 <li>Build and solve the dynamic model in RunDynam as usual.</li>
-<li>Point this app at the run directory. Load the pre-simulation database as the
-base, an updated year's database as the comparison, and every
+<li>Point this app at the run directory. Load the pre-simulation database as
+database 1, an updated year's database as database 2, and every
 <code>.sl4</code> you want to inspect as solution files.</li>
 <li>Use <b>Data checks</b> first on any updated database: if an accounting
 identity has drifted, the closure or the shock file is the place to look.</li>

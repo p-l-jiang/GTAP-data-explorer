@@ -34,7 +34,14 @@ shiny::runApp("gtap-explorer")
 On startup the app looks for a folder called `data/` (override with the
 `GTAP_DATA_DIR` environment variable) and loads anything matching
 `basedata*.har`, `*set*.har`, `*.prm` and `*.sl4`. Otherwise use the first tab
-to point it at a folder or upload files directly.
+to point it at a folder.
+
+The first tab holds three of those folder panels, one per database. Database 1
+is the working database that every analysis tab reads; databases 2 and 3 are
+optional and exist so that one database can be held against another on the
+**Compare databases** tab - a different vintage, a different aggregation, or the
+updated database a simulation wrote. Databases 2 and 3 are auto-loaded at
+startup as well if `GTAP_DATA_DIR_2` and `GTAP_DATA_DIR_3` name folders.
 
 ```
 gtap-explorer/
@@ -55,7 +62,7 @@ gtap-explorer/
 
 | Tab | Purpose |
 |---|---|
-| **Load data** | Assign files, and see an index of every header with its plain-language name, dimension roles and size. |
+| **Load data** | Point up to three folder panels - database 1 plus two optional ones - at folders of HAR files, assign each file its role, and see an index of every header in database 1 with its plain-language name, dimension roles and size. |
 | **Scenario analysis → Sectoral GDP** | The workbook's headline block: average change in output, intermediates and GVA by activity over the reporting window, with the year-by-year chain behind any single row, the base-year levels it is anchored to, a GVA-to-GDP bridge, and a checks panel. |
 | **Scenario analysis → Forecasts** | Level paths by scenario and the deviation between runs. |
 | **Scenario analysis → Variable panel** | Any solution variable, every run, every year, year-on-year or compounded. |
@@ -65,9 +72,9 @@ gtap-explorer/
 | **Sector across regions** | One sector compared across every region. |
 | **Bilateral trade** | Exporter × importer matrices with a heat map, for values, duties, applied tariff rates, export taxes or freight margins. |
 | **Parameters** | Every elasticity in the parameter file, summarised and then cell by cell. |
-| **Header browser** | The general-purpose replacement for ViewHAR: any header, any file, filter each dimension, view long or cross-tabbed, download. |
+| **Header browser** | The general-purpose replacement for ViewHAR: any header, any file of any loaded database, filter each dimension, view long or cross-tabbed, download. |
 | **Simulation results** | `.sl4` variables with readable names and units, filtered, charted, and — for RunDynam runs — traced across every loaded period. |
-| **Compare databases** | Base versus updated `.har`, cell by cell, in levels and per cent. |
+| **Compare databases** | Any two of the loaded databases, cell by cell, in levels and per cent. |
 | **Data checks** | The accounting identities, set sizes and the aggregation mapping. |
 
 Every table has copy, CSV and Excel buttons, so handing numbers to a note or a
@@ -118,9 +125,9 @@ the base.** That is what the rerun is for. The app follows that convention:
 3. **Read the paths.** Base, rerun and policy on one chart per region, then the
    policy deviation in per cent.
 4. **Drop into the detail.** Load the policy run's solutions for the mechanism
-   in percentage changes; use Compare databases on
-   `dat-<...>-br1r-<year>.har` against `dat-<...>-br1r-pl1p-<year>.har` for the
-   same deviation in levels and dollars.
+   in percentage changes; load `dat-<...>-br1r-<year>.har` as database 2 and
+   `dat-<...>-br1r-pl1p-<year>.har` as database 3, then use Compare databases on
+   the pair for the same deviation in levels and dollars.
 
 Two things worth keeping in mind. Each period's `.sl4` reports change against
 *that year's* starting database, so you cannot get a cumulative result by
