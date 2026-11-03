@@ -1,0 +1,35 @@
+gtap_activity,name,gtap65_sectors
+a_Agricult,Crops and livestock,pdr wht gro v_f osd c_b pfb ocr ctl oap rmk wol
+a_Frst_Fsh,Forestry and fishing,frs fsh
+a_OtherExt,"Other extraction (coal, minerals)",coa oxt
+a_Oil_Gas,Oil and gas extraction,oil gas
+a_ProcFood,Processed food,cmt omt vol mil pcr sgr ofd
+a_BevTbco,Beverages and tobacco,b_t
+a_Text_Cloth,"Textiles, clothing and leather",tex wap lea
+a_Wood_Paper,Wood and paper products (incl. printing),lum ppp
+a_Petrol,Petroleum and coal products,p_c
+a_Chemicals,Chemicals,chm
+a_Pharma,Pharmaceuticals,bph
+a_Rbr_Plast,Rubber and plastics,rpp
+a_OthMinPrds,Other mineral products,nmm
+a_Steel,Iron and steel,i_s
+a_OthNFMtl,Non-ferrous metals,nfm
+a_MetalPrds,Fabricated metal products,fmp
+a_Comp_ElcEq,Computers and electronic equipment,ele
+a_ElctrclEq,Electrical equipment,eeq
+a_OME,Other machinery and equipment,ome
+a_Autos,Motor vehicles and parts,mvh
+a_OthTransEq,Other transportation equipment,otn
+a_OthMfct,Other manufacturing,omf
+a_Electrcty,Electricity,ely
+a_OthUtil,"Other utilities (gas distribution, water, waste)",gdt wtr
+a_Construct,Construction,cns
+a_Ret_Whl,Wholesale and retail trade,trd
+a_Accom_Rec,"Accommodation, food and recreation services",afs ros
+a_TransLand,Land transport (incl. pipelines),otp
+a_TransWA,Water and air transport,wtp atp
+a_Warehouse,Warehousing and transport support,whs
+a_ICT,Information and communication (incl. postal),cmn
+a_BusServ,"Business services (incl. finance, insurance, real estate)",ofi ins rsa obs
+a_GovServ,"Public administration, education and health",osg edu hht
+a_Dwellings,Dwellings (owner-occupied housing),dwe

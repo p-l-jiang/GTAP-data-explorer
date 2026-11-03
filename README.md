@@ -18,7 +18,7 @@ sits.
 ## Installing
 
 ```r
-install.packages(c("shiny", "DT", "ggplot2", "plotly", "openxlsx"))
+install.packages(c("shiny", "DT", "ggplot2", "plotly", "openxlsx", "cansim"))
 install.packages("HARr")                       # or:
 # remotes::install_github("mivanic/HARr")
 ```
@@ -51,8 +51,14 @@ gtap-explorer/
 ├── R/indicators.R         # derived economics: output, GVA, GDP, tariffs, checks
 ├── R/rundynam.R           # run-folder indexing, levels panel, policy deviation
 ├── R/workbook.R           # chained-level engine reproducing the Excel workbook
+├── R/ontario.R            # GTAP results for Canada -> Ontario (GDP and jobs)
 ├── scripts/verify_sectoral.R  # checks the sectoral table against the workbook
 ├── scripts/extract.R      # batch conversion of a run directory to tidy CSV
+├── scripts/ontario_conversion.R     # Ontario conversion in one command
+├── scripts/build_ontario_template.R # rebuilds the Ontario Excel workbook
+├── tests/test_ontario.R   # tests for the Ontario conversion
+├── ontario/               # concordances, Statistics Canada cache, Excel template
+├── docs/                  # ONTARIO_CONVERSION.md, GDP_TOTALS.md
 └── data/                  # put basedata.har, sets.har, default.prm here
 ```
 
@@ -66,6 +72,7 @@ gtap-explorer/
 | **Scenario analysis → Sectoral GDP** | The workbook's headline block: average change in output, intermediates and GVA by activity over the reporting window, with the year-by-year chain behind any single row, the base-year levels it is anchored to, a GVA-to-GDP bridge, and a checks panel. |
 | **Scenario analysis → Forecasts** | Level paths by scenario and the deviation between runs. |
 | **Scenario analysis → Variable panel** | Any solution variable, every run, every year, year-on-year or compounded. |
+| **Scenario analysis → Ontario conversion** | National results for Canada translated to Ontario GDP and employment by industry, with Statistics Canada data; downloads the results and a filled copy of the stand-alone Excel workbook. |
 | **RunDynam run** | Point at a results folder: it identifies every file by kind, run and year, builds a levels panel across the whole projection from the updated databases, charts base / rerun / policy paths, and computes the policy deviation. |
 | **Overview** | Regional accounts: GDP, its expenditure components, gross output, gross value added, capital, saving, openness. Plus GDP built independently from the value-added side. |
 | **Region profile** | One region in depth: industry table (gross output, intermediates, GVA, factor bill), commodity table (output, exports, imports, tariff rates, import penetration), factor shares, trade partners. |
@@ -145,6 +152,30 @@ Rscript scripts/extract.R /path/to/run /path/to/run/tidy
 which writes one tidy CSV per header plus a `solution_panel.csv` combining
 every `.sl4` in the directory, with the four-digit year lifted out of the file
 name into a `period` column.
+
+---
+
+## Ontario conversion
+
+GTAP reports Canada as a whole. `R/ontario.R` translates the results into **GDP and
+employment impacts for Ontario**: every Ontario industry takes the per-cent change of
+its Canadian GTAP sector, applied to Ontario's own GDP (table 36-10-0711-01) and
+employees (14-10-0202-01, 32-10-0216-01) from Statistics Canada.
+
+* **Excel**: `ontario/Ontario_Conversion_Template.xlsx` does the whole conversion with
+  plain formulas and needs no R. It ships without GTAP data. Paste the base-year levels
+  and the year-on-year results, or let the script fill it.
+* **R**: `Rscript scripts/ontario_conversion.R --run <RunDynam folder> --years 2026-2030 --out <folder>`
+  writes the results and a filled copy of the workbook.
+* **App**: *Scenario analysis → Ontario conversion*.
+
+Statistics Canada data are fetched with `cansim` and cached in
+`ontario/statcan-cache/`, so everything also works offline. The concordances are
+CSV files in `ontario/`.
+
+Why GTAP's national GDP change is not the sum of the industries, and which total to
+report: [docs/GDP_TOTALS.md](docs/GDP_TOTALS.md). Full guide:
+[docs/ONTARIO_CONVERSION.md](docs/ONTARIO_CONVERSION.md).
 
 ---
 

@@ -445,6 +445,49 @@ ui <- navbarPage(
       )
     ),
 
+    ## Ontario conversion: national results for Canada -> Ontario (R/ontario.R)
+    tabPanel(
+      "Ontario conversion",
+      fluidRow(
+        column(3, uiOutput("on_case_ui"),
+               textInput("on_region", "GTAP region holding the results", "Canada")),
+        column(3, uiOutput("on_window_ui"), uiOutput("on_db_ui")),
+        column(3, uiOutput("on_year_ui"),
+               checkboxInput("on_refresh", "Download Statistics Canada data again", FALSE)),
+        column(3, br(), actionButton("on_go", "Run the conversion", class = "btn-primary"),
+               br(), br(), downloadButton("on_dl", "Results (.xlsx)"),
+               br(), br(), downloadButton("on_dl_wb", "Filled Excel workbook (.xlsx)"))
+      ),
+      p(class = "small-note",
+        "Each Ontario industry takes the per-cent change of its Canadian GTAP sector:",
+        " GDP from the average change in gross value added over the window, jobs from",
+        " the change in labour (qes) at its end. Ontario's own GDP and employment by",
+        " industry come from Statistics Canada (cached in ontario/statcan-cache/). The",
+        " concordances are the CSV files in ontario/. See docs/ONTARIO_CONVERSION.md."),
+      htmlOutput("on_status"),
+      hr(),
+      tabsetPanel(
+        tabPanel("Summary", br(), DT::dataTableOutput("on_summary"), br(),
+                 h4("National GDP against the sum of industries"),
+                 p(class = "small-note",
+                   "The totals above are GDP at basic prices, the sum of the industries.",
+                   " GTAP's qgdp is GDP at market prices and also counts taxes on products",
+                   " (sales taxes, tariffs), which belong to no industry. The gap is that,",
+                   " not an error: see docs/GDP_TOTALS.md."),
+                 DT::dataTableOutput("on_memo")),
+        tabPanel("GDP by sector", br(), DT::dataTableOutput("on_gdp_sector"), br(),
+                 iplotOutput("on_gdp_plot", "620px")),
+        tabPanel("GDP by NAICS industry", br(), DT::dataTableOutput("on_gdp_naics")),
+        tabPanel("Jobs by sector", br(), DT::dataTableOutput("on_jobs_group"), br(),
+                 iplotOutput("on_jobs_plot", "620px")),
+        tabPanel("Jobs by NAICS industry", br(), DT::dataTableOutput("on_jobs_lines")),
+        tabPanel("Canada (GTAP)", br(),
+                 p(class = "small-note", "The GTAP results for Canada that drive the conversion. US$ million."),
+                 DT::dataTableOutput("on_canada")),
+        tabPanel("Checks", br(), DT::dataTableOutput("on_checks"))
+      )
+    ),
+
     tabPanel(
       "Forecasts",
       fluidRow(
@@ -1370,6 +1413,136 @@ server <- function(input, output, session) {
         }
       }
       openxlsx::saveWorkbook(wb, file, overwrite = TRUE)
+    })
+
+  ## --- Ontario conversion ------------------------------------------------------
+  ## Everything is computed by on_compute() in R/ontario.R, the same function the
+  ## command-line script uses, so the app and the script cannot disagree.
+
+  output$on_case_ui <- renderUI({
+    cs <- sol_cases()
+    validate(need(length(cs) > 1, "Load solutions for at least two runs on the RunDynam tab."))
+    tagList(
+      selectInput("on_policy", "Policy run", cs,
+                  selected = if ("Policy" %in% cs) "Policy" else cs[length(cs)]),
+      selectInput("on_ref", "Compare against", cs,
+                  selected = if ("Rerun" %in% cs) "Rerun" else if ("Base" %in% cs) "Base" else cs[1]))
+  })
+
+  on_years_common <- reactive({
+    req(input$on_policy, input$on_ref)
+    sort(intersect(case_years(input$on_policy), case_years(input$on_ref)))
+  })
+
+  output$on_window_ui <- renderUI({
+    yrs <- on_years_common()
+    validate(need(length(yrs) > 0, "The two selected runs have no year in common."))
+    sel <- isolate(input$on_window)
+    selectizeInput("on_window", "Reporting years", choices = as.character(yrs),
+                   selected = if (!is.null(sel) && all(sel %in% as.character(yrs))) sel
+                              else as.character(utils::head(yrs, 5)),
+                   multiple = TRUE, width = "100%",
+                   options = list(plugins = list("remove_button")))
+  })
+
+  ## Base-year levels: the reference run's database for the year before the window.
+  output$on_db_ui <- renderUI({
+    dbs <- updated_dbs()
+    validate(need(!is.null(dbs), "Index the RunDynam folder first (RunDynam run tab)."))
+    yrs <- as.integer(input$on_window %||% character(0))
+    want <- if (length(yrs)) min(yrs) - 1L else NA_integer_
+    hit <- dbs[dbs$`Year to` %in% want, , drop = FALSE]
+    pref <- unique(c(input$on_ref, "Rerun", "Base", "Policy"))
+    def <- if (nrow(hit)) hit$path[order(match(hit$Case, pref))][1] else NULL
+    ch <- stats::setNames(dbs$path, sprintf("%s  (%s %d)", dbs$File, dbs$Case, dbs$`Year to`))
+    tagList(
+      selectizeInput("on_db", "Base-year database", ch, width = "100%",
+                     selected = def %||% dbs$path[1]),
+      if (is.null(def) && !is.na(want))
+        div(class = "warn-note", sprintf("No database for %d, the year before the window opens.", want))
+      else NULL)
+  })
+
+  output$on_year_ui <- renderUI({
+    g <- tryCatch(on_gdp_data(), error = function(e) NULL)
+    j <- tryCatch(on_jobs_data(), error = function(e) NULL)
+    validate(need(!is.null(g) && !is.null(j),
+                  "No Statistics Canada data: tick 'Download Statistics Canada data again'."))
+    gy <- sort(unique(g$year), decreasing = TRUE)
+    jy <- sort(unique(j$year[j$source_table == "14-10-0202"]), decreasing = TRUE)
+    ay <- sort(unique(j$year[j$source_table == "32-10-0216"]), decreasing = TRUE)
+    tagList(
+      selectInput("on_gdp_year", "GDP year (36-10-0711-01)", gy, gy[1]),
+      selectInput("on_jobs_year", "Employment year (14-10-0202-01)", jy, jy[1]),
+      selectInput("on_ag_year", "Agricultural employees year (32-10-0216-01)", ay, ay[1]))
+  })
+
+  on_res <- eventReactive(input$on_go, {
+    req(input$on_db, input$on_window, input$on_policy, input$on_ref)
+    withProgress(message = "Ontario conversion", value = 0.2, {
+      setProgress(0.3, detail = basename(input$on_db))
+      d0 <- HARr::read_har(input$on_db, toLowerCase = TRUE)
+      setProgress(0.6, detail = "converting")
+      tryCatch(
+        on_compute(d0, rv$sol, rv$sol_meta, as.integer(input$on_window),
+                   policy = input$on_policy, reference = input$on_ref,
+                   region = input$on_region,
+                   gdp_year = as.integer(input$on_gdp_year),
+                   jobs_year = as.integer(input$on_jobs_year),
+                   ag_year = as.integer(input$on_ag_year),
+                   refresh = isTRUE(input$on_refresh), base_file = basename(input$on_db)),
+        error = function(e) structure(list(message = conditionMessage(e)), class = "on_error"))
+    })
+  })
+  on_ok <- reactive({
+    r <- on_res()
+    validate(need(!inherits(r, "on_error"), if (inherits(r, "on_error")) r$message else ""))
+    r
+  })
+  on_tb <- reactive(on_tables(on_ok()))
+
+  output$on_status <- renderUI({
+    if (!input$on_go) return(HTML("<p>Choose the runs, window and database, then press <b>Run the conversion</b>.</p>"))
+    r <- on_ok(); s <- on_tb()$summary
+    n_rev <- sum(r$checks$Status == "Review")
+    HTML(sprintf(paste0(
+      "<p><b>Ontario</b>: GDP %s%.3f%% (%s C$ million, chained 2017, average over %s); ",
+      "jobs %s%.3f%% (%s at the end of the window). <b>Canada</b>: GDP %s%.3f%%, jobs %s%.3f%%. %s</p>"),
+      if (s$Ontario[2] >= 0) "+" else "", s$Ontario[2], fmt_num(s$Ontario[1], 0),
+      paste(range(r$years), collapse = "-"),
+      if (s$Ontario[5] >= 0) "+" else "", s$Ontario[5], fmt_num(s$Ontario[4], 0),
+      if (s$Canada[2] >= 0) "+" else "", s$Canada[2], if (s$Canada[5] >= 0) "+" else "", s$Canada[5],
+      if (n_rev) sprintf("<span class='warn-note'>%d check(s) say Review.</span>", n_rev) else "All checks OK."))
+  })
+
+  output$on_summary    <- DT::renderDataTable(dt_table(on_tb()$summary, digits = 3, filter = "none", fname = "ontario_summary"))
+  output$on_memo       <- DT::renderDataTable(dt_table(on_tb()$memo, digits = 4, filter = "none", fname = "ontario_gdp_memo"))
+  output$on_gdp_sector <- DT::renderDataTable(dt_table(on_tb()$gdp_sector, digits = 3, page = 40, filter = "none", fname = "ontario_gdp_sector"))
+  output$on_gdp_naics  <- DT::renderDataTable(dt_table(on_tb()$gdp_naics, digits = 3, page = 25, fname = "ontario_gdp_naics"))
+  output$on_jobs_group <- DT::renderDataTable(dt_table(on_tb()$jobs_group, digits = 3, page = 40, filter = "none", fname = "ontario_jobs_sector"))
+  output$on_jobs_lines <- DT::renderDataTable(dt_table(on_tb()$jobs_lines, digits = 3, page = 25, fname = "ontario_jobs_naics"))
+  output$on_canada     <- DT::renderDataTable(dt_table(on_tb()$canada_gtap, digits = 3, page = 40, filter = "none", fname = "ontario_canada_gtap"))
+  output$on_checks     <- DT::renderDataTable(dt_table(on_ok()$checks, filter = "none", page = 25, fname = "ontario_checks"))
+
+  output$on_gdp_plot <- renderIPlot({
+    d <- on_ok()$gdp$sector
+    bar_chart(d$name, d$ontario_change, "Ontario: change in GDP by sector", "C$ million, chained 2017", n = 40)
+  })
+  output$on_jobs_plot <- renderIPlot({
+    d <- on_ok()$jobs$group
+    bar_chart(d$name, d$ontario_change, "Ontario: change in employment by sector", "jobs", n = 40)
+  })
+
+  output$on_dl <- downloadHandler(
+    filename = function() sprintf("ontario_results_%s.xlsx", format(Sys.Date())),
+    content = function(file) on_write_results(on_ok(), file))
+  output$on_dl_wb <- downloadHandler(
+    filename = function() sprintf("Ontario_Conversion_%s.xlsx", format(Sys.Date())),
+    content = function(file) {
+      r <- on_ok()
+      on_fill_workbook(on_path("Ontario_Conversion_Template.xlsx"), file, r$base, r,
+                       base_file = basename(input$on_db),
+                       scenario = paste(input$on_policy, "vs", input$on_ref))
     })
 
   ## --- Level forecasts --------------------------------------------------------

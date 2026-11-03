@@ -21,6 +21,9 @@ xxfltime.xxx
 
 # --- Results and internal work product --------------------------------------
 *.xlsx
+# ...except the Ontario workbook template, which holds only public Statistics
+# Canada data and formulas (its GTAP sheets are blank)
+!ontario/Ontario_Conversion_Template.xlsx
 *.xls
 *.docx
 *.pdf
