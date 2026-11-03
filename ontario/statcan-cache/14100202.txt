@@ -1,0 +1,6 @@
+table:   14-10-0202
+fetched: 2026-11-03 16:39 UTC
+rows:    3742
+years:   2017-2025
+source:  https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020201
+licence: Statistics Canada Open Licence

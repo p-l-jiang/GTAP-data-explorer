@@ -1,0 +1,248 @@
+naics_code,naics_industry,level,type,gtap_activity,note
+T001,All industries,0,special aggregate,,Total of all industries: never mapped; used only to compare with the sum of the detailed industries (chained dollars do not add up exactly).
+T002,Goods-producing industries,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T003,Services-producing industries,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T010,Industrial production,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T011,Non-durable manufacturing industries,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T012,Durable manufacturing industries,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T013,Information and communication technology sector,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T014,"Information and communication technology, manufacturing",2,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T015,"Information and communication technology, services",2,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T016,Energy sector,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+T018,Public sector,1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+11,"Agriculture, forestry, fishing and hunting",1,aggregate,,Aggregate of the rows below it: not used (would double count).
+11A,Crop and animal production,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+111,Crop production,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+111X,Crop production (except cannabis),4,aggregate,,Aggregate of the rows below it: not used (would double count).
+111A,"Crop production (except cannabis, greenhouse, nursery and floriculture production)",5,detail,a_Agricult,
+1114A,"Greenhouse, nursery and floriculture production (except cannabis)",5,detail,a_Agricult,
+111CL,Cannabis production (licensed),4,detail,a_Agricult,
+111CU,Cannabis production (unlicensed),4,detail,a_Agricult,
+112,Animal production and aquaculture,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+112A,Animal production (except aquaculture),4,detail,a_Agricult,
+1125,Aquaculture,4,detail,a_Frst_Fsh,Aquaculture is part of GTAP 'fsh'.
+113,Forestry and logging,2,detail,a_Frst_Fsh,
+114,"Fishing, hunting and trapping",2,detail,a_Frst_Fsh,
+115,Support activities for agriculture and forestry,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+115A,Support activities for crop and animal production,3,detail,a_Agricult,
+1153,Support activities for forestry,3,detail,a_Frst_Fsh,Support for forestry is part of GTAP 'frs'.
+21,"Mining, quarrying, and oil and gas extraction",1,aggregate,,Aggregate of the rows below it: not used (would double count).
+211,Oil and gas extraction,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+21111,Oil and gas extraction (except oil sands),3,detail,a_Oil_Gas,
+21114,Oil sands extraction,3,detail,a_Oil_Gas,
+212,Mining and quarrying (except oil and gas),2,aggregate,,Aggregate of the rows below it: not used (would double count).
+2121,Coal mining,3,detail,a_OtherExt,
+2122,Metal ore mining,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+21221,Iron ore mining,4,detail,a_OtherExt,
+21222,Gold and silver ore mining,4,detail,a_OtherExt,
+21223,"Copper, nickel, lead and zinc ore mining",4,detail,a_OtherExt,
+21229,Other metal ore mining,4,detail,a_OtherExt,
+2123,Non-metallic mineral mining and quarrying,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+21231,Stone mining and quarrying,4,detail,a_OtherExt,
+21232,"Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",4,detail,a_OtherExt,
+21239,Other non-metallic mineral mining and quarrying,4,aggregate,,Aggregate of the rows below it: not used (would double count).
+21239X,Other non-metallic mineral mining and quarrying (except potash),5,detail,a_OtherExt,
+212396,Potash mining,5,detail,a_OtherExt,
+213,"Support activities for mining, and oil and gas extraction",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+21311A,Support activities for oil and gas extraction,3,detail,a_Oil_Gas,Support activities for oil and gas follow oil and gas extraction.
+21311B,Support activities for mining,3,detail,a_OtherExt,Support activities for mining follow other extraction.
+22,Utilities,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+2211,"Electric power generation, transmission and distribution",2,detail,a_Electrcty,
+2212,Natural gas distribution,2,detail,a_OthUtil,
+2213,"Water, sewage and other systems",2,detail,a_OthUtil,
+23,Construction,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+23A,Residential building construction,2,detail,a_Construct,
+23B,Non-residential building construction,2,detail,a_Construct,
+23X,Engineering and other construction activities,2,detail,a_Construct,
+23D,Repair construction,2,detail,a_Construct,
+31-33,Manufacturing,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+311,Food manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3111,Animal food manufacturing,3,detail,a_ProcFood,
+3112,Grain and oilseed milling,3,detail,a_ProcFood,
+3113,Sugar and confectionery product manufacturing,3,detail,a_ProcFood,
+3114,Fruit and vegetable preserving and specialty food manufacturing,3,detail,a_ProcFood,
+3115,Dairy product manufacturing,3,detail,a_ProcFood,
+3116,Meat product manufacturing,3,detail,a_ProcFood,
+3117,Seafood product preparation and packaging,3,detail,a_ProcFood,
+3118,Bakeries and tortilla manufacturing,3,detail,a_ProcFood,
+3119,Other food manufacturing,3,detail,a_ProcFood,
+312,Beverage and tobacco product manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+31211,Soft drink and ice manufacturing,3,detail,a_BevTbco,
+31212,Breweries,3,detail,a_BevTbco,
+3121A,Wineries and distilleries,3,detail,a_BevTbco,
+312A,Tobacco and cannabis product manufacturing,3,detail,a_BevTbco,
+31X,"Textile, clothing and leather product manufacturing",2,detail,a_Text_Cloth,
+321,Wood product manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3211,Sawmills and wood preservation,3,detail,a_Wood_Paper,
+3212,"Veneer, plywood and engineered wood product manufacturing",3,detail,a_Wood_Paper,
+3219,Other wood product manufacturing,3,detail,a_Wood_Paper,
+322,Paper manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3221,"Pulp, paper and paperboard mills",3,detail,a_Wood_Paper,
+3222,Converted paper product manufacturing,3,detail,a_Wood_Paper,
+323,Printing and related support activities,2,detail,a_Wood_Paper,
+324,Petroleum and coal product manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+32411,Petroleum refineries,3,detail,a_Petrol,
+3241A,Petroleum and coal product manufacturing (except petroleum refineries),3,detail,a_Petrol,
+325,Chemical manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3251,Basic chemical manufacturing,3,detail,a_Chemicals,
+325C,Miscellaneous chemical product manufacturing,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+3252,"Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",4,detail,a_Chemicals,
+325A,Other miscellaneous chemical product manufacturing,4,detail,a_Chemicals,
+3253,"Pesticide, fertilizer and other agricultural chemical manufacturing",3,detail,a_Chemicals,
+3254,Pharmaceutical and medicine manufacturing,3,detail,a_Pharma,
+326,Plastics and rubber products manufacturing,2,detail,a_Rbr_Plast,
+327,Non-metallic mineral product manufacturing,2,detail,a_OthMinPrds,
+331,Primary metal manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3311,Iron and steel mills and ferro-alloy manufacturing,3,detail,a_Steel,
+3312,Steel product manufacturing from purchased steel,3,detail,a_Steel,
+3313,Alumina and aluminum production and processing,3,detail,a_OthNFMtl,
+3314,Non-ferrous metal (except aluminum) production and processing,3,detail,a_OthNFMtl,
+3315,Foundries,3,detail,a_Steel,
+332,Fabricated metal product manufacturing,2,detail,a_MetalPrds,
+333,Machinery manufacturing,2,detail,a_OME,
+334,Computer and electronic product manufacturing,2,detail,a_Comp_ElcEq,
+335,"Electrical equipment, appliance and component manufacturing",2,detail,a_ElctrclEq,
+336,Transportation equipment manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+336Y,Motor vehicles and parts manufacturing,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+3361,Motor vehicle manufacturing,4,detail,a_Autos,
+3362,Motor vehicle body and trailer manufacturing,4,detail,a_Autos,
+3363,Motor vehicle parts manufacturing,4,detail,a_Autos,
+3364,Aerospace product and parts manufacturing,3,detail,a_OthTransEq,
+3365,Railroad rolling stock manufacturing,3,detail,a_OthTransEq,
+3366,Ship and boat building,3,detail,a_OthTransEq,
+3369,Other transportation equipment manufacturing,3,detail,a_OthTransEq,
+337,Furniture and related product manufacturing,2,detail,a_OthMfct,
+339,Miscellaneous manufacturing,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+3391,Medical equipment and supplies manufacturing,3,detail,a_OthMfct,
+3399,Other miscellaneous manufacturing,3,detail,a_OthMfct,
+41,Wholesale trade,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+411,Farm product merchant wholesalers,2,detail,a_Ret_Whl,
+412,"Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2,detail,a_Ret_Whl,
+413,"Food, beverage and tobacco merchant wholesalers",2,detail,a_Ret_Whl,
+414,Personal and household goods merchant wholesalers,2,detail,a_Ret_Whl,
+415,Motor vehicle and motor vehicle parts and accessories merchant wholesalers,2,detail,a_Ret_Whl,
+416,Building material and supplies merchant wholesalers,2,detail,a_Ret_Whl,
+417,"Machinery, equipment and supplies merchant wholesalers",2,detail,a_Ret_Whl,
+418,Miscellaneous merchant wholesalers,2,detail,a_Ret_Whl,
+419,"Business-to-business electronic markets, and agents and brokers",2,detail,a_Ret_Whl,
+44-45,Retail trade,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+441,Motor vehicle and parts dealers,2,detail,a_Ret_Whl,
+444,Building material and garden equipment and supplies dealers,2,detail,a_Ret_Whl,
+445,Food and beverage retailers,2,detail,a_Ret_Whl,
+449,"Furniture, home furnishings, electronics and appliances retailers",2,detail,a_Ret_Whl,
+455,General merchandise retailers,2,detail,a_Ret_Whl,
+456,Health and personal care retailers,2,detail,a_Ret_Whl,
+457,Gasoline stations and fuel vendors,2,detail,a_Ret_Whl,
+458,"Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2,detail,a_Ret_Whl,
+459,"Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+459A,"Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",3,detail,a_Ret_Whl,
+459BL,Cannabis retailers (licensed),3,detail,a_Ret_Whl,
+459BU,Cannabis retailers (unlicensed),3,detail,a_Ret_Whl,
+4AA,Retail trade (except cannabis),1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+48-49,Transportation and warehousing,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+481,Air transportation,2,detail,a_TransWA,
+482,Rail transportation,2,detail,a_TransLand,
+483,Water transportation,2,detail,a_TransWA,
+484,Truck transportation,2,detail,a_TransLand,
+48Z,"Transit, ground passenger and scenic and sightseeing transportation",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+4851,Urban transit systems,3,detail,a_TransLand,
+48A,Other transit and ground passenger transportation and scenic and sightseeing transportation,3,detail,a_TransLand,
+4853,Taxi and limousine service,3,detail,a_TransLand,
+486,Pipeline transportation,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+486A,Crude oil and other pipeline transportation,3,detail,a_TransLand,GTAP 'otp' includes pipeline transport.
+4862,Pipeline transportation of natural gas,3,detail,a_TransLand,GTAP 'otp' includes pipeline transport.
+488,Support activities for transportation,2,detail,a_Warehouse,GTAP 'whs' covers warehousing AND support activities for transportation.
+49A,"Postal service, couriers and messengers",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+491,Postal service,3,detail,a_ICT,GTAP 'cmn' includes postal and courier services.
+492,Couriers and messengers,3,detail,a_ICT,GTAP 'cmn' includes postal and courier services.
+493,Warehousing and storage,2,detail,a_Warehouse,
+51,Information and cultural industries,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+512,Motion picture and sound recording industries,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5121,Motion picture and video industries,3,detail,a_ICT,
+5122,Sound recording industries,3,detail,a_ICT,
+513,Publishing industries,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5131,"Newspaper, periodical, book and directory publishers",3,detail,a_ICT,
+5132,Software publishers,3,detail,a_ICT,
+516,Broadcasting and content providers,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5161,Radio and television broadcasting stations,3,detail,a_ICT,
+5162,"Media streaming distribution services, and other media networks and content providers",3,detail,a_ICT,
+517,Telecommunications,2,detail,a_ICT,
+518,"Computing infrastructure providers, data processing, web hosting, and related services",2,detail,a_ICT,
+519,"Web search portals, libraries, archives, and all other information services",2,detail,a_Accom_Rec,"Judgement call (kept from prototype): NAICS 519 mixes web search portals (GTAP 'cmn', i.e. a_ICT) with libraries and archives (GTAP 'ros', i.e. a_Accom_Rec)."
+51A,"Pay and specialty television, telecommunications and other information services",1,special aggregate,,"StatCan special aggregate overlapping 517, 518 and 519: never used. FIXED: the prototype counted it as a detailed industry, overstating Ontario ICT GDP by about one third."
+52,Finance and insurance,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+52BX,"Banking, monetary authorities and other depository credit intermediation",2,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+522B,Credit unions,2,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+52E,Other finance and insurance,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5222,Non-depository credit intermediation,3,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+52C,Financial auxiliaries,3,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+52D,Other financial intermediaries,3,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+526A,Funds and other financial vehicles (except securitization vehicles),3,detail,a_BusServ,"FIXED: the prototype mapped this to 'Financial Sector', which is not a sector in this GTAP aggregation (GTAP 'ofi' is in a_BusServ), so finance was silently dropped from all totals."
+5241,Insurance carriers,2,detail,a_BusServ,GTAP 'ins' (insurance) is in a_BusServ in this aggregation.
+53,Real estate and rental and leasing,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+531,Real estate,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5311,Lessors of real estate,3,detail,a_BusServ,
+531A,Offices of real estate agents and brokers and activities related to real estate,3,detail,a_BusServ,
+5311A,Owner-occupied dwellings,3,detail,a_Dwellings,Imputed rent of owner-occupied housing = GTAP 'dwe'.
+532,Rental and leasing services,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5321,Automotive equipment rental and leasing,3,detail,a_BusServ,
+532A,Rental and leasing services (except automotive equipment),3,detail,a_BusServ,
+533,Lessors of non-financial intangible assets (except copyrighted works),2,detail,a_BusServ,
+53A,Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works),1,special aggregate,,"StatCan special aggregate: overlaps other rows, never used."
+54,"Professional, scientific and technical services",1,aggregate,,Aggregate of the rows below it: not used (would double count).
+541A,"Legal, accounting and related services",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5411,Legal services,3,detail,a_BusServ,
+5412,"Accounting, tax preparation, bookkeeping and payroll services",3,detail,a_BusServ,
+5413,"Architectural, engineering and related services",2,detail,a_BusServ,
+541B,"Other professional, scientific and technical services including scientific research and development",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+5414,Specialized design services,3,detail,a_BusServ,
+5416,"Management, scientific and technical consulting services",3,detail,a_BusServ,
+5417,Scientific research and development services,3,detail,a_BusServ,
+5419,"Other professional, scientific and technical services",3,detail,a_BusServ,
+5415,Computer systems design and related services,2,detail,a_ICT,Computer systems design is information and communication in GTAP 'cmn'.
+5418,"Advertising, public relations, and related services",2,detail,a_BusServ,
+55,Management of companies and enterprises,1,detail,a_BusServ,
+56,"Administrative and support, waste management and remediation services",1,aggregate,,Aggregate of the rows below it: not used (would double count).
+561,Administrative and support services,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+561B,Other administrative and support services,3,aggregate,,Aggregate of the rows below it: not used (would double count).
+5611,Office administrative services,4,detail,a_BusServ,
+561A,Facilities and other support services,4,detail,a_BusServ,
+5613,Employment services,4,detail,a_BusServ,
+5614,Business support services,4,detail,a_BusServ,
+5615,Travel arrangement and reservation services,3,detail,a_Accom_Rec,"Judgement call (kept from prototype): GTAP places travel agencies (ISIC N79) in 'obs', i.e. a_BusServ."
+5616,Investigation and security services,3,detail,a_BusServ,
+5617,Services to buildings and dwellings,3,detail,a_BusServ,
+562,Waste management and remediation services,2,detail,a_OthUtil,GTAP 'wtr' includes waste management.
+61,Educational services,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+6111,Elementary and secondary schools,2,detail,a_GovServ,
+6112,Community colleges and C.E.G.E.P.s,2,detail,a_GovServ,
+6113,Universities,2,detail,a_GovServ,
+611A,Other educational services,2,detail,a_GovServ,
+62,Health care and social assistance,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+62X,Health care,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+621,Ambulatory health care services,3,detail,a_GovServ,
+622,Hospitals,3,detail,a_GovServ,
+623,Nursing and residential care facilities,3,detail,a_GovServ,
+624,Social assistance,2,detail,a_GovServ,
+71,"Arts, entertainment and recreation",1,aggregate,,Aggregate of the rows below it: not used (would double count).
+71A,"Performing arts, spectator sports and related industries, and heritage institutions",2,detail,a_Accom_Rec,
+713,"Amusement, gambling and recreation industries",2,aggregate,,Aggregate of the rows below it: not used (would double count).
+713A,Amusement and recreation industries,3,detail,a_Accom_Rec,
+7132,Gambling industries,3,detail,a_Accom_Rec,
+72,Accommodation and food services,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+721,Accommodation services,2,detail,a_Accom_Rec,
+722,Food services and drinking places,2,detail,a_Accom_Rec,
+81,Other services (except public administration),1,aggregate,,Aggregate of the rows below it: not used (would double count).
+811,Repair and maintenance,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+8111,Automotive repair and maintenance,3,detail,a_Ret_Whl,
+811A,Repair and maintenance (except automotive),3,detail,a_Ret_Whl,Judgement call (kept from prototype): GTAP places household-goods repair in 'ros' and machinery repair in manufacturing.
+812,Personal and laundry services,2,detail,a_Accom_Rec,
+813,"Religious, grant-making, civic, and professional and similar organizations",2,detail,a_Accom_Rec,
+814,Private households,2,detail,a_Accom_Rec,
+91,Public administration,1,aggregate,,Aggregate of the rows below it: not used (would double count).
+911,Federal government public administration,2,aggregate,,Aggregate of the rows below it: not used (would double count).
+9111,Defence services,3,detail,a_GovServ,
+911A,Federal government public administration (except defence),3,detail,a_GovServ,
+912,Provincial and territorial public administration,2,detail,a_GovServ,
+913,"Local, municipal and regional public administration",2,detail,a_GovServ,
+914,Indigenous public administration,2,detail,a_GovServ,

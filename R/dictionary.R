@@ -376,7 +376,8 @@ var_units <- function(v) {
   ## Aggregate sector codes used in this database
   "agricult=Agriculture", "frst_fsh=Forestry and fishing",
   "otherext=Mining and other extraction", "oil_gas=Oil and gas extraction",
-  "procfood=Processed food and beverages", "text_cloth=Textiles, apparel and leather",
+  "procfood=Processed food", "bevtbco=Beverages and tobacco",
+  "text_cloth=Textiles, apparel and leather",
   "wood_paper=Wood and paper products", "petrol=Refined petroleum and coke",
   "chemicals=Chemicals", "pharma=Pharmaceuticals",
   "rbr_plast=Rubber and plastics", "othminprds=Other non-metallic mineral products",

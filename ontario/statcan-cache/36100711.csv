@@ -1,0 +1,2224 @@
+"source_table","naics_code","industry","year","ontario","canada"
+"36-10-0711","T001","All industries",2017,764465,1990787.6
+"36-10-0711","T002","Goods-producing industries",2017,173735.3,548084.4
+"36-10-0711","T003","Services-producing industries",2017,590729.7,1442702.8
+"36-10-0711","T010","Industrial production",2017,116227.2,363083.3
+"36-10-0711","T011","Non-durable manufacturing industries",2017,38120.4,94156.5
+"36-10-0711","T012","Durable manufacturing industries",2017,53727.2,113155.7
+"36-10-0711","T013","Information and communication technology sector",2017,44817.3,92185.4
+"36-10-0711","T014","Information and communication technology, manufacturing",2017,1942,3751.1
+"36-10-0711","T015","Information and communication technology, services",2017,42875.3,88434.4
+"36-10-0711","T016","Energy sector",2017,17511.3,139849.3
+"36-10-0711","T018","Public sector",2017,154091.3,399680.5
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2017,7291.3,40458.2
+"36-10-0711","11A","Crop and animal production",2017,6223.6,30509.5
+"36-10-0711","111","Crop production",2017,4582,24115.4
+"36-10-0711","111X","Crop production (except cannabis)",2017,3995.3,21148.6
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2017,3074.3,19355.1
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2017,921.1,1793.6
+"36-10-0711","111CL","Cannabis production (licensed)",2017,131.4,203
+"36-10-0711","111CU","Cannabis production (unlicensed)",2017,455.3,2763.8
+"36-10-0711","112","Animal production and aquaculture",2017,1641.6,6394.1
+"36-10-0711","112A","Animal production (except aquaculture)",2017,1625.6,5679
+"36-10-0711","1125","Aquaculture",2017,16,715.2
+"36-10-0711","113","Forestry and logging",2017,439.9,4514.8
+"36-10-0711","114","Fishing, hunting and trapping",2017,40.5,2405.2
+"36-10-0711","115","Support activities for agriculture and forestry",2017,587.2,3029
+"36-10-0711","115A","Support activities for crop and animal production",2017,300.5,1151.7
+"36-10-0711","1153","Support activities for forestry",2017,286.7,1877.4
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2017,7685.1,104850.1
+"36-10-0711","211","Oil and gas extraction",2017,124.8,62707.4
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2017,124.8,29492.9
+"36-10-0711","21114","Oil sands extraction",2017,0,33214.5
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2017,6445.5,28226.9
+"36-10-0711","2121","Coal mining",2017,0,4342.7
+"36-10-0711","2122","Metal ore mining",2017,5063.2,15925
+"36-10-0711","21221","Iron ore mining",2017,0,3025.8
+"36-10-0711","21222","Gold and silver ore mining",2017,2331.4,4991.4
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2017,2559.2,6558.5
+"36-10-0711","21229","Other metal ore mining",2017,172.6,1349.3
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2017,1382.2,7959
+"36-10-0711","21231","Stone mining and quarrying",2017,418.4,1026.9
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2017,345,1047.2
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2017,618.8,5884.8
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2017,618.8,2381.6
+"36-10-0711","212396","Potash mining",2017,0,3503.2
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2017,1114.8,13916.2
+"36-10-0711","21311A","Support activities for oil and gas extraction",2017,103.7,10556.2
+"36-10-0711","21311B","Support activities for mining",2017,1011.2,3359.9
+"36-10-0711","22","Utilities",2017,14055.3,44197.7
+"36-10-0711","2211","Electric power generation, transmission and distribution",2017,10505.4,35362.7
+"36-10-0711","2212","Natural gas distribution",2017,2243.6,5090.4
+"36-10-0711","2213","Water, sewage and other systems",2017,1306.3,3744.7
+"36-10-0711","23","Construction",2017,52856.1,151266.3
+"36-10-0711","23A","Residential building construction",2017,23422.7,53554.7
+"36-10-0711","23B","Non-residential building construction",2017,9068,20808.1
+"36-10-0711","23X","Engineering and other construction activities",2017,9695.4,51248.4
+"36-10-0711","23D","Repair construction",2017,10670,25655.2
+"36-10-0711","31-33","Manufacturing",2017,91847.6,207312.2
+"36-10-0711","311","Food manufacturing",2017,10582.6,27250.3
+"36-10-0711","3111","Animal food manufacturing",2017,779.3,1589
+"36-10-0711","3112","Grain and oilseed milling",2017,628.3,1897
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2017,850.2,1498.9
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2017,848.3,2321.1
+"36-10-0711","3115","Dairy product manufacturing",2017,1451.6,3597.5
+"36-10-0711","3116","Meat product manufacturing",2017,2375.4,7208.4
+"36-10-0711","3117","Seafood product preparation and packaging",2017,48.8,1395.6
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2017,1987.6,4033.1
+"36-10-0711","3119","Other food manufacturing",2017,1613,3709.6
+"36-10-0711","312","Beverage and tobacco product manufacturing",2017,2833.4,7163.2
+"36-10-0711","31211","Soft drink and ice manufacturing",2017,712.5,1464.9
+"36-10-0711","31212","Breweries",2017,1604.8,3371.6
+"36-10-0711","3121A","Wineries and distilleries",2017,302.5,981.8
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2017,213.6,1344.9
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2017,928.7,2456.5
+"36-10-0711","321","Wood product manufacturing",2017,1902.9,11121.5
+"36-10-0711","3211","Sawmills and wood preservation",2017,525.6,5420.9
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2017,597.9,2875.3
+"36-10-0711","3219","Other wood product manufacturing",2017,779.4,2825.2
+"36-10-0711","322","Paper manufacturing",2017,2828.1,8836.5
+"36-10-0711","3221","Pulp, paper and paperboard mills",2017,876.9,5289.8
+"36-10-0711","3222","Converted paper product manufacturing",2017,1951.2,3546.8
+"36-10-0711","323","Printing and related support activities",2017,2343,4455.4
+"36-10-0711","324","Petroleum and coal product manufacturing",2017,3904,12569.5
+"36-10-0711","32411","Petroleum refineries",2017,3180.2,11282.1
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2017,723.7,1287.3
+"36-10-0711","325","Chemical manufacturing",2017,9135.3,20746.7
+"36-10-0711","3251","Basic chemical manufacturing",2017,1775.3,5784.6
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2017,3834.5,7885.8
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2017,1173,3501.7
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2017,2661.5,4384
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2017,211.1,1784.2
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2017,3314.3,5292.4
+"36-10-0711","326","Plastics and rubber products manufacturing",2017,5565.4,10678.2
+"36-10-0711","327","Non-metallic mineral product manufacturing",2017,3046.2,6590.4
+"36-10-0711","331","Primary metal manufacturing",2017,5120.1,12461.8
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2017,2233.5,2867
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2017,1010.1,1410.1
+"36-10-0711","3313","Alumina and aluminum production and processing",2017,418.6,3924.9
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2017,1035.4,3304.2
+"36-10-0711","3315","Foundries",2017,422.4,955.6
+"36-10-0711","332","Fabricated metal product manufacturing",2017,6990.9,15267.7
+"36-10-0711","333","Machinery manufacturing",2017,7085.7,15764.1
+"36-10-0711","334","Computer and electronic product manufacturing",2017,3336.8,6535.6
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2017,1893.1,4061
+"36-10-0711","336","Transportation equipment manufacturing",2017,19687.9,31316.7
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2017,16534.2,18763
+"36-10-0711","3361","Motor vehicle manufacturing",2017,8065.5,8742.7
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2017,286.9,1166.3
+"36-10-0711","3363","Motor vehicle parts manufacturing",2017,8181.8,8853.8
+"36-10-0711","3364","Aerospace product and parts manufacturing",2017,2199.7,9380.7
+"36-10-0711","3365","Railroad rolling stock manufacturing",2017,329.7,555.4
+"36-10-0711","3366","Ship and boat building",2017,64.7,956.1
+"36-10-0711","3369","Other transportation equipment manufacturing",2017,559.5,1661.4
+"36-10-0711","337","Furniture and related product manufacturing",2017,2370.8,5058
+"36-10-0711","339","Miscellaneous manufacturing",2017,2292.8,4978.7
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2017,914.4,1974.9
+"36-10-0711","3399","Other miscellaneous manufacturing",2017,1378.4,3004
+"36-10-0711","41","Wholesale trade",2017,49200.2,105490.7
+"36-10-0711","411","Farm product merchant wholesalers",2017,668.6,2341.1
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2017,398.8,4484.5
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2017,6510.1,13274.3
+"36-10-0711","414","Personal and household goods merchant wholesalers",2017,7637.9,15615.3
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2017,6722.5,10845.3
+"36-10-0711","416","Building material and supplies merchant wholesalers",2017,6839.3,15974
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2017,13233,28003.7
+"36-10-0711","418","Miscellaneous merchant wholesalers",2017,5378.2,11492.9
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2017,1811.8,3460
+"36-10-0711","44-45","Retail trade",2017,36197.3,102302.5
+"36-10-0711","441","Motor vehicle and parts dealers",2017,5302,17538.7
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2017,2875.5,8328.8
+"36-10-0711","445","Food and beverage retailers",2017,7042.5,20037.3
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2017,2691.3,7127.8
+"36-10-0711","455","General merchandise retailers",2017,4430.1,11226
+"36-10-0711","456","Health and personal care retailers",2017,3889.1,11530.1
+"36-10-0711","457","Gasoline stations and fuel vendors",2017,2632.9,7721.4
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2017,4166.6,9834.6
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2017,3167.2,8957.5
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2017,2768.2,7750.8
+"36-10-0711","459BL","Cannabis retailers (licensed)",2017,0,0
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2017,399,1206.7
+"36-10-0711","4AA","Retail trade (except cannabis)",2017,35798.4,101095.9
+"36-10-0711","48-49","Transportation and warehousing",2017,31122.7,92585.4
+"36-10-0711","481","Air transportation",2017,3541.1,10303.2
+"36-10-0711","482","Rail transportation",2017,2495.6,9621.7
+"36-10-0711","483","Water transportation",2017,231.8,1787.1
+"36-10-0711","484","Truck transportation",2017,7393.4,21617
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2017,3840.1,9890.3
+"36-10-0711","4851","Urban transit systems",2017,2636.3,6222.1
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2017,745.3,2486.7
+"36-10-0711","4853","Taxi and limousine service",2017,458.5,1181.4
+"36-10-0711","486","Pipeline transportation",2017,1181,9158.5
+"36-10-0711","486A","Crude oil and other pipeline transportation",2017,341.8,4297.2
+"36-10-0711","4862","Pipeline transportation of natural gas",2017,839.2,4861.3
+"36-10-0711","488","Support activities for transportation",2017,6998.5,18228.5
+"36-10-0711","49A","Postal service, couriers and messengers",2017,4061.8,8352.1
+"36-10-0711","491","Postal service",2017,2365.9,4095
+"36-10-0711","492","Couriers and messengers",2017,1695.8,4256.7
+"36-10-0711","493","Warehousing and storage",2017,1379.4,3626.6
+"36-10-0711","51","Information and cultural industries",2017,29151.9,62004.6
+"36-10-0711","512","Motion picture and sound recording industries",2017,2080.5,4413.4
+"36-10-0711","5121","Motion picture and video industries",2017,1809.4,4043.7
+"36-10-0711","5122","Sound recording industries",2017,271.1,369.6
+"36-10-0711","513","Publishing industries",2017,5718,10542.8
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2017,1987.1,3722.5
+"36-10-0711","5132","Software publishers",2017,3730.9,6820.2
+"36-10-0711","516","Broadcasting and content providers",2017,2947.9,5197.3
+"36-10-0711","5161","Radio and television broadcasting stations",2017,1197.1,2905.1
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2017,1750.8,2292.3
+"36-10-0711","517","Telecommunications",2017,14875,36166.1
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2017,2217.1,3304.1
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2017,1313.4,2381.1
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2017,17939.2,40839.6
+"36-10-0711","52","Finance and insurance",2017,71039.2,134991.2
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2017,38899.9,69639.3
+"36-10-0711","522B","Credit unions",2017,775,4560.8
+"36-10-0711","52E","Other finance and insurance",2017,19471,38148.9
+"36-10-0711","5222","Non-depository credit intermediation",2017,2911.8,5365.1
+"36-10-0711","52C","Financial auxiliaries",2017,13963.1,27622.1
+"36-10-0711","52D","Other financial intermediaries",2017,1228.7,2297.3
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2017,1367.4,2864.8
+"36-10-0711","5241","Insurance carriers",2017,11893.4,22642.3
+"36-10-0711","53","Real estate and rental and leasing",2017,99654.1,257949.1
+"36-10-0711","531","Real estate",2017,94477,244645.1
+"36-10-0711","5311","Lessors of real estate",2017,26062.8,66423.3
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2017,7746.3,16122.4
+"36-10-0711","5311A","Owner-occupied dwellings",2017,60667.8,162099.3
+"36-10-0711","532","Rental and leasing services",2017,4172.4,11429.9
+"36-10-0711","5321","Automotive equipment rental and leasing",2017,1681.6,4005.4
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2017,2490.8,7424.7
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2017,1004.8,1874.1
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2017,3495.6,9298.7
+"36-10-0711","54","Professional, scientific and technical services",2017,53985.7,119865
+"36-10-0711","541A","Legal, accounting and related services",2017,12886.1,28678.9
+"36-10-0711","5411","Legal services",2017,7069.1,15267
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2017,5817.1,13412.4
+"36-10-0711","5413","Architectural, engineering and related services",2017,7900.1,23749.5
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2017,14121.6,29860.2
+"36-10-0711","5414","Specialized design services",2017,780.4,1543.3
+"36-10-0711","5416","Management, scientific and technical consulting services",2017,6772,13977.9
+"36-10-0711","5417","Scientific research and development services",2017,2672.8,6017
+"36-10-0711","5419","Other professional, scientific and technical services",2017,3896.4,8322.2
+"36-10-0711","5415","Computer systems design and related services",2017,15563.7,31768.2
+"36-10-0711","5418","Advertising, public relations, and related services",2017,3514.2,5808.1
+"36-10-0711","55","Management of companies and enterprises",2017,4045.6,9113.5
+"36-10-0711","56","Administrative and support, waste management and remediation services",2017,25050.2,56279.7
+"36-10-0711","561","Administrative and support services",2017,22410.9,49556
+"36-10-0711","561B","Other administrative and support services",2017,14559.7,31072.8
+"36-10-0711","5611","Office administrative services",2017,3611.9,9020.3
+"36-10-0711","561A","Facilities and other support services",2017,3376.4,8072.4
+"36-10-0711","5613","Employment services",2017,4790.9,8484.5
+"36-10-0711","5614","Business support services",2017,2780.5,5495.7
+"36-10-0711","5615","Travel arrangement and reservation services",2017,1377.5,2981.3
+"36-10-0711","5616","Investigation and security services",2017,2049.3,5069.1
+"36-10-0711","5617","Services to buildings and dwellings",2017,4424.4,10432.7
+"36-10-0711","562","Waste management and remediation services",2017,2639.2,6723.3
+"36-10-0711","61","Educational services",2017,44435.2,109030.5
+"36-10-0711","6111","Elementary and secondary schools",2017,24743.1,59428.1
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2017,3057.7,9151.8
+"36-10-0711","6113","Universities",2017,14353.6,35229.8
+"36-10-0711","611A","Other educational services",2017,2280.8,5220.9
+"36-10-0711","62","Health care and social assistance",2017,53441.5,148359.4
+"36-10-0711","62X","Health care",2017,47508,132927
+"36-10-0711","621","Ambulatory health care services",2017,20463.4,58731.2
+"36-10-0711","622","Hospitals",2017,19519.5,52869.8
+"36-10-0711","623","Nursing and residential care facilities",2017,7525.1,21325.7
+"36-10-0711","624","Social assistance",2017,5933.5,15432.6
+"36-10-0711","71","Arts, entertainment and recreation",2017,6304.3,15604.8
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2017,2892.2,7053.2
+"36-10-0711","713","Amusement, gambling and recreation industries",2017,3412.1,8551.7
+"36-10-0711","713A","Amusement and recreation industries",2017,2369,5838.8
+"36-10-0711","7132","Gambling industries",2017,1043.1,2712.9
+"36-10-0711","72","Accommodation and food services",2017,15875.7,45989.6
+"36-10-0711","721","Accommodation services",2017,3764.6,12946.8
+"36-10-0711","722","Food services and drinking places",2017,12111.1,33042.7
+"36-10-0711","81","Other services (except public administration)",2017,15011.4,40846.7
+"36-10-0711","811","Repair and maintenance",2017,4554,14834.9
+"36-10-0711","8111","Automotive repair and maintenance",2017,2731.6,8034.7
+"36-10-0711","811A","Repair and maintenance (except automotive)",2017,1822.4,6800.1
+"36-10-0711","812","Personal and laundry services",2017,3160.3,8857.4
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2017,5944.1,13785.2
+"36-10-0711","814","Private households",2017,1353.1,3369.4
+"36-10-0711","91","Public administration",2017,56214.7,142290.5
+"36-10-0711","911","Federal government public administration",2017,24209,50867
+"36-10-0711","9111","Defence services",2017,6244.1,14268.5
+"36-10-0711","911A","Federal government public administration (except defence)",2017,17964.8,36598.5
+"36-10-0711","912","Provincial and territorial public administration",2017,10720.4,37342.8
+"36-10-0711","913","Local, municipal and regional public administration",2017,20363.2,49387.1
+"36-10-0711","914","Indigenous public administration",2017,922.2,4693.6
+"36-10-0711","T001","All industries",2018,789828.1,2048057.6
+"36-10-0711","T002","Goods-producing industries",2018,181145.3,564510
+"36-10-0711","T003","Services-producing industries",2018,608674.2,1483561.2
+"36-10-0711","T010","Industrial production",2018,120054.4,375628.1
+"36-10-0711","T011","Non-durable manufacturing industries",2018,39328.9,96331.1
+"36-10-0711","T012","Durable manufacturing industries",2018,55832.5,117354.8
+"36-10-0711","T013","Information and communication technology sector",2018,48645.7,98559.5
+"36-10-0711","T014","Information and communication technology, manufacturing",2018,2016.7,3736.7
+"36-10-0711","T015","Information and communication technology, services",2018,46629.5,94825.5
+"36-10-0711","T016","Energy sector",2018,18634.2,146654.2
+"36-10-0711","T018","Public sector",2018,159230.7,413023.7
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2018,7547.3,40270.5
+"36-10-0711","11A","Crop and animal production",2018,6452.7,30162.3
+"36-10-0711","111","Crop production",2018,4823.9,23650.5
+"36-10-0711","111X","Crop production (except cannabis)",2018,4003.4,20200.4
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2018,3028.4,18326.3
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2018,975.5,1872.4
+"36-10-0711","111CL","Cannabis production (licensed)",2018,395,683.9
+"36-10-0711","111CU","Cannabis production (unlicensed)",2018,465.6,2834.4
+"36-10-0711","112","Animal production and aquaculture",2018,1620.3,6527.6
+"36-10-0711","112A","Animal production (except aquaculture)",2018,1612.7,5847.1
+"36-10-0711","1125","Aquaculture",2018,8.5,683.5
+"36-10-0711","113","Forestry and logging",2018,482.7,4680.4
+"36-10-0711","114","Fishing, hunting and trapping",2018,34.6,2254.3
+"36-10-0711","115","Support activities for agriculture and forestry",2018,578.3,3159.8
+"36-10-0711","115A","Support activities for crop and animal production",2018,298.9,1176.5
+"36-10-0711","1153","Support activities for forestry",2018,279.3,1983.7
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2018,7680.6,109540.1
+"36-10-0711","211","Oil and gas extraction",2018,120.2,66594.3
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2018,120.2,31373.6
+"36-10-0711","21114","Oil sands extraction",2018,0,35339
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2018,6287.6,27505.9
+"36-10-0711","2121","Coal mining",2018,0,4256.2
+"36-10-0711","2122","Metal ore mining",2018,4809.9,14938
+"36-10-0711","21221","Iron ore mining",2018,0,3265.4
+"36-10-0711","21222","Gold and silver ore mining",2018,2487.7,5323.3
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2018,2168.6,5461.5
+"36-10-0711","21229","Other metal ore mining",2018,177.9,956.3
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2018,1483.8,8311.1
+"36-10-0711","21231","Stone mining and quarrying",2018,445.4,1069.8
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2018,392.9,1130.1
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2018,646.3,6114.9
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2018,646.3,2251.6
+"36-10-0711","212396","Potash mining",2018,0,3863.3
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2018,1282.2,15472.3
+"36-10-0711","21311A","Support activities for oil and gas extraction",2018,138.5,11733.8
+"36-10-0711","21311B","Support activities for mining",2018,1144,3739
+"36-10-0711","22","Utilities",2018,14330.4,45194
+"36-10-0711","2211","Electric power generation, transmission and distribution",2018,10537.1,35939.7
+"36-10-0711","2212","Natural gas distribution",2018,2499.2,5542.8
+"36-10-0711","2213","Water, sewage and other systems",2018,1302.9,3721.8
+"36-10-0711","23","Construction",2018,56449,155681.4
+"36-10-0711","23A","Residential building construction",2018,23768.1,55152
+"36-10-0711","23B","Non-residential building construction",2018,9853.2,22810.9
+"36-10-0711","23X","Engineering and other construction activities",2018,11024.6,50182.6
+"36-10-0711","23D","Repair construction",2018,11799.1,27523.4
+"36-10-0711","31-33","Manufacturing",2018,95159.5,213675.2
+"36-10-0711","311","Food manufacturing",2018,10819.6,27258.4
+"36-10-0711","3111","Animal food manufacturing",2018,745.2,1513.9
+"36-10-0711","3112","Grain and oilseed milling",2018,592.1,1917.9
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2018,913.4,1636.9
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2018,844.5,2186.8
+"36-10-0711","3115","Dairy product manufacturing",2018,1294.7,3421.7
+"36-10-0711","3116","Meat product manufacturing",2018,2311.5,6988.3
+"36-10-0711","3117","Seafood product preparation and packaging",2018,48.9,1404.6
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2018,2349.5,4302.5
+"36-10-0711","3119","Other food manufacturing",2018,1725.8,3906.7
+"36-10-0711","312","Beverage and tobacco product manufacturing",2018,2682.9,7095
+"36-10-0711","31211","Soft drink and ice manufacturing",2018,702.1,1501.8
+"36-10-0711","31212","Breweries",2018,1511,3252.9
+"36-10-0711","3121A","Wineries and distilleries",2018,284.7,1053.6
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2018,186.6,1291.4
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2018,957.9,2625.7
+"36-10-0711","321","Wood product manufacturing",2018,1817.8,10954
+"36-10-0711","3211","Sawmills and wood preservation",2018,495.6,5121.3
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2018,585.2,2971.9
+"36-10-0711","3219","Other wood product manufacturing",2018,736.6,2867
+"36-10-0711","322","Paper manufacturing",2018,2826.4,8634.1
+"36-10-0711","3221","Pulp, paper and paperboard mills",2018,854,5094
+"36-10-0711","3222","Converted paper product manufacturing",2018,1975.7,3548
+"36-10-0711","323","Printing and related support activities",2018,2218.7,4364
+"36-10-0711","324","Petroleum and coal product manufacturing",2018,4591.1,13413.9
+"36-10-0711","32411","Petroleum refineries",2018,3905.3,12185.3
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2018,679.7,1222.8
+"36-10-0711","325","Chemical manufacturing",2018,9668.7,22269.7
+"36-10-0711","3251","Basic chemical manufacturing",2018,1750.8,5972
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2018,4191.9,8717.1
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2018,1474.9,4220.5
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2018,2712.6,4491.6
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2018,245.9,1907.6
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2018,3483.7,5688
+"36-10-0711","326","Plastics and rubber products manufacturing",2018,5499.2,10607.2
+"36-10-0711","327","Non-metallic mineral product manufacturing",2018,3073.2,6917.1
+"36-10-0711","331","Primary metal manufacturing",2018,5427.9,12969.3
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2018,2093.3,2746.5
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2018,979.1,1440.5
+"36-10-0711","3313","Alumina and aluminum production and processing",2018,553.7,4157.1
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2018,1360.5,3606.3
+"36-10-0711","3315","Foundries",2018,494.6,1074.1
+"36-10-0711","332","Fabricated metal product manufacturing",2018,7361.4,16011.6
+"36-10-0711","333","Machinery manufacturing",2018,7731.6,17036.5
+"36-10-0711","334","Computer and electronic product manufacturing",2018,3701.5,6850
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2018,1879.2,4145.1
+"36-10-0711","336","Transportation equipment manufacturing",2018,19894.2,32109.5
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2018,16652.4,19229.9
+"36-10-0711","3361","Motor vehicle manufacturing",2018,7688.9,8533.1
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2018,348.3,1239.6
+"36-10-0711","3363","Motor vehicle parts manufacturing",2018,8577.7,9419.6
+"36-10-0711","3364","Aerospace product and parts manufacturing",2018,2059.3,9509.8
+"36-10-0711","3365","Railroad rolling stock manufacturing",2018,372,598.6
+"36-10-0711","3366","Ship and boat building",2018,58.8,874.5
+"36-10-0711","3369","Other transportation equipment manufacturing",2018,746.1,1885.5
+"36-10-0711","337","Furniture and related product manufacturing",2018,2540.4,5285.3
+"36-10-0711","339","Miscellaneous manufacturing",2018,2391,5085.4
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2018,1034.9,2052.6
+"36-10-0711","3399","Other miscellaneous manufacturing",2018,1358.7,3034.8
+"36-10-0711","41","Wholesale trade",2018,50914.9,108946.3
+"36-10-0711","411","Farm product merchant wholesalers",2018,667.4,2371.6
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2018,418.3,4822.7
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2018,6686.4,13789
+"36-10-0711","414","Personal and household goods merchant wholesalers",2018,8237.5,16537
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2018,6389.8,10600.9
+"36-10-0711","416","Building material and supplies merchant wholesalers",2018,6979.3,16026.3
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2018,14030.5,29175.9
+"36-10-0711","418","Miscellaneous merchant wholesalers",2018,5663.2,12088.2
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2018,1843.2,3548.5
+"36-10-0711","44-45","Retail trade",2018,37184.5,105049.7
+"36-10-0711","441","Motor vehicle and parts dealers",2018,5641.5,18234.4
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2018,2919.4,8468.8
+"36-10-0711","445","Food and beverage retailers",2018,7023.4,20377.9
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2018,2661,7036
+"36-10-0711","455","General merchandise retailers",2018,4573.6,11539.4
+"36-10-0711","456","Health and personal care retailers",2018,4139.3,12101.5
+"36-10-0711","457","Gasoline stations and fuel vendors",2018,2651.5,7984.3
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2018,4263.7,10136.4
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2018,3317.1,9184.5
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2018,2897.9,7929.8
+"36-10-0711","459BL","Cannabis retailers (licensed)",2018,7.3,11.6
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2018,411.8,1243.1
+"36-10-0711","4AA","Retail trade (except cannabis)",2018,36765.4,103795.2
+"36-10-0711","48-49","Transportation and warehousing",2018,31685.8,94349.1
+"36-10-0711","481","Air transportation",2018,3701.4,10544.8
+"36-10-0711","482","Rail transportation",2018,2647,10373.1
+"36-10-0711","483","Water transportation",2018,234.4,1780.2
+"36-10-0711","484","Truck transportation",2018,7199,20750.4
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2018,4170.9,10570
+"36-10-0711","4851","Urban transit systems",2018,2790.3,6724.7
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2018,835.7,2486.6
+"36-10-0711","4853","Taxi and limousine service",2018,547.9,1369.4
+"36-10-0711","486","Pipeline transportation",2018,1232.4,9535.3
+"36-10-0711","486A","Crude oil and other pipeline transportation",2018,347.3,4218.6
+"36-10-0711","4862","Pipeline transportation of natural gas",2018,885.8,5334
+"36-10-0711","488","Support activities for transportation",2018,6799.9,18241.2
+"36-10-0711","49A","Postal service, couriers and messengers",2018,4113.4,8598.6
+"36-10-0711","491","Postal service",2018,2382.4,4189.4
+"36-10-0711","492","Couriers and messengers",2018,1731.1,4409.3
+"36-10-0711","493","Warehousing and storage",2018,1592.8,3987.4
+"36-10-0711","51","Information and cultural industries",2018,30609.7,64691
+"36-10-0711","512","Motion picture and sound recording industries",2018,2118.9,4597.9
+"36-10-0711","5121","Motion picture and video industries",2018,1846.4,4210.6
+"36-10-0711","5122","Sound recording industries",2018,272.4,387
+"36-10-0711","513","Publishing industries",2018,6240.7,11104.4
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2018,1762.1,3257
+"36-10-0711","5132","Software publishers",2018,4478,7846.1
+"36-10-0711","516","Broadcasting and content providers",2018,3099.6,5351.1
+"36-10-0711","5161","Radio and television broadcasting stations",2018,1274.5,3004.3
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2018,1825.3,2346.5
+"36-10-0711","517","Telecommunications",2018,15342.1,37578.6
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2018,2509.8,3694.4
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2018,1293.7,2364.7
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2018,18457.8,42285.3
+"36-10-0711","52","Finance and insurance",2018,72894,138364.9
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2018,40154.2,71334.6
+"36-10-0711","522B","Credit unions",2018,820.6,4735.1
+"36-10-0711","52E","Other finance and insurance",2018,20105.9,39483.4
+"36-10-0711","5222","Non-depository credit intermediation",2018,3040.9,5604.9
+"36-10-0711","52C","Financial auxiliaries",2018,14445.2,28561.9
+"36-10-0711","52D","Other financial intermediaries",2018,1198.3,2252.7
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2018,1422.3,3065.4
+"36-10-0711","5241","Insurance carriers",2018,11815.7,22814.9
+"36-10-0711","53","Real estate and rental and leasing",2018,101778.7,264431.8
+"36-10-0711","531","Real estate",2018,96197.7,250354.1
+"36-10-0711","5311","Lessors of real estate",2018,26724.5,68635.7
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2018,6969.9,14625.8
+"36-10-0711","5311A","Owner-occupied dwellings",2018,62466.1,167045.4
+"36-10-0711","532","Rental and leasing services",2018,4476.1,12041.7
+"36-10-0711","5321","Automotive equipment rental and leasing",2018,1748.7,4257.2
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2018,2727.6,7784.9
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2018,1104.8,2036.5
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2018,3832.5,9821.7
+"36-10-0711","54","Professional, scientific and technical services",2018,57384.8,125459.3
+"36-10-0711","541A","Legal, accounting and related services",2018,13396.2,29734.6
+"36-10-0711","5411","Legal services",2018,7263.3,15668.8
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2018,6133.4,14066.9
+"36-10-0711","5413","Architectural, engineering and related services",2018,8409.3,24227.6
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2018,14927.2,31152.3
+"36-10-0711","5414","Specialized design services",2018,814.7,1584.1
+"36-10-0711","5416","Management, scientific and technical consulting services",2018,7071.8,14519.8
+"36-10-0711","5417","Scientific research and development services",2018,2958.6,6504.5
+"36-10-0711","5419","Other professional, scientific and technical services",2018,4081.9,8546
+"36-10-0711","5415","Computer systems design and related services",2018,17083.4,34516.9
+"36-10-0711","5418","Advertising, public relations, and related services",2018,3574.8,5842.9
+"36-10-0711","55","Management of companies and enterprises",2018,2884.2,6831.5
+"36-10-0711","56","Administrative and support, waste management and remediation services",2018,26167.4,58034.2
+"36-10-0711","561","Administrative and support services",2018,23264.2,50764.7
+"36-10-0711","561B","Other administrative and support services",2018,15010.8,31397
+"36-10-0711","5611","Office administrative services",2018,3500.1,8439.6
+"36-10-0711","561A","Facilities and other support services",2018,3663.3,8463.3
+"36-10-0711","5613","Employment services",2018,4919.5,8791
+"36-10-0711","5614","Business support services",2018,2928.8,5705.7
+"36-10-0711","5615","Travel arrangement and reservation services",2018,1396.1,3036.4
+"36-10-0711","5616","Investigation and security services",2018,2332.6,5565.4
+"36-10-0711","5617","Services to buildings and dwellings",2018,4530.2,10776.5
+"36-10-0711","562","Waste management and remediation services",2018,2905.2,7275.7
+"36-10-0711","61","Educational services",2018,45880.8,112886.5
+"36-10-0711","6111","Elementary and secondary schools",2018,25512.8,61520.4
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2018,3332.6,9743.3
+"36-10-0711","6113","Universities",2018,14688.3,36185.9
+"36-10-0711","611A","Other educational services",2018,2348.4,5438.5
+"36-10-0711","62","Health care and social assistance",2018,55169.7,153279.3
+"36-10-0711","62X","Health care",2018,48855.6,136989.8
+"36-10-0711","621","Ambulatory health care services",2018,21073.4,60278.9
+"36-10-0711","622","Hospitals",2018,19859.8,54249.3
+"36-10-0711","623","Nursing and residential care facilities",2018,7924.4,22467
+"36-10-0711","624","Social assistance",2018,6312.8,16287.9
+"36-10-0711","71","Arts, entertainment and recreation",2018,6334.6,15913.8
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2018,2914.2,7148
+"36-10-0711","713","Amusement, gambling and recreation industries",2018,3420.5,8765.9
+"36-10-0711","713A","Amusement and recreation industries",2018,2363.3,5959
+"36-10-0711","7132","Gambling industries",2018,1057.2,2806.9
+"36-10-0711","72","Accommodation and food services",2018,16399.7,47032.7
+"36-10-0711","721","Accommodation services",2018,4012.8,13810.2
+"36-10-0711","722","Food services and drinking places",2018,12390.7,33238.8
+"36-10-0711","81","Other services (except public administration)",2018,15228,41484.8
+"36-10-0711","811","Repair and maintenance",2018,4633.5,15070.6
+"36-10-0711","8111","Automotive repair and maintenance",2018,2792.9,8088.5
+"36-10-0711","811A","Repair and maintenance (except automotive)",2018,1840.3,6984.4
+"36-10-0711","812","Personal and laundry services",2018,3342.8,9105.3
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2018,5933.8,14031.3
+"36-10-0711","814","Private households",2018,1319,3280.9
+"36-10-0711","91","Public administration",2018,58180.1,146860.4
+"36-10-0711","911","Federal government public administration",2018,25468.7,53214.9
+"36-10-0711","9111","Defence services",2018,6626.3,14771.7
+"36-10-0711","911A","Federal government public administration (except defence)",2018,18844.2,38443
+"36-10-0711","912","Provincial and territorial public administration",2018,10959.7,37993.4
+"36-10-0711","913","Local, municipal and regional public administration",2018,20762.8,50708.8
+"36-10-0711","914","Indigenous public administration",2018,995.8,4961
+"36-10-0711","T001","All industries",2019,807583.1,2089292.9
+"36-10-0711","T002","Goods-producing industries",2019,181223.8,566408.6
+"36-10-0711","T003","Services-producing industries",2019,626362.8,1522945.9
+"36-10-0711","T010","Industrial production",2019,119736.7,375852.1
+"36-10-0711","T011","Non-durable manufacturing industries",2019,38738.8,95321.9
+"36-10-0711","T012","Durable manufacturing industries",2019,55894.7,118322.3
+"36-10-0711","T013","Information and communication technology sector",2019,53014.3,105720
+"36-10-0711","T014","Information and communication technology, manufacturing",2019,1995.6,3745.8
+"36-10-0711","T015","Information and communication technology, services",2019,51027.2,101987.5
+"36-10-0711","T016","Energy sector",2019,18284.6,147355.5
+"36-10-0711","T018","Public sector",2019,161030.7,420956.9
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2019,7829.3,41290.6
+"36-10-0711","11A","Crop and animal production",2019,6760.7,31835.9
+"36-10-0711","111","Crop production",2019,5007,24897.9
+"36-10-0711","111X","Crop production (except cannabis)",2019,3763.5,20254.9
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2019,2668.7,18225.8
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2019,1092.4,2029.4
+"36-10-0711","111CL","Cannabis production (licensed)",2019,1306.4,3316.1
+"36-10-0711","111CU","Cannabis production (unlicensed)",2019,379.1,2339.3
+"36-10-0711","112","Animal production and aquaculture",2019,1744.4,6929.1
+"36-10-0711","112A","Animal production (except aquaculture)",2019,1736.3,6248.8
+"36-10-0711","1125","Aquaculture",2019,9.1,683.6
+"36-10-0711","113","Forestry and logging",2019,473.2,4064
+"36-10-0711","114","Fishing, hunting and trapping",2019,30.6,2331.2
+"36-10-0711","115","Support activities for agriculture and forestry",2019,568.8,3121.6
+"36-10-0711","115A","Support activities for crop and animal production",2019,310.1,1205.4
+"36-10-0711","1153","Support activities for forestry",2019,258.9,1917
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2019,7407.4,108436.5
+"36-10-0711","211","Oil and gas extraction",2019,118.9,67168.3
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2019,118.9,31892.6
+"36-10-0711","21114","Oil sands extraction",2019,0,35247.6
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2019,6115.4,27028.1
+"36-10-0711","2121","Coal mining",2019,0,4129.9
+"36-10-0711","2122","Metal ore mining",2019,4797.6,15282
+"36-10-0711","21221","Iron ore mining",2019,0,3403.5
+"36-10-0711","21222","Gold and silver ore mining",2019,2287.1,5323.5
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2019,2284.1,5750.5
+"36-10-0711","21229","Other metal ore mining",2019,212,885.3
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2019,1304.5,7581.7
+"36-10-0711","21231","Stone mining and quarrying",2019,411.3,1035.7
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2019,405.3,1133.1
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2019,489.9,5414.5
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2019,489.9,1935.4
+"36-10-0711","212396","Potash mining",2019,0,3479.5
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2019,1174.4,14219.1
+"36-10-0711","21311A","Support activities for oil and gas extraction",2019,129.6,10825.4
+"36-10-0711","21311B","Support activities for mining",2019,1045.1,3391.9
+"36-10-0711","22","Utilities",2019,14506.1,46131.5
+"36-10-0711","2211","Electric power generation, transmission and distribution",2019,10600.8,36683.3
+"36-10-0711","2212","Natural gas distribution",2019,2627.6,5824.9
+"36-10-0711","2213","Water, sewage and other systems",2019,1302.2,3653
+"36-10-0711","23","Construction",2019,56884,156814.7
+"36-10-0711","23A","Residential building construction",2019,23749.2,54349.1
+"36-10-0711","23B","Non-residential building construction",2019,9450,23127.2
+"36-10-0711","23X","Engineering and other construction activities",2019,10939.5,50540.1
+"36-10-0711","23D","Repair construction",2019,12767.4,28822.9
+"36-10-0711","31-33","Manufacturing",2019,94617.3,213614.5
+"36-10-0711","311","Food manufacturing",2019,11439.6,27759.9
+"36-10-0711","3111","Animal food manufacturing",2019,656.7,1536.5
+"36-10-0711","3112","Grain and oilseed milling",2019,700.5,2058.6
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2019,1060.7,1892.2
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2019,698.8,2146.2
+"36-10-0711","3115","Dairy product manufacturing",2019,1431.9,3608.5
+"36-10-0711","3116","Meat product manufacturing",2019,2508.8,6889.6
+"36-10-0711","3117","Seafood product preparation and packaging",2019,57.1,1335
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2019,2599.5,4529.8
+"36-10-0711","3119","Other food manufacturing",2019,1770,3851.2
+"36-10-0711","312","Beverage and tobacco product manufacturing",2019,2795.5,7237.8
+"36-10-0711","31211","Soft drink and ice manufacturing",2019,835.7,1626.1
+"36-10-0711","31212","Breweries",2019,1395.9,3095.2
+"36-10-0711","3121A","Wineries and distilleries",2019,306,1077.8
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2019,260.8,1446.6
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2019,906.4,2488.4
+"36-10-0711","321","Wood product manufacturing",2019,2225.4,10966.6
+"36-10-0711","3211","Sawmills and wood preservation",2019,696.6,4874.4
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2019,645.3,2940.9
+"36-10-0711","3219","Other wood product manufacturing",2019,901.3,3106.8
+"36-10-0711","322","Paper manufacturing",2019,2527.4,7995.7
+"36-10-0711","3221","Pulp, paper and paperboard mills",2019,762.4,4637.2
+"36-10-0711","3222","Converted paper product manufacturing",2019,1767.9,3388
+"36-10-0711","323","Printing and related support activities",2019,2269.7,4503.2
+"36-10-0711","324","Petroleum and coal product manufacturing",2019,3982.8,12946.4
+"36-10-0711","32411","Petroleum refineries",2019,3367.1,11826.9
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2019,611.8,1127.6
+"36-10-0711","325","Chemical manufacturing",2019,9829.6,22461.8
+"36-10-0711","3251","Basic chemical manufacturing",2019,1786.7,5938.7
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2019,4260.4,8929.6
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2019,1592.6,4610.6
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2019,2667.6,4335
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2019,199,1749.4
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2019,3594.5,5897.4
+"36-10-0711","326","Plastics and rubber products manufacturing",2019,5030.5,10022.8
+"36-10-0711","327","Non-metallic mineral product manufacturing",2019,3016.3,6897.5
+"36-10-0711","331","Primary metal manufacturing",2019,5162.2,12680.6
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2019,1988.7,2610.1
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2019,804.3,1321.1
+"36-10-0711","3313","Alumina and aluminum production and processing",2019,603.8,4316.1
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2019,1372.4,3535.8
+"36-10-0711","3315","Foundries",2019,458.9,992.3
+"36-10-0711","332","Fabricated metal product manufacturing",2019,7645.6,16772.5
+"36-10-0711","333","Machinery manufacturing",2019,7480,16721
+"36-10-0711","334","Computer and electronic product manufacturing",2019,3682.8,6922.8
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2019,2038,4284.3
+"36-10-0711","336","Transportation equipment manufacturing",2019,19769.1,32753
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2019,16114.4,18551.9
+"36-10-0711","3361","Motor vehicle manufacturing",2019,7856.4,8754.3
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2019,247.2,1064.7
+"36-10-0711","3363","Motor vehicle parts manufacturing",2019,8061.9,8779.4
+"36-10-0711","3364","Aerospace product and parts manufacturing",2019,2254.9,10153.8
+"36-10-0711","3365","Railroad rolling stock manufacturing",2019,476.2,713.9
+"36-10-0711","3366","Ship and boat building",2019,43.9,1074.2
+"36-10-0711","3369","Other transportation equipment manufacturing",2019,843.6,2233
+"36-10-0711","337","Furniture and related product manufacturing",2019,2486.6,5108.9
+"36-10-0711","339","Miscellaneous manufacturing",2019,2373.4,5177.8
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2019,1041.1,2124.5
+"36-10-0711","3399","Other miscellaneous manufacturing",2019,1335.4,3056.4
+"36-10-0711","41","Wholesale trade",2019,52694.4,112805.7
+"36-10-0711","411","Farm product merchant wholesalers",2019,642.5,2389.2
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2019,433,4812.7
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2019,7112.4,14741.5
+"36-10-0711","414","Personal and household goods merchant wholesalers",2019,8800.6,17573.5
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2019,6526.9,10768.8
+"36-10-0711","416","Building material and supplies merchant wholesalers",2019,6991.4,16147
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2019,14304,30237
+"36-10-0711","418","Miscellaneous merchant wholesalers",2019,6034.2,12600.8
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2019,1879.7,3588.1
+"36-10-0711","44-45","Retail trade",2019,38208.7,107194
+"36-10-0711","441","Motor vehicle and parts dealers",2019,5869.3,18353.1
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2019,2934.8,8437.5
+"36-10-0711","445","Food and beverage retailers",2019,7066.2,20940.4
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2019,2680,7080.9
+"36-10-0711","455","General merchandise retailers",2019,4713.6,11851.4
+"36-10-0711","456","Health and personal care retailers",2019,4295.1,12273.3
+"36-10-0711","457","Gasoline stations and fuel vendors",2019,2748.8,8187.3
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2019,4532.5,10600.6
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2019,3387,9500.7
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2019,2995.4,8220.3
+"36-10-0711","459BL","Cannabis retailers (licensed)",2019,35.8,210.9
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2019,352.4,1065.7
+"36-10-0711","4AA","Retail trade (except cannabis)",2019,37817.2,105915.1
+"36-10-0711","48-49","Transportation and warehousing",2019,32896.7,97362.6
+"36-10-0711","481","Air transportation",2019,4033,10856.3
+"36-10-0711","482","Rail transportation",2019,2571.3,10550.7
+"36-10-0711","483","Water transportation",2019,263.2,1851.3
+"36-10-0711","484","Truck transportation",2019,7695,21596.4
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2019,4343.3,10882.6
+"36-10-0711","4851","Urban transit systems",2019,2876.1,6936.4
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2019,837.8,2450.7
+"36-10-0711","4853","Taxi and limousine service",2019,638.7,1519.4
+"36-10-0711","486","Pipeline transportation",2019,1150.9,9973.7
+"36-10-0711","486A","Crude oil and other pipeline transportation",2019,345.4,4509.3
+"36-10-0711","4862","Pipeline transportation of natural gas",2019,803.5,5475.1
+"36-10-0711","488","Support activities for transportation",2019,6687.9,18314.3
+"36-10-0711","49A","Postal service, couriers and messengers",2019,4361.1,9111.2
+"36-10-0711","491","Postal service",2019,2565.6,4603.3
+"36-10-0711","492","Couriers and messengers",2019,1796.5,4509.4
+"36-10-0711","493","Warehousing and storage",2019,1793.4,4274.4
+"36-10-0711","51","Information and cultural industries",2019,33264.1,68882.9
+"36-10-0711","512","Motion picture and sound recording industries",2019,1939.4,4773.7
+"36-10-0711","5121","Motion picture and video industries",2019,1674.3,4386.5
+"36-10-0711","5122","Sound recording industries",2019,265.9,388.1
+"36-10-0711","513","Publishing industries",2019,7339.2,12239.8
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2019,1665.1,3088
+"36-10-0711","5132","Software publishers",2019,5651.9,9124.9
+"36-10-0711","516","Broadcasting and content providers",2019,3106.4,5436.3
+"36-10-0711","5161","Radio and television broadcasting stations",2019,1223.7,3064.6
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2019,1882.6,2371.4
+"36-10-0711","517","Telecommunications",2019,16431.9,39569
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2019,3092.2,4436.5
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2019,1336.5,2424.6
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2019,19636.2,44345.2
+"36-10-0711","52","Finance and insurance",2019,75322.9,142002.1
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2019,40856.9,72505.8
+"36-10-0711","522B","Credit unions",2019,904.7,4947.7
+"36-10-0711","52E","Other finance and insurance",2019,21586,41214.4
+"36-10-0711","5222","Non-depository credit intermediation",2019,3296.6,5895.9
+"36-10-0711","52C","Financial auxiliaries",2019,15385.6,29566.6
+"36-10-0711","52D","Other financial intermediaries",2019,1083.7,1994
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2019,2000.4,4211.4
+"36-10-0711","5241","Insurance carriers",2019,11976,23335
+"36-10-0711","53","Real estate and rental and leasing",2019,104842.2,271583.9
+"36-10-0711","531","Real estate",2019,99039.7,257238.6
+"36-10-0711","5311","Lessors of real estate",2019,27445.5,70241.8
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2019,7513.6,15497.1
+"36-10-0711","5311A","Owner-occupied dwellings",2019,64061.7,171475.1
+"36-10-0711","532","Rental and leasing services",2019,4649.6,12253.9
+"36-10-0711","5321","Automotive equipment rental and leasing",2019,1774.3,4253.4
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2019,2877.2,8003.5
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2019,1153.3,2091.8
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2019,4030.2,10094.8
+"36-10-0711","54","Professional, scientific and technical services",2019,59802.7,131036.6
+"36-10-0711","541A","Legal, accounting and related services",2019,13831.4,30663.6
+"36-10-0711","5411","Legal services",2019,7511.3,16093.9
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2019,6320.4,14571.9
+"36-10-0711","5413","Architectural, engineering and related services",2019,8445.4,25321.4
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2019,15116.2,31433.2
+"36-10-0711","5414","Specialized design services",2019,769.4,1550.7
+"36-10-0711","5416","Management, scientific and technical consulting services",2019,7311.6,14564.2
+"36-10-0711","5417","Scientific research and development services",2019,2910.9,6552.3
+"36-10-0711","5419","Other professional, scientific and technical services",2019,4125,8767.7
+"36-10-0711","5415","Computer systems design and related services",2019,18893.7,37843
+"36-10-0711","5418","Advertising, public relations, and related services",2019,3550.7,5831.6
+"36-10-0711","55","Management of companies and enterprises",2019,2288.8,5489.1
+"36-10-0711","56","Administrative and support, waste management and remediation services",2019,26837.1,58807
+"36-10-0711","561","Administrative and support services",2019,23620.9,51070.8
+"36-10-0711","561B","Other administrative and support services",2019,15104.7,31182.3
+"36-10-0711","5611","Office administrative services",2019,3115.3,7562.6
+"36-10-0711","561A","Facilities and other support services",2019,3752.4,8535.9
+"36-10-0711","5613","Employment services",2019,5183,9213
+"36-10-0711","5614","Business support services",2019,3057.4,5878.5
+"36-10-0711","5615","Travel arrangement and reservation services",2019,1447.4,3136.1
+"36-10-0711","5616","Investigation and security services",2019,2405.3,5727.7
+"36-10-0711","5617","Services to buildings and dwellings",2019,4672.8,11045
+"36-10-0711","562","Waste management and remediation services",2019,3229.7,7764.2
+"36-10-0711","61","Educational services",2019,46239.5,114810.9
+"36-10-0711","6111","Elementary and secondary schools",2019,25316.4,62107.6
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2019,3439.5,9952.3
+"36-10-0711","6113","Universities",2019,14958.7,36888.7
+"36-10-0711","611A","Other educational services",2019,2523.4,5860.2
+"36-10-0711","62","Health care and social assistance",2019,55514.4,156444.9
+"36-10-0711","62X","Health care",2019,48945,139518.9
+"36-10-0711","621","Ambulatory health care services",2019,21238,61125.3
+"36-10-0711","622","Hospitals",2019,19784.9,54802.5
+"36-10-0711","623","Nursing and residential care facilities",2019,7925.5,23612.7
+"36-10-0711","624","Social assistance",2019,6565.7,16921.4
+"36-10-0711","71","Arts, entertainment and recreation",2019,6836.5,16717.2
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2019,3307.4,7777.5
+"36-10-0711","713","Amusement, gambling and recreation industries",2019,3531.8,8942.6
+"36-10-0711","713A","Amusement and recreation industries",2019,2449.6,6181.3
+"36-10-0711","7132","Gambling industries",2019,1081.9,2758.2
+"36-10-0711","72","Accommodation and food services",2019,17034.6,48551
+"36-10-0711","721","Accommodation services",2019,4295.2,14856
+"36-10-0711","722","Food services and drinking places",2019,12755.1,33764.4
+"36-10-0711","81","Other services (except public administration)",2019,15390.4,41691.9
+"36-10-0711","811","Repair and maintenance",2019,4726.2,15183.9
+"36-10-0711","8111","Automotive repair and maintenance",2019,2951.3,8384.3
+"36-10-0711","811A","Repair and maintenance (except automotive)",2019,1771.6,6796.6
+"36-10-0711","812","Personal and laundry services",2019,3355.6,9110.8
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2019,6021.6,14163.7
+"36-10-0711","814","Private households",2019,1288.9,3236.7
+"36-10-0711","91","Public administration",2019,59280,149708.1
+"36-10-0711","911","Federal government public administration",2019,26393.8,54773.2
+"36-10-0711","9111","Defence services",2019,6758.7,15116.9
+"36-10-0711","911A","Federal government public administration (except defence)",2019,19630.7,39648.7
+"36-10-0711","912","Provincial and territorial public administration",2019,10881.7,38491.4
+"36-10-0711","913","Local, municipal and regional public administration",2019,20950,51315.7
+"36-10-0711","914","Indigenous public administration",2019,1080.1,5172.5
+"36-10-0711","T001","All industries",2020,770641,1987216.4
+"36-10-0711","T002","Goods-producing industries",2020,173578,535687.3
+"36-10-0711","T003","Services-producing industries",2020,597078.9,1451378.9
+"36-10-0711","T010","Industrial production",2020,110114.2,347374.7
+"36-10-0711","T011","Non-durable manufacturing industries",2020,37615.2,91976.3
+"36-10-0711","T012","Durable manufacturing industries",2020,48322.8,103342
+"36-10-0711","T013","Information and communication technology sector",2020,53875.2,108286.4
+"36-10-0711","T014","Information and communication technology, manufacturing",2020,1904.1,3601.7
+"36-10-0711","T015","Information and communication technology, services",2020,51987,104716.3
+"36-10-0711","T016","Energy sector",2020,18132.1,137150
+"36-10-0711","T018","Public sector",2020,156207.4,411656.2
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2020,8262.8,41466.3
+"36-10-0711","11A","Crop and animal production",2020,7248.1,32721.6
+"36-10-0711","111","Crop production",2020,5456.1,25702.6
+"36-10-0711","111X","Crop production (except cannabis)",2020,3932.7,20630
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2020,2811.9,18587.3
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2020,1119,2047
+"36-10-0711","111CL","Cannabis production (licensed)",2020,2120.5,4906.1
+"36-10-0711","111CU","Cannabis production (unlicensed)",2020,340.2,2091.5
+"36-10-0711","112","Animal production and aquaculture",2020,1780.9,7036.7
+"36-10-0711","112A","Animal production (except aquaculture)",2020,1773.7,6396.4
+"36-10-0711","1125","Aquaculture",2020,8,636.6
+"36-10-0711","113","Forestry and logging",2020,424,3660.4
+"36-10-0711","114","Fishing, hunting and trapping",2020,29.8,2095.6
+"36-10-0711","115","Support activities for agriculture and forestry",2020,569.3,3100.1
+"36-10-0711","115A","Support activities for crop and animal production",2020,313.7,1223.3
+"36-10-0711","1153","Support activities for forestry",2020,255.8,1877.6
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2020,6567.1,99389
+"36-10-0711","211","Oil and gas extraction",2020,107.9,64547.8
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2020,107.9,30913.6
+"36-10-0711","21114","Oil sands extraction",2020,0,33578.2
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2020,5408.8,25246.3
+"36-10-0711","2121","Coal mining",2020,0,2508.6
+"36-10-0711","2122","Metal ore mining",2020,4173.6,14625.2
+"36-10-0711","21221","Iron ore mining",2020,0,3667.5
+"36-10-0711","21222","Gold and silver ore mining",2020,1897.4,4839.7
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2020,2229.9,5688.6
+"36-10-0711","21229","Other metal ore mining",2020,94.4,549.8
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2020,1247.5,7817.7
+"36-10-0711","21231","Stone mining and quarrying",2020,475.8,1138.5
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2020,430.6,1076.8
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2020,338.4,5589.3
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2020,338.4,1775.5
+"36-10-0711","212396","Potash mining",2020,0,3814.2
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2020,1055.6,10336.2
+"36-10-0711","21311A","Support activities for oil and gas extraction",2020,72.2,7162.2
+"36-10-0711","21311B","Support activities for mining",2020,986.6,3182.5
+"36-10-0711","22","Utilities",2020,14434.4,45644.6
+"36-10-0711","2211","Electric power generation, transmission and distribution",2020,10573.2,36349.7
+"36-10-0711","2212","Natural gas distribution",2020,2635.9,5804.7
+"36-10-0711","2213","Water, sewage and other systems",2020,1245.2,3524.9
+"36-10-0711","23","Construction",2020,58137.3,153310.5
+"36-10-0711","23A","Residential building construction",2020,25157.2,55103.1
+"36-10-0711","23B","Non-residential building construction",2020,8646.6,20563.1
+"36-10-0711","23X","Engineering and other construction activities",2020,11442.5,48237.4
+"36-10-0711","23D","Repair construction",2020,13035.6,29696.5
+"36-10-0711","31-33","Manufacturing",2020,85970.9,195320.9
+"36-10-0711","311","Food manufacturing",2020,11244.8,27352.4
+"36-10-0711","3111","Animal food manufacturing",2020,720.3,1611.9
+"36-10-0711","3112","Grain and oilseed milling",2020,680.8,2006.4
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2020,955.6,1687.2
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2020,676.7,2105.8
+"36-10-0711","3115","Dairy product manufacturing",2020,1390.5,3484.6
+"36-10-0711","3116","Meat product manufacturing",2020,2267.4,6502
+"36-10-0711","3117","Seafood product preparation and packaging",2020,57.7,1247.3
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2020,2571.6,4502.9
+"36-10-0711","3119","Other food manufacturing",2020,2000.6,4354.9
+"36-10-0711","312","Beverage and tobacco product manufacturing",2020,2688.1,7298.4
+"36-10-0711","31211","Soft drink and ice manufacturing",2020,778.7,1529
+"36-10-0711","31212","Breweries",2020,1317.4,3160.9
+"36-10-0711","3121A","Wineries and distilleries",2020,317.9,1124.4
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2020,274.8,1494
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2020,827.1,2174.3
+"36-10-0711","321","Wood product manufacturing",2020,2197.2,10555.3
+"36-10-0711","3211","Sawmills and wood preservation",2020,704.1,4339.8
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2020,619.3,2773.5
+"36-10-0711","3219","Other wood product manufacturing",2020,897.3,3391
+"36-10-0711","322","Paper manufacturing",2020,2267.6,7410.8
+"36-10-0711","3221","Pulp, paper and paperboard mills",2020,745.6,4310.5
+"36-10-0711","3222","Converted paper product manufacturing",2020,1520.4,3133.1
+"36-10-0711","323","Printing and related support activities",2020,1590.2,3394.4
+"36-10-0711","324","Petroleum and coal product manufacturing",2020,4251,12428.9
+"36-10-0711","32411","Petroleum refineries",2020,3658.9,11250.2
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2020,617.6,1200.4
+"36-10-0711","325","Chemical manufacturing",2020,10350.1,22788.7
+"36-10-0711","3251","Basic chemical manufacturing",2020,1676.1,5569.4
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2020,4360.2,8646.5
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2020,1614,4386.5
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2020,2743.3,4278.5
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2020,269.5,1960.7
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2020,4026.9,6570.4
+"36-10-0711","326","Plastics and rubber products manufacturing",2020,4654.4,9415.2
+"36-10-0711","327","Non-metallic mineral product manufacturing",2020,3179.5,6990.3
+"36-10-0711","331","Primary metal manufacturing",2020,4385.2,11144
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2020,1901.3,2524
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2020,488.5,849.6
+"36-10-0711","3313","Alumina and aluminum production and processing",2020,556.1,4153.9
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2020,1085.4,2823.6
+"36-10-0711","3315","Foundries",2020,462.9,982.1
+"36-10-0711","332","Fabricated metal product manufacturing",2020,6724.8,14782.4
+"36-10-0711","333","Machinery manufacturing",2020,6529.6,14067.9
+"36-10-0711","334","Computer and electronic product manufacturing",2020,3528.5,6757.5
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2020,1888.8,3840.2
+"36-10-0711","336","Transportation equipment manufacturing",2020,15101.4,25604.6
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2020,12365.8,14377.5
+"36-10-0711","3361","Motor vehicle manufacturing",2020,5277,5926.4
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2020,241.7,1003.2
+"36-10-0711","3363","Motor vehicle parts manufacturing",2020,6697,7287.6
+"36-10-0711","3364","Aerospace product and parts manufacturing",2020,1684.2,7465.5
+"36-10-0711","3365","Railroad rolling stock manufacturing",2020,426,639.4
+"36-10-0711","3366","Ship and boat building",2020,55.1,1022.8
+"36-10-0711","3369","Other transportation equipment manufacturing",2020,546.1,2061.2
+"36-10-0711","337","Furniture and related product manufacturing",2020,2030.9,4301.6
+"36-10-0711","339","Miscellaneous manufacturing",2020,2571.1,5175
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2020,1039.1,2088.9
+"36-10-0711","3399","Other miscellaneous manufacturing",2020,1553.5,3106.9
+"36-10-0711","41","Wholesale trade",2020,52543.4,111839.9
+"36-10-0711","411","Farm product merchant wholesalers",2020,661.3,2487.8
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2020,443.6,4111.1
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2020,7224.6,14952.1
+"36-10-0711","414","Personal and household goods merchant wholesalers",2020,8865.6,17572.5
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2020,5619.8,9574.4
+"36-10-0711","416","Building material and supplies merchant wholesalers",2020,7187.5,16511.2
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2020,14337,29911.4
+"36-10-0711","418","Miscellaneous merchant wholesalers",2020,6468.1,13273.5
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2020,1827,3504.4
+"36-10-0711","44-45","Retail trade",2020,36785.3,104019.1
+"36-10-0711","441","Motor vehicle and parts dealers",2020,5138.4,16343.9
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2020,3059,8936.4
+"36-10-0711","445","Food and beverage retailers",2020,7259.4,21762.6
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2020,2685.7,7112.6
+"36-10-0711","455","General merchandise retailers",2020,4952.5,12501.2
+"36-10-0711","456","Health and personal care retailers",2020,4364.4,12420.4
+"36-10-0711","457","Gasoline stations and fuel vendors",2020,2335.4,6966.7
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2020,3505.5,8293.4
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2020,3371,9365.8
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2020,2961.6,8032.2
+"36-10-0711","459BL","Cannabis retailers (licensed)",2020,112.1,451.2
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2020,293.8,882.3
+"36-10-0711","4AA","Retail trade (except cannabis)",2020,36377.5,102687.9
+"36-10-0711","48-49","Transportation and warehousing",2020,23940.5,74258.7
+"36-10-0711","481","Air transportation",2020,1004.6,2616.3
+"36-10-0711","482","Rail transportation",2020,2059.9,9250.9
+"36-10-0711","483","Water transportation",2020,295.5,1585.4
+"36-10-0711","484","Truck transportation",2020,7174.8,19574
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2020,1612.9,4788.4
+"36-10-0711","4851","Urban transit systems",2020,693.1,2299.3
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2020,687.2,1845.1
+"36-10-0711","4853","Taxi and limousine service",2020,393.8,880.6
+"36-10-0711","486","Pipeline transportation",2020,1094.6,9521.2
+"36-10-0711","486A","Crude oil and other pipeline transportation",2020,321.1,4274.2
+"36-10-0711","4862","Pipeline transportation of natural gas",2020,772.5,5258.9
+"36-10-0711","488","Support activities for transportation",2020,4889,14087.5
+"36-10-0711","49A","Postal service, couriers and messengers",2020,4633.3,9746
+"36-10-0711","491","Postal service",2020,2379.8,4451.1
+"36-10-0711","492","Couriers and messengers",2020,2249.4,5294.2
+"36-10-0711","493","Warehousing and storage",2020,2262.9,4995.6
+"36-10-0711","51","Information and cultural industries",2020,32860.6,67856.6
+"36-10-0711","512","Motion picture and sound recording industries",2020,1508.4,3795.1
+"36-10-0711","5121","Motion picture and video industries",2020,1239.8,3396.6
+"36-10-0711","5122","Sound recording industries",2020,269.5,398.2
+"36-10-0711","513","Publishing industries",2020,7466.1,12398.4
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2020,1393.7,2647.6
+"36-10-0711","5132","Software publishers",2020,6013.3,9669.6
+"36-10-0711","516","Broadcasting and content providers",2020,2804.4,4913.8
+"36-10-0711","5161","Radio and television broadcasting stations",2020,1153,2787.7
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2020,1651.9,2123.1
+"36-10-0711","517","Telecommunications",2020,16648.7,39828.3
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2020,3455.6,4971
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2020,1007.3,1990.2
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2020,19213.5,43824.3
+"36-10-0711","52","Finance and insurance",2020,78307.1,146818
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2020,42889.2,75123.9
+"36-10-0711","522B","Credit unions",2020,979.6,5248
+"36-10-0711","52E","Other finance and insurance",2020,22235.5,42639.4
+"36-10-0711","5222","Non-depository credit intermediation",2020,3359.5,5898.2
+"36-10-0711","52C","Financial auxiliaries",2020,15306.4,29777.6
+"36-10-0711","52D","Other financial intermediaries",2020,1117.1,2064.3
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2020,3339.7,6737.1
+"36-10-0711","5241","Insurance carriers",2020,12221.7,23820.8
+"36-10-0711","53","Real estate and rental and leasing",2020,106650.4,275980.6
+"36-10-0711","531","Real estate",2020,101236.5,263070
+"36-10-0711","5311","Lessors of real estate",2020,27423.4,70767.2
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2020,8269.2,17036.1
+"36-10-0711","5311A","Owner-occupied dwellings",2020,65523.6,175256.5
+"36-10-0711","532","Rental and leasing services",2020,4124.3,10666.1
+"36-10-0711","5321","Automotive equipment rental and leasing",2020,1387.5,3325.3
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2020,2750.9,7367.6
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2020,1261.9,2173.3
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2020,4019,9549.5
+"36-10-0711","54","Professional, scientific and technical services",2020,58237.8,129355.9
+"36-10-0711","541A","Legal, accounting and related services",2020,13385,29660.8
+"36-10-0711","5411","Legal services",2020,7264.6,15390.7
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2020,6120.8,14276.2
+"36-10-0711","5413","Architectural, engineering and related services",2020,8693.5,26006.1
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2020,14396.6,29861.4
+"36-10-0711","5414","Specialized design services",2020,635.5,1290.4
+"36-10-0711","5416","Management, scientific and technical consulting services",2020,7073.7,13717.3
+"36-10-0711","5417","Scientific research and development services",2020,2979.1,6983.3
+"36-10-0711","5419","Other professional, scientific and technical services",2020,3721.2,7910.7
+"36-10-0711","5415","Computer systems design and related services",2020,19056.6,39323.6
+"36-10-0711","5418","Advertising, public relations, and related services",2020,2798,4699.9
+"36-10-0711","55","Management of companies and enterprises",2020,1616.9,3877.8
+"36-10-0711","56","Administrative and support, waste management and remediation services",2020,23492.8,50433.5
+"36-10-0711","561","Administrative and support services",2020,20590.4,43831
+"36-10-0711","561B","Other administrative and support services",2020,12743.8,25569
+"36-10-0711","5611","Office administrative services",2020,2619.7,6501.9
+"36-10-0711","561A","Facilities and other support services",2020,3308.6,6719.2
+"36-10-0711","5613","Employment services",2020,4286,7523.6
+"36-10-0711","5614","Business support services",2020,2531.4,4828.4
+"36-10-0711","5615","Travel arrangement and reservation services",2020,771.2,1601.1
+"36-10-0711","5616","Investigation and security services",2020,2579.5,6013.6
+"36-10-0711","5617","Services to buildings and dwellings",2020,4528.1,10736.2
+"36-10-0711","562","Waste management and remediation services",2020,2920,6623.5
+"36-10-0711","61","Educational services",2020,44003.5,110177.9
+"36-10-0711","6111","Elementary and secondary schools",2020,23168.3,57541.6
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2020,3447.8,10002.2
+"36-10-0711","6113","Universities",2020,15124.3,37033
+"36-10-0711","611A","Other educational services",2020,2295.9,5680.2
+"36-10-0711","62","Health care and social assistance",2020,53872.8,154028.9
+"36-10-0711","62X","Health care",2020,48483.5,138981.7
+"36-10-0711","621","Ambulatory health care services",2020,19881.9,57991.4
+"36-10-0711","622","Hospitals",2020,20183.9,56525.3
+"36-10-0711","623","Nursing and residential care facilities",2020,8399.6,24451
+"36-10-0711","624","Social assistance",2020,5422.7,15103.7
+"36-10-0711","71","Arts, entertainment and recreation",2020,4335,10655.9
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2020,1990.7,4496.6
+"36-10-0711","713","Amusement, gambling and recreation industries",2020,2343.4,6166.8
+"36-10-0711","713A","Amusement and recreation industries",2020,1542.7,4102.3
+"36-10-0711","7132","Gambling industries",2020,799.2,2062.9
+"36-10-0711","72","Accommodation and food services",2020,10277,31188.1
+"36-10-0711","721","Accommodation services",2020,2678.4,9591.9
+"36-10-0711","722","Food services and drinking places",2020,7622.1,21636
+"36-10-0711","81","Other services (except public administration)",2020,13744.4,37042.7
+"36-10-0711","811","Repair and maintenance",2020,4247,13512.6
+"36-10-0711","8111","Automotive repair and maintenance",2020,2619,7520.5
+"36-10-0711","811A","Repair and maintenance (except automotive)",2020,1625.1,5989.9
+"36-10-0711","812","Personal and laundry services",2020,2530.8,7030
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2020,5945.7,13914
+"36-10-0711","814","Private households",2020,1036.7,2619.6
+"36-10-0711","91","Public administration",2020,58336.8,147486.5
+"36-10-0711","911","Federal government public administration",2020,27270.2,55693.7
+"36-10-0711","9111","Defence services",2020,6683.6,14888
+"36-10-0711","911A","Federal government public administration (except defence)",2020,20566.9,40779.5
+"36-10-0711","912","Provincial and territorial public administration",2020,10987.4,38486.4
+"36-10-0711","913","Local, municipal and regional public administration",2020,19138.9,48337.6
+"36-10-0711","914","Indigenous public administration",2020,1081.3,5174.5
+"36-10-0711","T001","All industries",2021,818746.1,2105484.8
+"36-10-0711","T002","Goods-producing industries",2021,183432,558652.9
+"36-10-0711","T003","Services-producing industries",2021,635326,1546817.8
+"36-10-0711","T010","Industrial production",2021,116371.4,366107.9
+"36-10-0711","T011","Non-durable manufacturing industries",2021,39949.9,96599.7
+"36-10-0711","T012","Durable manufacturing industries",2021,52476.1,111375.6
+"36-10-0711","T013","Information and communication technology sector",2021,59638.8,118180.6
+"36-10-0711","T014","Information and communication technology, manufacturing",2021,2071.6,4048.9
+"36-10-0711","T015","Information and communication technology, services",2021,57585.1,114160.1
+"36-10-0711","T016","Energy sector",2021,18177.2,142380.6
+"36-10-0711","T018","Public sector",2021,164888.5,435047.9
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2021,8979.5,35477.6
+"36-10-0711","11A","Crop and animal production",2021,7939,25883
+"36-10-0711","111","Crop production",2021,6029.8,19159.7
+"36-10-0711","111X","Crop production (except cannabis)",2021,4118.5,14094.3
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2021,2908.4,11980.6
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2021,1208,2109.9
+"36-10-0711","111CL","Cannabis production (licensed)",2021,3531.7,6134.9
+"36-10-0711","111CU","Cannabis production (unlicensed)",2021,316.2,1873.6
+"36-10-0711","112","Animal production and aquaculture",2021,1896.2,7068.6
+"36-10-0711","112A","Animal production (except aquaculture)",2021,1888.5,6396.7
+"36-10-0711","1125","Aquaculture",2021,8.5,683.5
+"36-10-0711","113","Forestry and logging",2021,478.8,4046.8
+"36-10-0711","114","Fishing, hunting and trapping",2021,23.2,2198.4
+"36-10-0711","115","Support activities for agriculture and forestry",2021,549.1,3235.8
+"36-10-0711","115A","Support activities for crop and animal production",2021,307.8,1270
+"36-10-0711","1153","Support activities for forestry",2021,241.5,1962.9
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2021,6484.9,104689.9
+"36-10-0711","211","Oil and gas extraction",2021,101.2,67536.9
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2021,101.2,31082.4
+"36-10-0711","21114","Oil sands extraction",2021,0,36521.9
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2021,5115.8,25684.2
+"36-10-0711","2121","Coal mining",2021,0,2755.6
+"36-10-0711","2122","Metal ore mining",2021,3904.7,14650.1
+"36-10-0711","21221","Iron ore mining",2021,0,3585.9
+"36-10-0711","21222","Gold and silver ore mining",2021,2154.8,5648.4
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2021,1462.6,4762.6
+"36-10-0711","21229","Other metal ore mining",2021,196.1,667.1
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2021,1243.7,8139.8
+"36-10-0711","21231","Stone mining and quarrying",2021,523.1,1250.5
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2021,450.9,1160.5
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2021,267.9,5716.6
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2021,267.9,1809.5
+"36-10-0711","212396","Potash mining",2021,0,3907.6
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2021,1336,12138.9
+"36-10-0711","21311A","Support activities for oil and gas extraction",2021,99,8012.2
+"36-10-0711","21311B","Support activities for mining",2021,1240.5,4133.1
+"36-10-0711","22","Utilities",2021,14089.7,45735.9
+"36-10-0711","2211","Electric power generation, transmission and distribution",2021,10321.8,36482.7
+"36-10-0711","2212","Natural gas distribution",2021,2584.7,5784.5
+"36-10-0711","2213","Water, sewage and other systems",2021,1203.9,3500.7
+"36-10-0711","23","Construction",2021,61681.2,164954.6
+"36-10-0711","23A","Residential building construction",2021,27782.1,62682.8
+"36-10-0711","23B","Non-residential building construction",2021,8681,21608.3
+"36-10-0711","23X","Engineering and other construction activities",2021,11550,49759.9
+"36-10-0711","23D","Repair construction",2021,13842.4,31101.7
+"36-10-0711","31-33","Manufacturing",2021,92448.9,207997
+"36-10-0711","311","Food manufacturing",2021,11701.6,29472.6
+"36-10-0711","3111","Animal food manufacturing",2021,802.7,1766.4
+"36-10-0711","3112","Grain and oilseed milling",2021,667.1,2033.9
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2021,1017.4,1769.7
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2021,696.9,2208.5
+"36-10-0711","3115","Dairy product manufacturing",2021,1486.5,3767.6
+"36-10-0711","3116","Meat product manufacturing",2021,2207.7,7043.1
+"36-10-0711","3117","Seafood product preparation and packaging",2021,65.1,1586.3
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2021,3106.9,4974.1
+"36-10-0711","3119","Other food manufacturing",2021,1812.6,4501.6
+"36-10-0711","312","Beverage and tobacco product manufacturing",2021,2678.1,7430.2
+"36-10-0711","31211","Soft drink and ice manufacturing",2021,678,1469.4
+"36-10-0711","31212","Breweries",2021,1385.3,3241.2
+"36-10-0711","3121A","Wineries and distilleries",2021,355.9,1196.7
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2021,257.7,1527.8
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2021,894.2,2335.6
+"36-10-0711","321","Wood product manufacturing",2021,2288.5,11340.2
+"36-10-0711","3211","Sawmills and wood preservation",2021,726.7,4388.6
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2021,751.7,3431
+"36-10-0711","3219","Other wood product manufacturing",2021,805.6,3543.5
+"36-10-0711","322","Paper manufacturing",2021,2500.8,7803.6
+"36-10-0711","3221","Pulp, paper and paperboard mills",2021,755.5,4531
+"36-10-0711","3222","Converted paper product manufacturing",2021,1744.3,3330.4
+"36-10-0711","323","Printing and related support activities",2021,1319.3,2905.5
+"36-10-0711","324","Petroleum and coal product manufacturing",2021,4911,13028.4
+"36-10-0711","32411","Petroleum refineries",2021,3882.6,11532.9
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2021,893.3,1387.5
+"36-10-0711","325","Chemical manufacturing",2021,10610,22933.3
+"36-10-0711","3251","Basic chemical manufacturing",2021,1900.8,5613.3
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2021,4628.7,9250.3
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2021,1685.9,4500.1
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2021,2935.1,4742.8
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2021,155.6,1441
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2021,3953.8,6799.8
+"36-10-0711","326","Plastics and rubber products manufacturing",2021,5702.2,10843
+"36-10-0711","327","Non-metallic mineral product manufacturing",2021,3642.7,7879
+"36-10-0711","331","Primary metal manufacturing",2021,5062.8,11296.8
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2021,2616.6,2924.2
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2021,655.8,934.4
+"36-10-0711","3313","Alumina and aluminum production and processing",2021,624.5,4142.7
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2021,1000.2,2707
+"36-10-0711","3315","Foundries",2021,419.9,869
+"36-10-0711","332","Fabricated metal product manufacturing",2021,7086.3,15350.3
+"36-10-0711","333","Machinery manufacturing",2021,8203,17057
+"36-10-0711","334","Computer and electronic product manufacturing",2021,3902.2,7547.2
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2021,1796.7,3741.7
+"36-10-0711","336","Transportation equipment manufacturing",2021,14787.7,26255.5
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2021,12011.4,14197.1
+"36-10-0711","3361","Motor vehicle manufacturing",2021,4159.3,4771.6
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2021,372.9,1228.1
+"36-10-0711","3363","Motor vehicle parts manufacturing",2021,7108.8,7806.2
+"36-10-0711","3364","Aerospace product and parts manufacturing",2021,1719.2,7729.5
+"36-10-0711","3365","Railroad rolling stock manufacturing",2021,433.8,566.4
+"36-10-0711","3366","Ship and boat building",2021,71.8,1113
+"36-10-0711","3369","Other transportation equipment manufacturing",2021,517.2,2550.6
+"36-10-0711","337","Furniture and related product manufacturing",2021,2111.2,4676.7
+"36-10-0711","339","Miscellaneous manufacturing",2021,3322,6188
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2021,1229.3,2334.4
+"36-10-0711","3399","Other miscellaneous manufacturing",2021,2180.2,3935.5
+"36-10-0711","41","Wholesale trade",2021,55132,118326.9
+"36-10-0711","411","Farm product merchant wholesalers",2021,637.8,2393.1
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2021,588.3,5999.2
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2021,7357.1,15130.2
+"36-10-0711","414","Personal and household goods merchant wholesalers",2021,9615.5,19122.3
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2021,6381.4,10815.1
+"36-10-0711","416","Building material and supplies merchant wholesalers",2021,7297.1,16998.2
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2021,15049.5,30997.2
+"36-10-0711","418","Miscellaneous merchant wholesalers",2021,6524.9,13970.7
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2021,1850.4,3547.5
+"36-10-0711","44-45","Retail trade",2021,38735.9,110795.4
+"36-10-0711","441","Motor vehicle and parts dealers",2021,5723.3,18799.2
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2021,3121.5,9286.8
+"36-10-0711","445","Food and beverage retailers",2021,7226.1,21804.5
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2021,2847.3,7509
+"36-10-0711","455","General merchandise retailers",2021,5196.5,13239.5
+"36-10-0711","456","Health and personal care retailers",2021,4450.4,12736.7
+"36-10-0711","457","Gasoline stations and fuel vendors",2021,2421.5,7431.9
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2021,4001.4,9671.3
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2021,3707,10228.6
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2021,3214.1,8758.1
+"36-10-0711","459BL","Cannabis retailers (licensed)",2021,222.1,652.5
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2021,269.4,809.9
+"36-10-0711","4AA","Retail trade (except cannabis)",2021,38248,109333.5
+"36-10-0711","48-49","Transportation and warehousing",2021,25295.2,79114.1
+"36-10-0711","481","Air transportation",2021,699,2353.9
+"36-10-0711","482","Rail transportation",2021,2115.8,9399.6
+"36-10-0711","483","Water transportation",2021,241.2,1502.3
+"36-10-0711","484","Truck transportation",2021,7962.5,21554.3
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2021,1672.4,5039.3
+"36-10-0711","4851","Urban transit systems",2021,667.3,2257.8
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2021,895.1,2297.2
+"36-10-0711","4853","Taxi and limousine service",2021,469.2,1102.8
+"36-10-0711","486","Pipeline transportation",2021,1169.1,10216.3
+"36-10-0711","486A","Crude oil and other pipeline transportation",2021,340,4541.7
+"36-10-0711","4862","Pipeline transportation of natural gas",2021,828.3,5696.7
+"36-10-0711","488","Support activities for transportation",2021,5267.5,15093.7
+"36-10-0711","49A","Postal service, couriers and messengers",2021,5014.1,10768.4
+"36-10-0711","491","Postal service",2021,2552.6,4925.1
+"36-10-0711","492","Couriers and messengers",2021,2457,5843.1
+"36-10-0711","493","Warehousing and storage",2021,2454.1,5377.2
+"36-10-0711","51","Information and cultural industries",2021,35353,72260.7
+"36-10-0711","512","Motion picture and sound recording industries",2021,1625,4582.2
+"36-10-0711","5121","Motion picture and video industries",2021,1349.1,4176.3
+"36-10-0711","5122","Sound recording industries",2021,277.5,411.1
+"36-10-0711","513","Publishing industries",2021,8907.3,13778.3
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2021,1456.8,2738
+"36-10-0711","5132","Software publishers",2021,7349.9,10924.1
+"36-10-0711","516","Broadcasting and content providers",2021,2671.3,4758.5
+"36-10-0711","5161","Radio and television broadcasting stations",2021,1133.9,2784.2
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2021,1539.3,1970
+"36-10-0711","517","Telecommunications",2021,16539.7,40380.8
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2021,4101,6188.8
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2021,1303.8,2400.1
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2021,19368.8,44737.4
+"36-10-0711","52","Finance and insurance",2021,84915.6,158597.7
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2021,45751,80342.7
+"36-10-0711","522B","Credit unions",2021,935.8,5380
+"36-10-0711","52E","Other finance and insurance",2021,24857.9,46914.8
+"36-10-0711","5222","Non-depository credit intermediation",2021,3787.8,6550.8
+"36-10-0711","52C","Financial auxiliaries",2021,16740.3,32531.8
+"36-10-0711","52D","Other financial intermediaries",2021,1388.9,2470.8
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2021,4828.8,7611.5
+"36-10-0711","5241","Insurance carriers",2021,13375.2,25944.4
+"36-10-0711","53","Real estate and rental and leasing",2021,109751.5,285755.3
+"36-10-0711","531","Real estate",2021,103989.7,272284.8
+"36-10-0711","5311","Lessors of real estate",2021,27484.5,72718.8
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2021,9465.3,19775.6
+"36-10-0711","5311A","Owner-occupied dwellings",2021,66924,179711.3
+"36-10-0711","532","Rental and leasing services",2021,4283.8,11083.6
+"36-10-0711","5321","Automotive equipment rental and leasing",2021,1167.9,2748.2
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2021,3197,8531.7
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2021,1455.6,2327.4
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2021,4659.1,10853.9
+"36-10-0711","54","Professional, scientific and technical services",2021,64969.2,143859.1
+"36-10-0711","541A","Legal, accounting and related services",2021,15182.3,33574.3
+"36-10-0711","5411","Legal services",2021,8519.2,17857.8
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2021,6661.1,15716.6
+"36-10-0711","5413","Architectural, engineering and related services",2021,9576.7,27405
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2021,15375.9,32361.2
+"36-10-0711","5414","Specialized design services",2021,741.3,1475.6
+"36-10-0711","5416","Management, scientific and technical consulting services",2021,7285.5,14820
+"36-10-0711","5417","Scientific research and development services",2021,3284,7762.5
+"36-10-0711","5419","Other professional, scientific and technical services",2021,4089.8,8357.8
+"36-10-0711","5415","Computer systems design and related services",2021,21551.8,45043.6
+"36-10-0711","5418","Advertising, public relations, and related services",2021,3428.4,5738.8
+"36-10-0711","55","Management of companies and enterprises",2021,1138.5,2715.7
+"36-10-0711","56","Administrative and support, waste management and remediation services",2021,25956.6,55556.5
+"36-10-0711","561","Administrative and support services",2021,22402,47794.1
+"36-10-0711","561B","Other administrative and support services",2021,13922.5,28331.2
+"36-10-0711","5611","Office administrative services",2021,2637,6683.8
+"36-10-0711","561A","Facilities and other support services",2021,3612,7543
+"36-10-0711","5613","Employment services",2021,4771.9,8618.3
+"36-10-0711","5614","Business support services",2021,2907.6,5502
+"36-10-0711","5615","Travel arrangement and reservation services",2021,569.2,1198.1
+"36-10-0711","5616","Investigation and security services",2021,2711.6,6351.4
+"36-10-0711","5617","Services to buildings and dwellings",2021,5191,11914
+"36-10-0711","562","Waste management and remediation services",2021,3598.4,7829.2
+"36-10-0711","61","Educational services",2021,46816.6,115753.7
+"36-10-0711","6111","Elementary and secondary schools",2021,25068.3,62081.2
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2021,3564.4,10096.7
+"36-10-0711","6113","Universities",2021,15521.7,37386.4
+"36-10-0711","611A","Other educational services",2021,2684.9,6201.8
+"36-10-0711","62","Health care and social assistance",2021,57596.6,165149.2
+"36-10-0711","62X","Health care",2021,51447,148249.7
+"36-10-0711","621","Ambulatory health care services",2021,21195,62341.6
+"36-10-0711","622","Hospitals",2021,21382.9,60081.5
+"36-10-0711","623","Nursing and residential care facilities",2021,8849.3,25813.8
+"36-10-0711","624","Social assistance",2021,6164,16922.5
+"36-10-0711","71","Arts, entertainment and recreation",2021,5043.5,12712.4
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2021,2274.8,5432.8
+"36-10-0711","713","Amusement, gambling and recreation industries",2021,2766,7281.2
+"36-10-0711","713A","Amusement and recreation industries",2021,1669,4552.9
+"36-10-0711","7132","Gambling industries",2021,1078.9,2708
+"36-10-0711","72","Accommodation and food services",2021,11992.8,36638.7
+"36-10-0711","721","Accommodation services",2021,3474.6,12049.2
+"36-10-0711","722","Food services and drinking places",2021,8652.1,24857.5
+"36-10-0711","81","Other services (except public administration)",2021,14267.7,39436.1
+"36-10-0711","811","Repair and maintenance",2021,4609.7,14717.1
+"36-10-0711","8111","Automotive repair and maintenance",2021,2870.6,8229.7
+"36-10-0711","811A","Repair and maintenance (except automotive)",2021,1735.9,6484.7
+"36-10-0711","812","Personal and laundry services",2021,2517.6,7595.9
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2021,6262.5,14912.2
+"36-10-0711","814","Private households",2021,910.7,2274.8
+"36-10-0711","91","Public administration",2021,60498.9,154147.5
+"36-10-0711","911","Federal government public administration",2021,29293,60308
+"36-10-0711","9111","Defence services",2021,6666.8,15026.4
+"36-10-0711","911A","Federal government public administration (except defence)",2021,22592.9,45256.9
+"36-10-0711","912","Provincial and territorial public administration",2021,10969.4,39273.2
+"36-10-0711","913","Local, municipal and regional public administration",2021,19339.9,49432
+"36-10-0711","914","Indigenous public administration",2021,1138.7,5479
+"36-10-0711","T001","All industries",2022,854001.9,2204344.8
+"36-10-0711","T002","Goods-producing industries",2022,183988.2,576940
+"36-10-0711","T003","Services-producing industries",2022,670353.4,1626987.2
+"36-10-0711","T010","Industrial production",2022,120267.6,376835.6
+"36-10-0711","T011","Non-durable manufacturing industries",2022,38972.1,96742.7
+"36-10-0711","T012","Durable manufacturing industries",2022,54681.9,114879.8
+"36-10-0711","T013","Information and communication technology sector",2022,64041,128130.5
+"36-10-0711","T014","Information and communication technology, manufacturing",2022,1994.8,4106.5
+"36-10-0711","T015","Information and communication technology, services",2022,62064.3,124064.3
+"36-10-0711","T016","Energy sector",2022,19044.1,148130.8
+"36-10-0711","T018","Public sector",2022,169601.9,447765.9
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2022,9017.6,43366.5
+"36-10-0711","11A","Crop and animal production",2022,7958.1,34128.7
+"36-10-0711","111","Crop production",2022,5906.1,26556.5
+"36-10-0711","111X","Crop production (except cannabis)",2022,3935.4,21297.5
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2022,2645.3,19105.2
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2022,1320.3,2192.9
+"36-10-0711","111CL","Cannabis production (licensed)",2022,4408.1,7278.7
+"36-10-0711","111CU","Cannabis production (unlicensed)",2022,255.4,1508
+"36-10-0711","112","Animal production and aquaculture",2022,2037.6,6812.9
+"36-10-0711","112A","Animal production (except aquaculture)",2022,2031.6,6204.7
+"36-10-0711","1125","Aquaculture",2022,6.6,633.1
+"36-10-0711","113","Forestry and logging",2022,453.7,3688.4
+"36-10-0711","114","Fishing, hunting and trapping",2022,26.7,2183.7
+"36-10-0711","115","Support activities for agriculture and forestry",2022,596.3,3377.8
+"36-10-0711","115A","Support activities for crop and animal production",2022,356.8,1421.6
+"36-10-0711","1153","Support activities for forestry",2022,239.9,1952.5
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2022,7602.9,108831.6
+"36-10-0711","211","Oil and gas extraction",2022,106.2,69388.1
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2022,106.2,32315.3
+"36-10-0711","21114","Oil sands extraction",2022,0,36990
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2022,6173,26003.7
+"36-10-0711","2121","Coal mining",2022,0,2557.2
+"36-10-0711","2122","Metal ore mining",2022,4757,14963.5
+"36-10-0711","21221","Iron ore mining",2022,0,3935.9
+"36-10-0711","21222","Gold and silver ore mining",2022,2520.3,5728.9
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2022,1904.5,4349.5
+"36-10-0711","21229","Other metal ore mining",2022,208.8,843.9
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2022,1427.7,8563.2
+"36-10-0711","21231","Stone mining and quarrying",2022,546,1323.5
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2022,535.5,1368.7
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2022,341.3,5854.7
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2022,341.3,1928.7
+"36-10-0711","212396","Potash mining",2022,0,3935
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2022,1416.2,14746.2
+"36-10-0711","21311A","Support activities for oil and gas extraction",2022,110.9,10108.3
+"36-10-0711","21311B","Support activities for mining",2022,1308.2,4631.4
+"36-10-0711","22","Utilities",2022,15207.1,47832.4
+"36-10-0711","2211","Electric power generation, transmission and distribution",2022,11113.3,38070.8
+"36-10-0711","2212","Natural gas distribution",2022,2808.2,6190.2
+"36-10-0711","2213","Water, sewage and other systems",2022,1318,3705.6
+"36-10-0711","23","Construction",2022,58604.3,166916.8
+"36-10-0711","23A","Residential building construction",2022,25224.4,59544.9
+"36-10-0711","23B","Non-residential building construction",2022,8525.2,22187.1
+"36-10-0711","23X","Engineering and other construction activities",2022,11557.9,53923.6
+"36-10-0711","23D","Repair construction",2022,13539.6,31742.3
+"36-10-0711","31-33","Manufacturing",2022,93618.5,211508.1
+"36-10-0711","311","Food manufacturing",2022,12348.2,30826.5
+"36-10-0711","3111","Animal food manufacturing",2022,842.9,1734.5
+"36-10-0711","3112","Grain and oilseed milling",2022,636.8,1974.5
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2022,1174,1961.1
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2022,674.1,2313
+"36-10-0711","3115","Dairy product manufacturing",2022,1861.7,4121.6
+"36-10-0711","3116","Meat product manufacturing",2022,2290.5,7815
+"36-10-0711","3117","Seafood product preparation and packaging",2022,55.1,1387.4
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2022,2966.6,4905.6
+"36-10-0711","3119","Other food manufacturing",2022,2017.4,4728.3
+"36-10-0711","312","Beverage and tobacco product manufacturing",2022,2179.4,7037.7
+"36-10-0711","31211","Soft drink and ice manufacturing",2022,623.4,1447.9
+"36-10-0711","31212","Breweries",2022,966.3,2749.1
+"36-10-0711","3121A","Wineries and distilleries",2022,403.9,1276.2
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2022,176.7,1555.7
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2022,913.4,2389.4
+"36-10-0711","321","Wood product manufacturing",2022,2566.7,12059.8
+"36-10-0711","3211","Sawmills and wood preservation",2022,695.5,4300.2
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2022,980.1,4246.1
+"36-10-0711","3219","Other wood product manufacturing",2022,890.5,3645.8
+"36-10-0711","322","Paper manufacturing",2022,2412.7,7729.1
+"36-10-0711","3221","Pulp, paper and paperboard mills",2022,756.2,4673.1
+"36-10-0711","3222","Converted paper product manufacturing",2022,1656.3,3134.9
+"36-10-0711","323","Printing and related support activities",2022,1466,3100.7
+"36-10-0711","324","Petroleum and coal product manufacturing",2022,4572.2,12850.5
+"36-10-0711","32411","Petroleum refineries",2022,3508.2,11567.8
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2022,896.5,1249.9
+"36-10-0711","325","Chemical manufacturing",2022,10415.8,23029.2
+"36-10-0711","3251","Basic chemical manufacturing",2022,1626,5514.7
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2022,4474.6,9312.6
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2022,1695,4527.4
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2022,2774.7,4789.4
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2022,122.5,1200
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2022,4272.9,7530.9
+"36-10-0711","326","Plastics and rubber products manufacturing",2022,4931.4,9855.3
+"36-10-0711","327","Non-metallic mineral product manufacturing",2022,3325.4,7601.9
+"36-10-0711","331","Primary metal manufacturing",2022,5572.1,12405.9
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2022,2882.1,3389.9
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2022,823.5,1281.1
+"36-10-0711","3313","Alumina and aluminum production and processing",2022,510.3,4279.3
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2022,1113.5,2851.3
+"36-10-0711","3315","Foundries",2022,495.3,847
+"36-10-0711","332","Fabricated metal product manufacturing",2022,7014.1,15443
+"36-10-0711","333","Machinery manufacturing",2022,8872.3,18975.7
+"36-10-0711","334","Computer and electronic product manufacturing",2022,3542.8,7295.3
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2022,1283.7,3114.8
+"36-10-0711","336","Transportation equipment manufacturing",2022,17178.8,26981.8
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2022,14345.6,16500.4
+"36-10-0711","3361","Motor vehicle manufacturing",2022,5484.3,6001.6
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2022,340.9,1261.2
+"36-10-0711","3363","Motor vehicle parts manufacturing",2022,8189.6,8879.4
+"36-10-0711","3364","Aerospace product and parts manufacturing",2022,1817.4,7332.1
+"36-10-0711","3365","Railroad rolling stock manufacturing",2022,536.4,677.4
+"36-10-0711","3366","Ship and boat building",2022,60.6,1069.8
+"36-10-0711","3369","Other transportation equipment manufacturing",2022,477.8,1490.6
+"36-10-0711","337","Furniture and related product manufacturing",2022,2332.2,4899.3
+"36-10-0711","339","Miscellaneous manufacturing",2022,2961.2,5880.5
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2022,1126.8,2203.2
+"36-10-0711","3399","Other miscellaneous manufacturing",2022,1897.8,3741.2
+"36-10-0711","41","Wholesale trade",2022,57226,122919.5
+"36-10-0711","411","Farm product merchant wholesalers",2022,658,2393.4
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2022,546.2,7074.8
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2022,7210.6,14757.3
+"36-10-0711","414","Personal and household goods merchant wholesalers",2022,11413.2,20870.3
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2022,6423.9,10824
+"36-10-0711","416","Building material and supplies merchant wholesalers",2022,7345.1,17461.4
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2022,15351.7,32376.6
+"36-10-0711","418","Miscellaneous merchant wholesalers",2022,6682.9,14296.7
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2022,1915.8,3859.5
+"36-10-0711","44-45","Retail trade",2022,42310.1,115879.1
+"36-10-0711","441","Motor vehicle and parts dealers",2022,5870.6,18273.9
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2022,3273.3,9328.4
+"36-10-0711","445","Food and beverage retailers",2022,7102.9,20925.1
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2022,3054.9,7415.7
+"36-10-0711","455","General merchandise retailers",2022,5757.8,14104.2
+"36-10-0711","456","Health and personal care retailers",2022,4645.9,13425.5
+"36-10-0711","457","Gasoline stations and fuel vendors",2022,3116.6,9136
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2022,5483.7,12837.5
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2022,4133,10765.4
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2022,3554.3,9152.7
+"36-10-0711","459BL","Cannabis retailers (licensed)",2022,304.1,763.8
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2022,273.4,852.5
+"36-10-0711","4AA","Retail trade (except cannabis)",2022,41739.6,114277.4
+"36-10-0711","48-49","Transportation and warehousing",2022,30812.9,92294.3
+"36-10-0711","481","Air transportation",2022,3204.7,7524.6
+"36-10-0711","482","Rail transportation",2022,2207.4,9470.3
+"36-10-0711","483","Water transportation",2022,289.5,1646.8
+"36-10-0711","484","Truck transportation",2022,8128.3,22086.4
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2022,2680.9,7630.1
+"36-10-0711","4851","Urban transit systems",2022,1192.1,3766.1
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2022,1166.7,2915.4
+"36-10-0711","4853","Taxi and limousine service",2022,576.5,1363.3
+"36-10-0711","486","Pipeline transportation",2022,1233.5,10514.1
+"36-10-0711","486A","Crude oil and other pipeline transportation",2022,347.1,4633.9
+"36-10-0711","4862","Pipeline transportation of natural gas",2022,887.1,5914.6
+"36-10-0711","488","Support activities for transportation",2022,6133.2,17919.4
+"36-10-0711","49A","Postal service, couriers and messengers",2022,5244.4,10947.4
+"36-10-0711","491","Postal service",2022,2458,4840.6
+"36-10-0711","492","Couriers and messengers",2022,2764.8,6101.4
+"36-10-0711","493","Warehousing and storage",2022,2855.6,5930.6
+"36-10-0711","51","Information and cultural industries",2022,35584.3,74398.7
+"36-10-0711","512","Motion picture and sound recording industries",2022,1960.6,5380.7
+"36-10-0711","5121","Motion picture and video industries",2022,1663.7,4948.8
+"36-10-0711","5122","Sound recording industries",2022,301.5,444.9
+"36-10-0711","513","Publishing industries",2022,7617.2,12707.9
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2022,1526.4,2820.4
+"36-10-0711","5132","Software publishers",2022,6060.7,9836.3
+"36-10-0711","516","Broadcasting and content providers",2022,2908.6,5079.7
+"36-10-0711","5161","Radio and television broadcasting stations",2022,1146.7,2844.6
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2022,1765,2234.1
+"36-10-0711","517","Telecommunications",2022,17136.9,41498.2
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2022,4286.4,6750.7
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2022,1554.5,2866.4
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2022,20535.7,46741.5
+"36-10-0711","52","Finance and insurance",2022,87698.4,161997.2
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2022,48272.7,82607.2
+"36-10-0711","522B","Credit unions",2022,903,6020.1
+"36-10-0711","52E","Other finance and insurance",2022,25237.2,47200.9
+"36-10-0711","5222","Non-depository credit intermediation",2022,4215.3,6840.8
+"36-10-0711","52C","Financial auxiliaries",2022,16776.7,32790.8
+"36-10-0711","52D","Other financial intermediaries",2022,1091.2,2018.7
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2022,6038.9,9227.8
+"36-10-0711","5241","Insurance carriers",2022,13347.1,26224.8
+"36-10-0711","53","Real estate and rental and leasing",2022,108715.6,287834
+"36-10-0711","531","Real estate",2022,102436.6,272162.4
+"36-10-0711","5311","Lessors of real estate",2022,28180.1,75197
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2022,6356.1,14153.2
+"36-10-0711","5311A","Owner-occupied dwellings",2022,68500.6,183879.5
+"36-10-0711","532","Rental and leasing services",2022,4442,12794.7
+"36-10-0711","5321","Automotive equipment rental and leasing",2022,1148.5,3133.1
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2022,3412.8,9925.8
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2022,1814.9,2842.7
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2022,5265.2,12794.4
+"36-10-0711","54","Professional, scientific and technical services",2022,71366.9,157081
+"36-10-0711","541A","Legal, accounting and related services",2022,15412.7,34330.6
+"36-10-0711","5411","Legal services",2022,8486.6,17706
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2022,6924.8,16633.3
+"36-10-0711","5413","Architectural, engineering and related services",2022,10343.1,29568.2
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2022,16346,35034.5
+"36-10-0711","5414","Specialized design services",2022,885.9,1745.7
+"36-10-0711","5416","Management, scientific and technical consulting services",2022,7847.9,15850.6
+"36-10-0711","5417","Scientific research and development services",2022,3633.2,8787.3
+"36-10-0711","5419","Other professional, scientific and technical services",2022,4015,8730.5
+"36-10-0711","5415","Computer systems design and related services",2022,25780.5,52538.1
+"36-10-0711","5418","Advertising, public relations, and related services",2022,3742.9,5991.6
+"36-10-0711","55","Management of companies and enterprises",2022,768.2,1847.1
+"36-10-0711","56","Administrative and support, waste management and remediation services",2022,28008,59910.8
+"36-10-0711","561","Administrative and support services",2022,24375.3,51829.5
+"36-10-0711","561B","Other administrative and support services",2022,15217.5,30537.4
+"36-10-0711","5611","Office administrative services",2022,2752.6,6494.6
+"36-10-0711","561A","Facilities and other support services",2022,3901.5,8136.3
+"36-10-0711","5613","Employment services",2022,5786.2,10577.7
+"36-10-0711","5614","Business support services",2022,2779.6,5345.5
+"36-10-0711","5615","Travel arrangement and reservation services",2022,1052,2305.3
+"36-10-0711","5616","Investigation and security services",2022,2762.8,6499.9
+"36-10-0711","5617","Services to buildings and dwellings",2022,5382.8,12618.8
+"36-10-0711","562","Waste management and remediation services",2022,3665.1,8130
+"36-10-0711","61","Educational services",2022,47936.8,118557.7
+"36-10-0711","6111","Elementary and secondary schools",2022,25451.2,62927.5
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2022,3542.9,10412.6
+"36-10-0711","6113","Universities",2022,15961,38222.7
+"36-10-0711","611A","Other educational services",2022,3020.5,7089.3
+"36-10-0711","62","Health care and social assistance",2022,59818.7,172241.3
+"36-10-0711","62X","Health care",2022,52863.6,153326
+"36-10-0711","621","Ambulatory health care services",2022,22934.5,66425.6
+"36-10-0711","622","Hospitals",2022,20748.4,60142.7
+"36-10-0711","623","Nursing and residential care facilities",2022,9118.7,26694.7
+"36-10-0711","624","Social assistance",2022,6953.6,18918.1
+"36-10-0711","71","Arts, entertainment and recreation",2022,6922.5,16721.9
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2022,2912.2,7111.3
+"36-10-0711","713","Amusement, gambling and recreation industries",2022,3992,9608.8
+"36-10-0711","713A","Amusement and recreation industries",2022,2389.8,5921.2
+"36-10-0711","7132","Gambling industries",2022,1573.5,3641.6
+"36-10-0711","72","Accommodation and food services",2022,17075.5,47794
+"36-10-0711","721","Accommodation services",2022,5080.7,15655.5
+"36-10-0711","722","Food services and drinking places",2022,12226.2,32520.9
+"36-10-0711","81","Other services (except public administration)",2022,15603.2,42935.8
+"36-10-0711","811","Repair and maintenance",2022,4966.7,15717.5
+"36-10-0711","8111","Automotive repair and maintenance",2022,3142.2,8983.1
+"36-10-0711","811A","Repair and maintenance (except automotive)",2022,1820.4,6728.7
+"36-10-0711","812","Personal and laundry services",2022,3199.9,9195.3
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2022,6538.6,15765.3
+"36-10-0711","814","Private households",2022,907.3,2276.7
+"36-10-0711","91","Public administration",2022,61872.5,156960.7
+"36-10-0711","911","Federal government public administration",2022,30087.8,61613
+"36-10-0711","9111","Defence services",2022,6690.1,15039.1
+"36-10-0711","911A","Federal government public administration (except defence)",2022,23359.6,46553.9
+"36-10-0711","912","Provincial and territorial public administration",2022,10917.2,39370.4
+"36-10-0711","913","Local, municipal and regional public administration",2022,19975.1,50627.3
+"36-10-0711","914","Indigenous public administration",2022,1140.9,5686.4
+"36-10-0711","T001","All industries",2023,874424.9,2249764.8
+"36-10-0711","T002","Goods-producing industries",2023,184081.4,576680.3
+"36-10-0711","T003","Services-producing industries",2023,690982.9,1674685.7
+"36-10-0711","T010","Industrial production",2023,120915.5,378529.8
+"36-10-0711","T011","Non-durable manufacturing industries",2023,36971.6,94070
+"36-10-0711","T012","Durable manufacturing industries",2023,56993,117523.9
+"36-10-0711","T013","Information and communication technology sector",2023,67864.7,136076.4
+"36-10-0711","T014","Information and communication technology, manufacturing",2023,1900.5,3888.6
+"36-10-0711","T015","Information and communication technology, services",2023,66001.6,132285.7
+"36-10-0711","T016","Energy sector",2023,19454.8,150385.2
+"36-10-0711","T018","Public sector",2023,174586.7,458778.5
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2023,9362.2,41856.5
+"36-10-0711","11A","Crop and animal production",2023,8262.7,33012
+"36-10-0711","111","Crop production",2023,6204,25630.7
+"36-10-0711","111X","Crop production (except cannabis)",2023,4161.3,20419.9
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2023,2778.4,18130.8
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2023,1420.4,2304.5
+"36-10-0711","111CL","Cannabis production (licensed)",2023,4394.5,7206
+"36-10-0711","111CU","Cannabis production (unlicensed)",2023,264.2,1553.1
+"36-10-0711","112","Animal production and aquaculture",2023,2048.4,6731.3
+"36-10-0711","112A","Animal production (except aquaculture)",2023,2041.4,6204.7
+"36-10-0711","1125","Aquaculture",2023,7.6,567.3
+"36-10-0711","113","Forestry and logging",2023,463.7,3330.8
+"36-10-0711","114","Fishing, hunting and trapping",2023,23.8,2126.9
+"36-10-0711","115","Support activities for agriculture and forestry",2023,631.8,3456.7
+"36-10-0711","115A","Support activities for crop and animal production",2023,369.1,1377.5
+"36-10-0711","1153","Support activities for forestry",2023,262.9,2073.5
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2023,7575.6,110691
+"36-10-0711","211","Oil and gas extraction",2023,99.9,70542.9
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2023,99.9,32638.4
+"36-10-0711","21114","Oil sands extraction",2023,0,37803.8
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2023,6209.8,26655.1
+"36-10-0711","2121","Coal mining",2023,0,2848.9
+"36-10-0711","2122","Metal ore mining",2023,4843.8,15571.4
+"36-10-0711","21221","Iron ore mining",2023,0,3809.9
+"36-10-0711","21222","Gold and silver ore mining",2023,2426.5,5734.9
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2023,2011.3,4523.6
+"36-10-0711","21229","Other metal ore mining",2023,247.6,1271.4
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2023,1338.6,8258.9
+"36-10-0711","21231","Stone mining and quarrying",2023,546.5,1369.9
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2023,528.9,1386.5
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2023,263.7,5507.9
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2023,263.7,1716.7
+"36-10-0711","212396","Potash mining",2023,0,3797.3
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2023,1367.4,14828.9
+"36-10-0711","21311A","Support activities for oil and gas extraction",2023,134,10330.8
+"36-10-0711","21311B","Support activities for mining",2023,1230,4492.6
+"36-10-0711","22","Utilities",2023,15522.3,46864.6
+"36-10-0711","2211","Electric power generation, transmission and distribution",2023,11344,37157.2
+"36-10-0711","2212","Natural gas distribution",2023,2946.2,6183.8
+"36-10-0711","2213","Water, sewage and other systems",2023,1282.8,3657.4
+"36-10-0711","23","Construction",2023,57926.5,166221.6
+"36-10-0711","23A","Residential building construction",2023,23307,54462.9
+"36-10-0711","23B","Non-residential building construction",2023,8361.2,22741
+"36-10-0711","23X","Engineering and other construction activities",2023,13331.3,58513.1
+"36-10-0711","23D","Repair construction",2023,13477.2,31679.1
+"36-10-0711","31-33","Manufacturing",2023,93813.6,211380.8
+"36-10-0711","311","Food manufacturing",2023,12442.7,30937.5
+"36-10-0711","3111","Animal food manufacturing",2023,791.6,1581.7
+"36-10-0711","3112","Grain and oilseed milling",2023,703.9,2201.5
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2023,1121.6,1923.7
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2023,605,2310.6
+"36-10-0711","3115","Dairy product manufacturing",2023,1858.3,4088.8
+"36-10-0711","3116","Meat product manufacturing",2023,2384.8,7986.9
+"36-10-0711","3117","Seafood product preparation and packaging",2023,55.9,1320.8
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2023,3004.1,4841.6
+"36-10-0711","3119","Other food manufacturing",2023,2049.2,4728.3
+"36-10-0711","312","Beverage and tobacco product manufacturing",2023,1945,6574.2
+"36-10-0711","31211","Soft drink and ice manufacturing",2023,548.3,1329.2
+"36-10-0711","31212","Breweries",2023,882.6,2642.3
+"36-10-0711","3121A","Wineries and distilleries",2023,320.5,1051.8
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2023,185.4,1565.6
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2023,902,2272.4
+"36-10-0711","321","Wood product manufacturing",2023,2582.3,11227.9
+"36-10-0711","3211","Sawmills and wood preservation",2023,701.2,3990.5
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2023,886.6,3643.2
+"36-10-0711","3219","Other wood product manufacturing",2023,998.2,3740.7
+"36-10-0711","322","Paper manufacturing",2023,2103.3,7117.3
+"36-10-0711","3221","Pulp, paper and paperboard mills",2023,684.7,4364.7
+"36-10-0711","3222","Converted paper product manufacturing",2023,1421.5,2827.7
+"36-10-0711","323","Printing and related support activities",2023,1402.4,2927
+"36-10-0711","324","Petroleum and coal product manufacturing",2023,4587.6,13055.9
+"36-10-0711","32411","Petroleum refineries",2023,3527.8,11787.5
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2023,893.5,1249.8
+"36-10-0711","325","Chemical manufacturing",2023,9647.7,22331.4
+"36-10-0711","3251","Basic chemical manufacturing",2023,1606.7,5183.7
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2023,4072,8885.1
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2023,1410.1,4074.7
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2023,2635,4760.5
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2023,135.2,1394.4
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2023,3884.5,7192.2
+"36-10-0711","326","Plastics and rubber products manufacturing",2023,4169.9,8771.3
+"36-10-0711","327","Non-metallic mineral product manufacturing",2023,3157.4,7221.7
+"36-10-0711","331","Primary metal manufacturing",2023,5477.6,12249.9
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2023,2710.4,3251
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2023,878.7,1282.4
+"36-10-0711","3313","Alumina and aluminum production and processing",2023,533.6,4476.1
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2023,1132.2,2748.7
+"36-10-0711","3315","Foundries",2023,460.9,773.2
+"36-10-0711","332","Fabricated metal product manufacturing",2023,7343.6,15937.3
+"36-10-0711","333","Machinery manufacturing",2023,9593.6,20835.3
+"36-10-0711","334","Computer and electronic product manufacturing",2023,3375.4,6952.5
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2023,1345.6,3351.4
+"36-10-0711","336","Transportation equipment manufacturing",2023,19677.3,30212.3
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2023,16854.1,19514.6
+"36-10-0711","3361","Motor vehicle manufacturing",2023,6986.4,7772.1
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2023,384.3,1424.2
+"36-10-0711","3363","Motor vehicle parts manufacturing",2023,9179.5,9971.7
+"36-10-0711","3364","Aerospace product and parts manufacturing",2023,1913.8,7750.1
+"36-10-0711","3365","Railroad rolling stock manufacturing",2023,557.6,702.5
+"36-10-0711","3366","Ship and boat building",2023,64.9,1048.3
+"36-10-0711","3369","Other transportation equipment manufacturing",2023,429.4,1368.5
+"36-10-0711","337","Furniture and related product manufacturing",2023,2283.8,4791.5
+"36-10-0711","339","Miscellaneous manufacturing",2023,2477.6,5095.1
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2023,1030.9,1998.5
+"36-10-0711","3399","Other miscellaneous manufacturing",2023,1457.8,3109.1
+"36-10-0711","41","Wholesale trade",2023,58046.5,123104.9
+"36-10-0711","411","Farm product merchant wholesalers",2023,671.7,2850.5
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2023,574,7209.1
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2023,7096.4,14432.9
+"36-10-0711","414","Personal and household goods merchant wholesalers",2023,12276,21371.2
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2023,6568.2,11116.4
+"36-10-0711","416","Building material and supplies merchant wholesalers",2023,7365.7,17042.2
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2023,15745.5,33088.8
+"36-10-0711","418","Miscellaneous merchant wholesalers",2023,6243.4,13238.5
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2023,1875,3766.8
+"36-10-0711","44-45","Retail trade",2023,42915.3,118864.9
+"36-10-0711","441","Motor vehicle and parts dealers",2023,6218.7,19516.7
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2023,3350.7,9664.2
+"36-10-0711","445","Food and beverage retailers",2023,7076.4,20841.3
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2023,3129.6,7452.8
+"36-10-0711","455","General merchandise retailers",2023,5516.5,13907.2
+"36-10-0711","456","Health and personal care retailers",2023,4922.3,14190.7
+"36-10-0711","457","Gasoline stations and fuel vendors",2023,3213.4,9848.5
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2023,5676.3,13402.3
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2023,3970.5,10441.7
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2023,3336.4,8713.2
+"36-10-0711","459BL","Cannabis retailers (licensed)",2023,365.6,892.5
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2023,282.7,880
+"36-10-0711","4AA","Retail trade (except cannabis)",2023,42284.5,117128.1
+"36-10-0711","48-49","Transportation and warehousing",2023,33265.4,98615.4
+"36-10-0711","481","Air transportation",2023,4138.8,9744.3
+"36-10-0711","482","Rail transportation",2023,2248.4,9612.3
+"36-10-0711","483","Water transportation",2023,315.7,1709.5
+"36-10-0711","484","Truck transportation",2023,8325.7,22417.7
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2023,3358.5,9080.6
+"36-10-0711","4851","Urban transit systems",2023,1621.8,4760.3
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2023,1214.7,3064.2
+"36-10-0711","4853","Taxi and limousine service",2023,609.4,1438.3
+"36-10-0711","486","Pipeline transportation",2023,1238,11091.7
+"36-10-0711","486A","Crude oil and other pipeline transportation",2023,372.8,4842.4
+"36-10-0711","4862","Pipeline transportation of natural gas",2023,863,6293.1
+"36-10-0711","488","Support activities for transportation",2023,6681.5,19352.9
+"36-10-0711","49A","Postal service, couriers and messengers",2023,5182.3,10777.5
+"36-10-0711","491","Postal service",2023,2498.5,4855.1
+"36-10-0711","492","Couriers and messengers",2023,2673.5,5930.7
+"36-10-0711","493","Warehousing and storage",2023,2972.2,6173.9
+"36-10-0711","51","Information and cultural industries",2023,37591.8,78096.6
+"36-10-0711","512","Motion picture and sound recording industries",2023,1872,5139.4
+"36-10-0711","5121","Motion picture and video industries",2023,1561.6,4681.7
+"36-10-0711","5122","Sound recording industries",2023,312.5,465.9
+"36-10-0711","513","Publishing industries",2023,8249.3,13487.7
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2023,1439.3,2654.2
+"36-10-0711","5132","Software publishers",2023,6727.1,10701.8
+"36-10-0711","516","Broadcasting and content providers",2023,2932.5,5010.2
+"36-10-0711","5161","Radio and television broadcasting stations",2023,1039.5,2614
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2023,1899.3,2392.8
+"36-10-0711","517","Telecommunications",2023,18046.8,43714.4
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2023,4542.9,7358.5
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2023,1745.6,3175.9
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2023,21836,49518.2
+"36-10-0711","52","Finance and insurance",2023,88409.3,164238.7
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2023,48200.5,82855
+"36-10-0711","522B","Credit unions",2023,923.6,6200.9
+"36-10-0711","52E","Other finance and insurance",2023,25612.1,48143.1
+"36-10-0711","5222","Non-depository credit intermediation",2023,4246.3,6977.6
+"36-10-0711","52C","Financial auxiliaries",2023,16888.2,33184.3
+"36-10-0711","52D","Other financial intermediaries",2023,1317,2408.3
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2023,5865,9043.3
+"36-10-0711","5241","Insurance carriers",2023,13689.4,27011.9
+"36-10-0711","53","Real estate and rental and leasing",2023,110777.8,293647.4
+"36-10-0711","531","Real estate",2023,103908.5,276654.5
+"36-10-0711","5311","Lessors of real estate",2023,28499.5,76550.4
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2023,6044.1,13445.5
+"36-10-0711","5311A","Owner-occupied dwellings",2023,70065.2,187925
+"36-10-0711","532","Rental and leasing services",2023,4919.8,13996.2
+"36-10-0711","5321","Automotive equipment rental and leasing",2023,1334.4,3687.7
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2023,3673.8,10481.5
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2023,1922,2944.9
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2023,5631.1,13442.1
+"36-10-0711","54","Professional, scientific and technical services",2023,75049.2,164840.7
+"36-10-0711","541A","Legal, accounting and related services",2023,15625.5,34783.2
+"36-10-0711","5411","Legal services",2023,8304,17599.8
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2023,7325.1,17198.8
+"36-10-0711","5413","Architectural, engineering and related services",2023,11169.1,31223.8
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2023,17244.6,36709.7
+"36-10-0711","5414","Specialized design services",2023,877.1,1728.3
+"36-10-0711","5416","Management, scientific and technical consulting services",2023,8426.9,16769.7
+"36-10-0711","5417","Scientific research and development services",2023,3920.4,9350
+"36-10-0711","5419","Other professional, scientific and technical services",2023,4054.5,8939.7
+"36-10-0711","5415","Computer systems design and related services",2023,27418.9,56426.2
+"36-10-0711","5418","Advertising, public relations, and related services",2023,3872.8,6159.1
+"36-10-0711","55","Management of companies and enterprises",2023,537.7,1292.8
+"36-10-0711","56","Administrative and support, waste management and remediation services",2023,28440,61242.2
+"36-10-0711","561","Administrative and support services",2023,24678.4,52853.3
+"36-10-0711","561B","Other administrative and support services",2023,15241.1,30823.8
+"36-10-0711","5611","Office administrative services",2023,2853.4,6721.7
+"36-10-0711","561A","Facilities and other support services",2023,3970.4,8290.8
+"36-10-0711","5613","Employment services",2023,5586.9,10584
+"36-10-0711","5614","Business support services",2023,2829.1,5238.7
+"36-10-0711","5615","Travel arrangement and reservation services",2023,1121.9,2551.9
+"36-10-0711","5616","Investigation and security services",2023,2804.1,6649.2
+"36-10-0711","5617","Services to buildings and dwellings",2023,5574.3,13022.6
+"36-10-0711","562","Waste management and remediation services",2023,3800.7,8447
+"36-10-0711","61","Educational services",2023,49176.6,120697.5
+"36-10-0711","6111","Elementary and secondary schools",2023,25867.2,63431.1
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2023,3642.2,10540.7
+"36-10-0711","6113","Universities",2023,16517,39449.6
+"36-10-0711","611A","Other educational services",2023,3197.2,7394
+"36-10-0711","62","Health care and social assistance",2023,61943.2,177355.9
+"36-10-0711","62X","Health care",2023,54628.2,157678.8
+"36-10-0711","621","Ambulatory health care services",2023,23496.5,68352.1
+"36-10-0711","622","Hospitals",2023,21686.5,61854.5
+"36-10-0711","623","Nursing and residential care facilities",2023,9384.4,27422
+"36-10-0711","624","Social assistance",2023,7313.1,19674.8
+"36-10-0711","71","Arts, entertainment and recreation",2023,8020.4,18558
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2023,3317.6,7950.2
+"36-10-0711","713","Amusement, gambling and recreation industries",2023,4675.2,10605.2
+"36-10-0711","713A","Amusement and recreation industries",2023,2641.7,6489.7
+"36-10-0711","7132","Gambling industries",2023,1981.1,4031.2
+"36-10-0711","72","Accommodation and food services",2023,18277.6,50494.8
+"36-10-0711","721","Accommodation services",2023,5550.7,16673.2
+"36-10-0711","722","Food services and drinking places",2023,13005,34277.3
+"36-10-0711","81","Other services (except public administration)",2023,16193.9,44782.9
+"36-10-0711","811","Repair and maintenance",2023,5048.6,16117.8
+"36-10-0711","8111","Automotive repair and maintenance",2023,3187.3,9333.6
+"36-10-0711","811A","Repair and maintenance (except automotive)",2023,1857.2,6775.9
+"36-10-0711","812","Personal and laundry services",2023,3240.1,9535.5
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2023,6987.9,16821.7
+"36-10-0711","814","Private households",2023,933.3,2336.1
+"36-10-0711","91","Public administration",2023,63491.4,160702.3
+"36-10-0711","911","Federal government public administration",2023,30357.2,62220.6
+"36-10-0711","9111","Defence services",2023,6544.3,15033.9
+"36-10-0711","911A","Federal government public administration (except defence)",2023,23766.4,47158.9
+"36-10-0711","912","Provincial and territorial public administration",2023,11521.2,40826.9
+"36-10-0711","913","Local, municipal and regional public administration",2023,20576.4,51943.5
+"36-10-0711","914","Indigenous public administration",2023,1226.5,5982
+"36-10-0711","T001","All industries",2024,889453.6,2293208.9
+"36-10-0711","T002","Goods-producing industries",2024,179865.1,577066.9
+"36-10-0711","T003","Services-producing industries",2024,710653.3,1718304.3
+"36-10-0711","T010","Industrial production",2024,117803.9,378130.4
+"36-10-0711","T011","Non-durable manufacturing industries",2024,37155,94213.6
+"36-10-0711","T012","Durable manufacturing industries",2024,52427.6,111277.4
+"36-10-0711","T013","Information and communication technology sector",2024,68976.8,137940.1
+"36-10-0711","T014","Information and communication technology, manufacturing",2024,1803.8,3789.3
+"36-10-0711","T015","Information and communication technology, services",2024,67227.2,134261.7
+"36-10-0711","T016","Energy sector",2024,20064.8,154424.5
+"36-10-0711","T018","Public sector",2024,180654.9,474437
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2024,9532.4,42919.8
+"36-10-0711","11A","Crop and animal production",2024,8424,34248.7
+"36-10-0711","111","Crop production",2024,6384.3,26817.2
+"36-10-0711","111X","Crop production (except cannabis)",2024,4270.3,21378
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2024,2785.9,18928.6
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2024,1533.4,2480.2
+"36-10-0711","111CL","Cannabis production (licensed)",2024,4731,8099.4
+"36-10-0711","111CU","Cannabis production (unlicensed)",2024,258.3,1512.8
+"36-10-0711","112","Animal production and aquaculture",2024,2037.9,6731
+"36-10-0711","112A","Animal production (except aquaculture)",2024,2030.6,6186.1
+"36-10-0711","1125","Aquaculture",2024,8,590.5
+"36-10-0711","113","Forestry and logging",2024,420.9,3250.5
+"36-10-0711","114","Fishing, hunting and trapping",2024,27.2,2110
+"36-10-0711","115","Support activities for agriculture and forestry",2024,681.6,3420.1
+"36-10-0711","115A","Support activities for crop and animal production",2024,336.4,1285.3
+"36-10-0711","1153","Support activities for forestry",2024,343.2,2125.5
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2024,7894,114870.6
+"36-10-0711","211","Oil and gas extraction",2024,112.1,73255.5
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2024,112.1,33944.1
+"36-10-0711","21114","Oil sands extraction",2024,0,39202.4
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2024,6487.2,27804.8
+"36-10-0711","2121","Coal mining",2024,0,2663.6
+"36-10-0711","2122","Metal ore mining",2024,5150.6,16732.9
+"36-10-0711","21221","Iron ore mining",2024,0,3962.4
+"36-10-0711","21222","Gold and silver ore mining",2024,2742.5,6107.6
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2024,2004.9,4772.3
+"36-10-0711","21229","Other metal ore mining",2024,239,1596.8
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2024,1254,8319.4
+"36-10-0711","21231","Stone mining and quarrying",2024,555.9,1423.3
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2024,527.1,1449
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2024,183.5,5447.8
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2024,183.5,1347.5
+"36-10-0711","212396","Potash mining",2024,0,4108.6
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2024,1369.9,15370.5
+"36-10-0711","21311A","Support activities for oil and gas extraction",2024,111.8,10764.8
+"36-10-0711","21311B","Support activities for mining",2024,1259.8,4613.9
+"36-10-0711","22","Utilities",2024,16052.9,47077.1
+"36-10-0711","2211","Electric power generation, transmission and distribution",2024,11828.6,37231.5
+"36-10-0711","2212","Natural gas distribution",2024,2919.6,6177.8
+"36-10-0711","2213","Water, sewage and other systems",2024,1312.6,3734.1
+"36-10-0711","23","Construction",2024,56648.8,166321.5
+"36-10-0711","23A","Residential building construction",2024,21952.5,53882.8
+"36-10-0711","23B","Non-residential building construction",2024,8651,24144.3
+"36-10-0711","23X","Engineering and other construction activities",2024,13770.5,57992.2
+"36-10-0711","23D","Repair construction",2024,12852,31299
+"36-10-0711","31-33","Manufacturing",2024,89520.3,205365.5
+"36-10-0711","311","Food manufacturing",2024,12188.8,31283.3
+"36-10-0711","3111","Animal food manufacturing",2024,827.5,1518.6
+"36-10-0711","3112","Grain and oilseed milling",2024,666.1,2159.8
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2024,1201,2193.1
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2024,565.8,2241.1
+"36-10-0711","3115","Dairy product manufacturing",2024,1873.9,4170.5
+"36-10-0711","3116","Meat product manufacturing",2024,2094.8,7946.8
+"36-10-0711","3117","Seafood product preparation and packaging",2024,58.7,1516.3
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2024,3036.6,4904.5
+"36-10-0711","3119","Other food manufacturing",2024,2073.2,4695.2
+"36-10-0711","312","Beverage and tobacco product manufacturing",2024,1872.7,6200.8
+"36-10-0711","31211","Soft drink and ice manufacturing",2024,560.3,1374.5
+"36-10-0711","31212","Breweries",2024,804.4,2325.1
+"36-10-0711","3121A","Wineries and distilleries",2024,305.4,971.9
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2024,189.1,1531.9
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2024,836.4,2047.2
+"36-10-0711","321","Wood product manufacturing",2024,2507.8,11224.7
+"36-10-0711","3211","Sawmills and wood preservation",2024,705.4,3938.8
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2024,851.6,3748.8
+"36-10-0711","3219","Other wood product manufacturing",2024,958.6,3718.2
+"36-10-0711","322","Paper manufacturing",2024,1919.6,6743.9
+"36-10-0711","3221","Pulp, paper and paperboard mills",2024,529.8,4019.7
+"36-10-0711","3222","Converted paper product manufacturing",2024,1374.1,2760.1
+"36-10-0711","323","Printing and related support activities",2024,1363.3,2684
+"36-10-0711","324","Petroleum and coal product manufacturing",2024,4733.8,13318.4
+"36-10-0711","32411","Petroleum refineries",2024,3574.3,11905.4
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2024,970.4,1352.2
+"36-10-0711","325","Chemical manufacturing",2024,10367.4,23340.4
+"36-10-0711","3251","Basic chemical manufacturing",2024,1548.2,5121.4
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2024,4062.3,8930.2
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2024,1594.8,4351.7
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2024,2488.6,4598.7
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2024,125.5,1351.1
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2024,4794.5,8421.7
+"36-10-0711","326","Plastics and rubber products manufacturing",2024,4294.5,8780.2
+"36-10-0711","327","Non-metallic mineral product manufacturing",2024,2699.2,6521.4
+"36-10-0711","331","Primary metal manufacturing",2024,5347.1,12042.7
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2024,2717.4,3267.3
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2024,885,1287.7
+"36-10-0711","3313","Alumina and aluminum production and processing",2024,501.9,4368.8
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2024,1075.3,2696.4
+"36-10-0711","3315","Foundries",2024,407.6,679.5
+"36-10-0711","332","Fabricated metal product manufacturing",2024,7025.7,15108.4
+"36-10-0711","333","Machinery manufacturing",2024,8498.8,19251.7
+"36-10-0711","334","Computer and electronic product manufacturing",2024,3203.6,6785.7
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2024,1326.6,3187.4
+"36-10-0711","336","Transportation equipment manufacturing",2024,17452.7,27962.3
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2024,14758.2,17421.5
+"36-10-0711","3361","Motor vehicle manufacturing",2024,5943,6839.5
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2024,326.2,1305.9
+"36-10-0711","3363","Motor vehicle parts manufacturing",2024,8201.8,8944.7
+"36-10-0711","3364","Aerospace product and parts manufacturing",2024,1879.6,7905
+"36-10-0711","3365","Railroad rolling stock manufacturing",2024,559.8,718.6
+"36-10-0711","3366","Ship and boat building",2024,61.5,1061.9
+"36-10-0711","3369","Other transportation equipment manufacturing",2024,324.4,1033.1
+"36-10-0711","337","Furniture and related product manufacturing",2024,2262.8,4652.5
+"36-10-0711","339","Miscellaneous manufacturing",2024,2140.1,4568.7
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2024,964.9,1852.4
+"36-10-0711","3399","Other miscellaneous manufacturing",2024,1149.6,2695.4
+"36-10-0711","41","Wholesale trade",2024,58529.3,124628.7
+"36-10-0711","411","Farm product merchant wholesalers",2024,715.9,3007.2
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2024,547.9,6935.1
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2024,7224.5,14577
+"36-10-0711","414","Personal and household goods merchant wholesalers",2024,12982.3,22760.2
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2024,6414.3,11183
+"36-10-0711","416","Building material and supplies merchant wholesalers",2024,7222.7,17042.2
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2024,15528.3,32857.3
+"36-10-0711","418","Miscellaneous merchant wholesalers",2024,6523.2,13635.9
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2024,1870.5,3718
+"36-10-0711","44-45","Retail trade",2024,43409.6,120647.5
+"36-10-0711","441","Motor vehicle and parts dealers",2024,6272.7,19672.8
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2024,3213.1,9712.6
+"36-10-0711","445","Food and beverage retailers",2024,7095,20737
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2024,3234.5,7579.6
+"36-10-0711","455","General merchandise retailers",2024,5719.6,14421.8
+"36-10-0711","456","Health and personal care retailers",2024,5129.6,14630.7
+"36-10-0711","457","Gasoline stations and fuel vendors",2024,3558.7,10912.1
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2024,5919.4,14086
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2024,3433.4,9373.1
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2024,2812.8,7658.9
+"36-10-0711","459BL","Cannabis retailers (licensed)",2024,379.5,949.6
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2024,272.9,847.1
+"36-10-0711","4AA","Retail trade (except cannabis)",2024,42772.2,118879.3
+"36-10-0711","48-49","Transportation and warehousing",2024,34430.4,102348.5
+"36-10-0711","481","Air transportation",2024,4625.1,10884.5
+"36-10-0711","482","Rail transportation",2024,2278.7,9775.7
+"36-10-0711","483","Water transportation",2024,327.4,1822.3
+"36-10-0711","484","Truck transportation",2024,8363.8,22888.3
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2024,3858.7,10075.2
+"36-10-0711","4851","Urban transit systems",2024,1923.6,5340.9
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2024,1240.8,3217.5
+"36-10-0711","4853","Taxi and limousine service",2024,687.3,1607.7
+"36-10-0711","486","Pipeline transportation",2024,1279.8,11663
+"36-10-0711","486A","Crude oil and other pipeline transportation",2024,378.2,5138
+"36-10-0711","4862","Pipeline transportation of natural gas",2024,900.2,6557.6
+"36-10-0711","488","Support activities for transportation",2024,6856.8,19836.7
+"36-10-0711","49A","Postal service, couriers and messengers",2024,5047.8,10573.3
+"36-10-0711","491","Postal service",2024,2193.4,4272.4
+"36-10-0711","492","Couriers and messengers",2024,2791.7,6203.3
+"36-10-0711","493","Warehousing and storage",2024,2930.7,6130.6
+"36-10-0711","51","Information and cultural industries",2024,38651.8,79985.8
+"36-10-0711","512","Motion picture and sound recording industries",2024,1826.9,5011
+"36-10-0711","5121","Motion picture and video industries",2024,1508.5,4541.2
+"36-10-0711","5122","Sound recording industries",2024,319.4,475
+"36-10-0711","513","Publishing industries",2024,8482.9,13725.3
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2024,1298.9,2428.3
+"36-10-0711","5132","Software publishers",2024,7053.3,11097.9
+"36-10-0711","516","Broadcasting and content providers",2024,2929.3,4940.3
+"36-10-0711","5161","Radio and television broadcasting stations",2024,995,2488.6
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2024,1943,2447.9
+"36-10-0711","517","Telecommunications",2024,18614.8,45069.5
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2024,4688.2,7675.1
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2024,1868.1,3337.8
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2024,22619.5,51126.6
+"36-10-0711","52","Finance and insurance",2024,92987.6,170467.5
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2024,50524.8,85506.5
+"36-10-0711","522B","Credit unions",2024,956.5,6386.8
+"36-10-0711","52E","Other finance and insurance",2024,27201.4,50431.7
+"36-10-0711","5222","Non-depository credit intermediation",2024,4364.1,7173
+"36-10-0711","52C","Financial auxiliaries",2024,18106.2,34976.2
+"36-10-0711","52D","Other financial intermediaries",2024,1362.8,2468.6
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2024,6329,9486.5
+"36-10-0711","5241","Insurance carriers",2024,14325.3,28065
+"36-10-0711","53","Real estate and rental and leasing",2024,114602.4,302285.7
+"36-10-0711","531","Real estate",2024,107147.2,284109.8
+"36-10-0711","5311","Lessors of real estate",2024,29805.8,78693.6
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2024,6551,14895
+"36-10-0711","5311A","Owner-occupied dwellings",2024,71487,191683.5
+"36-10-0711","532","Rental and leasing services",2024,5432.2,15112.9
+"36-10-0711","5321","Automotive equipment rental and leasing",2024,1589.8,4355.3
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2024,3864.8,10796.1
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2024,2008.1,3042
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2024,5907.5,13845.4
+"36-10-0711","54","Professional, scientific and technical services",2024,77142.5,168519.1
+"36-10-0711","541A","Legal, accounting and related services",2024,16142.7,35831.2
+"36-10-0711","5411","Legal services",2024,8623.9,18215.8
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2024,7521.6,17628.8
+"36-10-0711","5413","Architectural, engineering and related services",2024,11742.1,32566.5
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2024,17971.4,37965.5
+"36-10-0711","5414","Specialized design services",2024,875.9,1731.6
+"36-10-0711","5416","Management, scientific and technical consulting services",2024,8971.4,17591.5
+"36-10-0711","5417","Scientific research and development services",2024,4096.9,9770.5
+"36-10-0711","5419","Other professional, scientific and technical services",2024,4063.8,8957.8
+"36-10-0711","5415","Computer systems design and related services",2024,27549.6,56313.4
+"36-10-0711","5418","Advertising, public relations, and related services",2024,3961.8,6202.3
+"36-10-0711","55","Management of companies and enterprises",2024,376.4,905
+"36-10-0711","56","Administrative and support, waste management and remediation services",2024,28278.8,61043.7
+"36-10-0711","561","Administrative and support services",2024,24527.4,52388.9
+"36-10-0711","561B","Other administrative and support services",2024,14957.4,30187.4
+"36-10-0711","5611","Office administrative services",2024,2834.8,6816.1
+"36-10-0711","561A","Facilities and other support services",2024,3939.6,8166.4
+"36-10-0711","5613","Employment services",2024,5466.9,10213.5
+"36-10-0711","5614","Business support services",2024,2712.4,4992.5
+"36-10-0711","5615","Travel arrangement and reservation services",2024,1211.1,2654
+"36-10-0711","5616","Investigation and security services",2024,2790,6549.8
+"36-10-0711","5617","Services to buildings and dwellings",2024,5664.6,13244.1
+"36-10-0711","562","Waste management and remediation services",2024,3791.1,8742.5
+"36-10-0711","61","Educational services",2024,51249.5,125009.3
+"36-10-0711","6111","Elementary and secondary schools",2024,27758.7,66729.5
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2024,3843.5,11068.1
+"36-10-0711","6113","Universities",2024,16465.4,39796.8
+"36-10-0711","611A","Other educational services",2024,3225.8,7527.4
+"36-10-0711","62","Health care and social assistance",2024,64223.1,184601.2
+"36-10-0711","62X","Health care",2024,56496,163687.8
+"36-10-0711","621","Ambulatory health care services",2024,24008.2,70197.6
+"36-10-0711","622","Hospitals",2024,22748.8,65118.1
+"36-10-0711","623","Nursing and residential care facilities",2024,9683.1,28331.9
+"36-10-0711","624","Social assistance",2024,7725.6,20894.9
+"36-10-0711","71","Arts, entertainment and recreation",2024,8213.1,18978.9
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2024,3315.5,7974.4
+"36-10-0711","713","Amusement, gambling and recreation industries",2024,4859,10985.5
+"36-10-0711","713A","Amusement and recreation industries",2024,2763.2,6749.1
+"36-10-0711","7132","Gambling industries",2024,2043.2,4152.3
+"36-10-0711","72","Accommodation and food services",2024,18420.9,50894.7
+"36-10-0711","721","Accommodation services",2024,5712.1,17040
+"36-10-0711","722","Food services and drinking places",2024,13022,34414.5
+"36-10-0711","81","Other services (except public administration)",2024,16146.5,44863.8
+"36-10-0711","811","Repair and maintenance",2024,4809.2,15702.9
+"36-10-0711","8111","Automotive repair and maintenance",2024,3020.4,9221.6
+"36-10-0711","811A","Repair and maintenance (except automotive)",2024,1785.2,6470.8
+"36-10-0711","812","Personal and laundry services",2024,3260.4,9669
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2024,7153.1,17174.9
+"36-10-0711","814","Private households",2024,935.1,2336.1
+"36-10-0711","91","Public administration",2024,65236,164809.7
+"36-10-0711","911","Federal government public administration",2024,31299.5,64061.2
+"36-10-0711","9111","Defence services",2024,6654.6,15339.1
+"36-10-0711","911A","Federal government public administration (except defence)",2024,24594.4,48676.8
+"36-10-0711","912","Provincial and territorial public administration",2024,11774.2,41970.2
+"36-10-0711","913","Local, municipal and regional public administration",2024,21077.1,52878.5
+"36-10-0711","914","Indigenous public administration",2024,1289.8,6203.3
+"36-10-0711","T001","All industries",2025,900844.9,2328832.2
+"36-10-0711","T002","Goods-producing industries",2025,180006.4,584402.8
+"36-10-0711","T003","Services-producing industries",2025,721953.2,1746351.5
+"36-10-0711","T010","Industrial production",2025,117962,379887.2
+"36-10-0711","T011","Non-durable manufacturing industries",2025,36184.4,91318.3
+"36-10-0711","T012","Durable manufacturing industries",2025,51934.8,109252.8
+"36-10-0711","T013","Information and communication technology sector",2025,70189.2,139968.1
+"36-10-0711","T014","Information and communication technology, manufacturing",2025,1843.1,3966.3
+"36-10-0711","T015","Information and communication technology, services",2025,68400.2,136087.9
+"36-10-0711","T016","Energy sector",2025,20935.5,159976.9
+"36-10-0711","T018","Public sector",2025,182764.4,481219.9
+"36-10-0711","11","Agriculture, forestry, fishing and hunting",2025,9617.8,45546.1
+"36-10-0711","11A","Crop and animal production",2025,8588.3,37220.9
+"36-10-0711","111","Crop production",2025,6507,29551.2
+"36-10-0711","111X","Crop production (except cannabis)",2025,4239.1,23544
+"36-10-0711","111A","Crop production (except cannabis, greenhouse, nursery and floriculture production)",2025,2696.2,20997.5
+"36-10-0711","1114A","Greenhouse, nursery and floriculture production (except cannabis)",2025,1598.2,2576.1
+"36-10-0711","111CL","Cannabis production (licensed)",2025,5808.7,10595.8
+"36-10-0711","111CU","Cannabis production (unlicensed)",2025,266.5,1560.4
+"36-10-0711","112","Animal production and aquaculture",2025,2079.2,6797.1
+"36-10-0711","112A","Animal production (except aquaculture)",2025,2072.6,6263.7
+"36-10-0711","1125","Aquaculture",2025,7.1,581
+"36-10-0711","113","Forestry and logging",2025,410.8,3113.7
+"36-10-0711","114","Fishing, hunting and trapping",2025,26.2,2088.7
+"36-10-0711","115","Support activities for agriculture and forestry",2025,624.3,3349.4
+"36-10-0711","115A","Support activities for crop and animal production",2025,330.5,1302.3
+"36-10-0711","1153","Support activities for forestry",2025,293.5,2039.1
+"36-10-0711","21","Mining, quarrying, and oil and gas extraction",2025,8349.9,119204.9
+"36-10-0711","211","Oil and gas extraction",2025,111.9,76466.8
+"36-10-0711","21111","Oil and gas extraction (except oil sands)",2025,111.9,35652
+"36-10-0711","21114","Oil sands extraction",2025,0,40804.8
+"36-10-0711","212","Mining and quarrying (except oil and gas)",2025,6881.6,28218.3
+"36-10-0711","2121","Coal mining",2025,0,2784.9
+"36-10-0711","2122","Metal ore mining",2025,5501.4,17094.3
+"36-10-0711","21221","Iron ore mining",2025,0,3963.4
+"36-10-0711","21222","Gold and silver ore mining",2025,2982.7,6295.8
+"36-10-0711","21223","Copper, nickel, lead and zinc ore mining",2025,2089.2,5059.9
+"36-10-0711","21229","Other metal ore mining",2025,227.7,1494.1
+"36-10-0711","2123","Non-metallic mineral mining and quarrying",2025,1263.4,8313.5
+"36-10-0711","21231","Stone mining and quarrying",2025,563.8,1430.3
+"36-10-0711","21232","Sand, gravel, clay, and ceramic and refractory minerals mining and quarrying",2025,495.7,1430.2
+"36-10-0711","21239","Other non-metallic mineral mining and quarrying",2025,211.1,5454.6
+"36-10-0711","21239X","Other non-metallic mineral mining and quarrying (except potash)",2025,211.1,1346.5
+"36-10-0711","212396","Potash mining",2025,0,4114.7
+"36-10-0711","213","Support activities for mining, and oil and gas extraction",2025,1446.4,16154.8
+"36-10-0711","21311A","Support activities for oil and gas extraction",2025,130.8,11364
+"36-10-0711","21311B","Support activities for mining",2025,1314.2,4798.4
+"36-10-0711","22","Utilities",2025,16661.6,48186.8
+"36-10-0711","2211","Electric power generation, transmission and distribution",2025,12211,38162.4
+"36-10-0711","2212","Natural gas distribution",2025,3214,6426.2
+"36-10-0711","2213","Water, sewage and other systems",2025,1300.9,3713.2
+"36-10-0711","23","Construction",2025,56771.3,170323
+"36-10-0711","23A","Residential building construction",2025,21158.8,55056.3
+"36-10-0711","23B","Non-residential building construction",2025,8849.2,24567.7
+"36-10-0711","23X","Engineering and other construction activities",2025,14452.2,60117.1
+"36-10-0711","23D","Repair construction",2025,12933.1,31540.7
+"36-10-0711","31-33","Manufacturing",2025,88046.3,200455.2
+"36-10-0711","311","Food manufacturing",2025,11830.6,30493.9
+"36-10-0711","3111","Animal food manufacturing",2025,839.9,1567.3
+"36-10-0711","3112","Grain and oilseed milling",2025,663.6,2055.9
+"36-10-0711","3113","Sugar and confectionery product manufacturing",2025,1250.2,2261.6
+"36-10-0711","3114","Fruit and vegetable preserving and specialty food manufacturing",2025,615.5,2308.6
+"36-10-0711","3115","Dairy product manufacturing",2025,1883.2,4188.4
+"36-10-0711","3116","Meat product manufacturing",2025,1994,7595.9
+"36-10-0711","3117","Seafood product preparation and packaging",2025,55.8,1440.1
+"36-10-0711","3118","Bakeries and tortilla manufacturing",2025,2641.9,4593.5
+"36-10-0711","3119","Other food manufacturing",2025,2144.2,4593
+"36-10-0711","312","Beverage and tobacco product manufacturing",2025,1800,5934.9
+"36-10-0711","31211","Soft drink and ice manufacturing",2025,534.3,1313.5
+"36-10-0711","31212","Breweries",2025,726.2,2170
+"36-10-0711","3121A","Wineries and distilleries",2025,356.2,1083.6
+"36-10-0711","312A","Tobacco and cannabis product manufacturing",2025,167.6,1383.6
+"36-10-0711","31X","Textile, clothing and leather product manufacturing",2025,818.2,2033.1
+"36-10-0711","321","Wood product manufacturing",2025,2366.4,10927.3
+"36-10-0711","3211","Sawmills and wood preservation",2025,631.4,3737.3
+"36-10-0711","3212","Veneer, plywood and engineered wood product manufacturing",2025,876.2,3798.9
+"36-10-0711","3219","Other wood product manufacturing",2025,861.4,3589.2
+"36-10-0711","322","Paper manufacturing",2025,1930.1,6007.5
+"36-10-0711","3221","Pulp, paper and paperboard mills",2025,629.3,3452.5
+"36-10-0711","3222","Converted paper product manufacturing",2025,1307.3,2564
+"36-10-0711","323","Printing and related support activities",2025,1248.5,2462
+"36-10-0711","324","Petroleum and coal product manufacturing",2025,4842.5,13395.7
+"36-10-0711","32411","Petroleum refineries",2025,3720,12049.9
+"36-10-0711","3241A","Petroleum and coal product manufacturing (except petroleum refineries)",2025,947.3,1320
+"36-10-0711","325","Chemical manufacturing",2025,9863.4,22467
+"36-10-0711","3251","Basic chemical manufacturing",2025,1587.6,4665.2
+"36-10-0711","325C","Miscellaneous chemical product manufacturing",2025,3967.8,9109
+"36-10-0711","3252","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",2025,1692,4659.6
+"36-10-0711","325A","Other miscellaneous chemical product manufacturing",2025,2332.1,4525.4
+"36-10-0711","3253","Pesticide, fertilizer and other agricultural chemical manufacturing",2025,131.5,1144.4
+"36-10-0711","3254","Pharmaceutical and medicine manufacturing",2025,4291.5,7973.9
+"36-10-0711","326","Plastics and rubber products manufacturing",2025,4239.6,8753.1
+"36-10-0711","327","Non-metallic mineral product manufacturing",2025,2417.2,6287.8
+"36-10-0711","331","Primary metal manufacturing",2025,5139.6,11222.2
+"36-10-0711","3311","Iron and steel mills and ferro-alloy manufacturing",2025,2536.4,3076.2
+"36-10-0711","3312","Steel product manufacturing from purchased steel",2025,999,1418.4
+"36-10-0711","3313","Alumina and aluminum production and processing",2025,435.4,3692.3
+"36-10-0711","3314","Non-ferrous metal (except aluminum) production and processing",2025,1031.1,2646.7
+"36-10-0711","3315","Foundries",2025,387.1,642.6
+"36-10-0711","332","Fabricated metal product manufacturing",2025,6905,14434.6
+"36-10-0711","333","Machinery manufacturing",2025,8556.6,19460.9
+"36-10-0711","334","Computer and electronic product manufacturing",2025,3273.5,7107.1
+"36-10-0711","335","Electrical equipment, appliance and component manufacturing",2025,1369.3,3109
+"36-10-0711","336","Transportation equipment manufacturing",2025,17374.4,27617.5
+"36-10-0711","336Y","Motor vehicles and parts manufacturing",2025,14639.8,17156
+"36-10-0711","3361","Motor vehicle manufacturing",2025,5971.1,6823.1
+"36-10-0711","3362","Motor vehicle body and trailer manufacturing",2025,244.5,1156
+"36-10-0711","3363","Motor vehicle parts manufacturing",2025,8188.8,8906.8
+"36-10-0711","3364","Aerospace product and parts manufacturing",2025,1876.5,7860.7
+"36-10-0711","3365","Railroad rolling stock manufacturing",2025,541,700.2
+"36-10-0711","3366","Ship and boat building",2025,63.2,1085
+"36-10-0711","3369","Other transportation equipment manufacturing",2025,359.1,950.6
+"36-10-0711","337","Furniture and related product manufacturing",2025,2424,4659.7
+"36-10-0711","339","Miscellaneous manufacturing",2025,2237.4,4704.3
+"36-10-0711","3391","Medical equipment and supplies manufacturing",2025,930.6,1805.7
+"36-10-0711","3399","Other miscellaneous manufacturing",2025,1313.3,2910.3
+"36-10-0711","41","Wholesale trade",2025,59174.1,126633.7
+"36-10-0711","411","Farm product merchant wholesalers",2025,763.9,3169.6
+"36-10-0711","412","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",2025,574.1,6969.9
+"36-10-0711","413","Food, beverage and tobacco merchant wholesalers",2025,7492.5,15025.7
+"36-10-0711","414","Personal and household goods merchant wholesalers",2025,13337.8,23304.7
+"36-10-0711","415","Motor vehicle and motor vehicle parts and accessories merchant wholesalers",2025,6471.5,11512.4
+"36-10-0711","416","Building material and supplies merchant wholesalers",2025,7274.8,17426.1
+"36-10-0711","417","Machinery, equipment and supplies merchant wholesalers",2025,15445.4,33070.2
+"36-10-0711","418","Miscellaneous merchant wholesalers",2025,6356.2,13319.3
+"36-10-0711","419","Business-to-business electronic markets, and agents and brokers",2025,1941.6,3792.4
+"36-10-0711","44-45","Retail trade",2025,44717.7,124038.4
+"36-10-0711","441","Motor vehicle and parts dealers",2025,6313.3,20242.9
+"36-10-0711","444","Building material and garden equipment and supplies dealers",2025,3271.1,10040.1
+"36-10-0711","445","Food and beverage retailers",2025,7155.2,20903
+"36-10-0711","449","Furniture, home furnishings, electronics and appliances retailers",2025,3270.9,7541.4
+"36-10-0711","455","General merchandise retailers",2025,5869.7,14665.9
+"36-10-0711","456","Health and personal care retailers",2025,5586.6,15638.1
+"36-10-0711","457","Gasoline stations and fuel vendors",2025,3408.5,10457.8
+"36-10-0711","458","Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",2025,6551.8,15409.9
+"36-10-0711","459","Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",2025,3547.4,9826.2
+"36-10-0711","459A","Sporting goods, hobby, musical instrument, book and miscellaneous retailers (except cannabis)",2025,2906.3,8036.8
+"36-10-0711","459BL","Cannabis retailers (licensed)",2025,394.5,998.5
+"36-10-0711","459BU","Cannabis retailers (unlicensed)",2025,278.8,867.3
+"36-10-0711","4AA","Retail trade (except cannabis)",2025,44059.7,122205.2
+"36-10-0711","48-49","Transportation and warehousing",2025,34705.9,103484.6
+"36-10-0711","481","Air transportation",2025,4633.3,11003.5
+"36-10-0711","482","Rail transportation",2025,2220.2,9683.7
+"36-10-0711","483","Water transportation",2025,348.3,1940.6
+"36-10-0711","484","Truck transportation",2025,8287.1,22823.8
+"36-10-0711","48Z","Transit, ground passenger and scenic and sightseeing transportation",2025,4055.8,10373.5
+"36-10-0711","4851","Urban transit systems",2025,2042.5,5420.9
+"36-10-0711","48A","Other transit and ground passenger transportation and scenic and sightseeing transportation",2025,1187,3260.5
+"36-10-0711","4853","Taxi and limousine service",2025,791.3,1806.8
+"36-10-0711","486","Pipeline transportation",2025,1395,12269.6
+"36-10-0711","486A","Crude oil and other pipeline transportation",2025,383.3,5476.1
+"36-10-0711","4862","Pipeline transportation of natural gas",2025,1013.6,6808.7
+"36-10-0711","488","Support activities for transportation",2025,6854.3,20033.7
+"36-10-0711","49A","Postal service, couriers and messengers",2025,4880.3,10239.2
+"36-10-0711","491","Postal service",2025,1952.1,3809.6
+"36-10-0711","492","Couriers and messengers",2025,2837.6,6278.2
+"36-10-0711","493","Warehousing and storage",2025,3103.8,6406.4
+"36-10-0711","51","Information and cultural industries",2025,39702.7,81368.1
+"36-10-0711","512","Motion picture and sound recording industries",2025,1706.3,4693
+"36-10-0711","5121","Motion picture and video industries",2025,1389.4,4221.4
+"36-10-0711","5122","Sound recording industries",2025,316.9,473.1
+"36-10-0711","513","Publishing industries",2025,8846.7,14150.5
+"36-10-0711","5131","Newspaper, periodical, book and directory publishers",2025,1263,2350.8
+"36-10-0711","5132","Software publishers",2025,7423.4,11560.5
+"36-10-0711","516","Broadcasting and content providers",2025,2916.7,4888.3
+"36-10-0711","5161","Radio and television broadcasting stations",2025,930.9,2361.8
+"36-10-0711","5162","Media streaming distribution services, and other media networks and content providers",2025,1999.1,2526.1
+"36-10-0711","517","Telecommunications",2025,19003.3,46145.2
+"36-10-0711","518","Computing infrastructure providers, data processing, web hosting, and related services",2025,4883.8,7897.9
+"36-10-0711","519","Web search portals, libraries, archives, and all other information services",2025,2012,3382.7
+"36-10-0711","51A","Pay and specialty television, telecommunications and other information services",2025,23281.9,52312
+"36-10-0711","52","Finance and insurance",2025,97656.9,177395.1
+"36-10-0711","52BX","Banking, monetary authorities and other depository credit intermediation",2025,52232.1,88009.3
+"36-10-0711","522B","Credit unions",2025,1005.9,6707
+"36-10-0711","52E","Other finance and insurance",2025,29727.4,53849.6
+"36-10-0711","5222","Non-depository credit intermediation",2025,4596.4,7459.1
+"36-10-0711","52C","Financial auxiliaries",2025,19887.6,37426
+"36-10-0711","52D","Other financial intermediaries",2025,1551.5,2736.4
+"36-10-0711","526A","Funds and other financial vehicles (except securitization vehicles)",2025,6964.5,10243.8
+"36-10-0711","5241","Insurance carriers",2025,14765.6,28810.6
+"36-10-0711","53","Real estate and rental and leasing",2025,116042.7,307607.6
+"36-10-0711","531","Real estate",2025,108381.2,288977.1
+"36-10-0711","5311","Lessors of real estate",2025,30075.4,80173.2
+"36-10-0711","531A","Offices of real estate agents and brokers and activities related to real estate",2025,6282,14628.1
+"36-10-0711","5311A","Owner-occupied dwellings",2025,72675.5,195281.2
+"36-10-0711","532","Rental and leasing services",2025,5595.8,15472
+"36-10-0711","5321","Automotive equipment rental and leasing",2025,1609.7,4431.5
+"36-10-0711","532A","Rental and leasing services (except automotive equipment)",2025,4026.4,11095.9
+"36-10-0711","533","Lessors of non-financial intangible assets (except copyrighted works)",2025,2064.7,3145.7
+"36-10-0711","53A","Rental and leasing services (except automotive equipment) and lessors of non-financial intangible assets (except copyrighted works)",2025,6122.2,14251
+"36-10-0711","54","Professional, scientific and technical services",2025,77016.5,169029.6
+"36-10-0711","541A","Legal, accounting and related services",2025,15892.7,35808.8
+"36-10-0711","5411","Legal services",2025,8399,18079.2
+"36-10-0711","5412","Accounting, tax preparation, bookkeeping and payroll services",2025,7497.9,17745.3
+"36-10-0711","5413","Architectural, engineering and related services",2025,12099.4,33029.6
+"36-10-0711","541B","Other professional, scientific and technical services including scientific research and development",2025,17746.5,38021.5
+"36-10-0711","5414","Specialized design services",2025,837.5,1664.7
+"36-10-0711","5416","Management, scientific and technical consulting services",2025,8643.7,17538.7
+"36-10-0711","5417","Scientific research and development services",2025,4199.5,9931.4
+"36-10-0711","5419","Other professional, scientific and technical services",2025,4101.1,8976.7
+"36-10-0711","5415","Computer systems design and related services",2025,27561.3,56339.9
+"36-10-0711","5418","Advertising, public relations, and related services",2025,3920.4,6146.3
+"36-10-0711","55","Management of companies and enterprises",2025,293.6,706.1
+"36-10-0711","56","Administrative and support, waste management and remediation services",2025,28076.8,60960.2
+"36-10-0711","561","Administrative and support services",2025,24110.5,51905.2
+"36-10-0711","561B","Other administrative and support services",2025,14536.5,29543.5
+"36-10-0711","5611","Office administrative services",2025,2779.8,6659
+"36-10-0711","561A","Facilities and other support services",2025,3804.3,8043.9
+"36-10-0711","5613","Employment services",2025,5358.6,10102.4
+"36-10-0711","5614","Business support services",2025,2592,4742.4
+"36-10-0711","5615","Travel arrangement and reservation services",2025,1159.4,2649
+"36-10-0711","5616","Investigation and security services",2025,2898.3,6619.5
+"36-10-0711","5617","Services to buildings and dwellings",2025,5642,13384.7
+"36-10-0711","562","Waste management and remediation services",2025,4017.7,9164.7
+"36-10-0711","61","Educational services",2025,51108.3,125240.6
+"36-10-0711","6111","Elementary and secondary schools",2025,28095.2,67472.9
+"36-10-0711","6112","Community colleges and C.E.G.E.P.s",2025,3437.6,10494.6
+"36-10-0711","6113","Universities",2025,16340.3,39663.8
+"36-10-0711","611A","Other educational services",2025,3269.7,7683
+"36-10-0711","62","Health care and social assistance",2025,65717.6,189379.6
+"36-10-0711","62X","Health care",2025,57793.8,167737.9
+"36-10-0711","621","Ambulatory health care services",2025,24469.5,71907.1
+"36-10-0711","622","Hospitals",2025,23397.4,66823.2
+"36-10-0711","623","Nursing and residential care facilities",2025,9872.5,28966.5
+"36-10-0711","624","Social assistance",2025,7922.1,21610
+"36-10-0711","71","Arts, entertainment and recreation",2025,8470,19417.1
+"36-10-0711","71A","Performing arts, spectator sports and related industries, and heritage institutions",2025,3488.3,8304.3
+"36-10-0711","713","Amusement, gambling and recreation industries",2025,4949.1,11105.5
+"36-10-0711","713A","Amusement and recreation industries",2025,2832.9,6912.6
+"36-10-0711","7132","Gambling industries",2025,2064.2,4094.2
+"36-10-0711","72","Accommodation and food services",2025,18793.5,51958.1
+"36-10-0711","721","Accommodation services",2025,5949.3,17703.8
+"36-10-0711","722","Food services and drinking places",2025,13203.2,34930.4
+"36-10-0711","81","Other services (except public administration)",2025,15957.9,44521.7
+"36-10-0711","811","Repair and maintenance",2025,4558.2,15062.4
+"36-10-0711","8111","Automotive repair and maintenance",2025,2924.5,9147.7
+"36-10-0711","811A","Repair and maintenance (except automotive)",2025,1628.7,5898.1
+"36-10-0711","812","Personal and laundry services",2025,3261.8,9775.9
+"36-10-0711","813","Religious, grant-making, civic, and professional and similar organizations",2025,7198,17318
+"36-10-0711","814","Private households",2025,945.4,2367.4
+"36-10-0711","91","Public administration",2025,65961.8,166529
+"36-10-0711","911","Federal government public administration",2025,30607.9,62725.3
+"36-10-0711","9111","Defence services",2025,6915.3,15873.5
+"36-10-0711","911A","Federal government public administration (except defence)",2025,23663.4,46817.4
+"36-10-0711","912","Provincial and territorial public administration",2025,12163,42806.1
+"36-10-0711","913","Local, municipal and regional public administration",2025,21967.6,54637.2
+"36-10-0711","914","Indigenous public administration",2025,1341.8,6544.6
