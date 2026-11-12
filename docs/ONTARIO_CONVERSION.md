@@ -43,19 +43,19 @@ docs/GDP_TOTALS.md                   why national GDP is not the sum of the indu
 ### Excel
 
 1. Open the filled copy for GTAP Data Base 12. It is `Ontario_Conversion.xlsx`, made
-   from `dat-bs1b-br1r-2025.har` by `scripts/ontario_conversion.R --base ...`. It is
+   from the base-year database (e.g. `dat-bs1b-br1r-2024.har`) by `scripts/ontario_conversion.R --base ...`. It is
    not in the repository because it contains licensed GTAP data. Alternatively, open
    the template and paste the base-year levels into `GTAP_Base`.
-2. **Inputs**: scenario name, first year of the window (2026), number of years (5), the
+2. **Inputs**: scenario name, first year of the window (e.g. 2025), number of years (5), the
    reference run (Rerun), and the Statistics Canada years (latest by default).
 3. **GTAP_Results**: paste the year-on-year % changes for Canada, activities down and
    years across, for both runs:
    * `qo` and `qint` (GDP);
    * `qes` for unskilled and skilled labour (jobs);
-   * `qgdp` (memo only).
+   * `qgdp` (FYI only).
 
    These are the numbers ViewSOL shows when you open each year's solution file
-   (e.g. `bs1b-br1r-pl1p-2026.sl4`), choose the variable and the region Canada, and
+   (e.g. `bs1b-br1r-pl1p-2025.sl4`), choose the variable and the region Canada, and
    take the TOTAL column. RunDynam's year-on-year (ssy) export holds the same numbers.
 4. **Results**: read the headline and the sector tables. The status line at the top
    says whether every check on the **Checks** sheet passed.
@@ -65,18 +65,18 @@ Blue text on yellow = an input. Everything else is a formula or published data.
 ### R, from a RunDynam results folder
 
 ```bash
-Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12/results" --years 2026-2030 --out "C:/work/ontario"
+Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12/results/2533" --years 2025-2029 --out results/2533
 ```
 
 This prints the headline results and checks, and writes into `--out`:
 
 * `ontario_results.xlsx`: summary, GDP and jobs by sector and by NAICS industry, the
-  GTAP figures for Canada, the GDP memo, checks and settings;
+  GTAP figures for Canada, the GDP FYI comparison, checks and settings;
 * `Ontario_Conversion.xlsx`: the Excel workbook, filled with this run, so every figure
   can be followed in Excel.
 
 By default the policy run is compared with the **rerun**. The base-year database is
-the reference run's `dat-*-2025.har` for a 2026-2030 window. Other options are
+the reference run's `dat-*-2024.har` for a 2025-2029 window. Other options are
 `--reference Base`, `--base FILE`, `--scenario NAME` and `--refresh`; the header of the
 script lists them all. Keep `--out` outside the repository: the results are internal
 work product.
@@ -84,15 +84,15 @@ work product.
 To prepare the workbook for a new database before any scenario exists:
 
 ```bash
-Rscript scripts/ontario_conversion.R --base dat-bs1b-br1r-2025.har --out .
+Rscript scripts/ontario_conversion.R --base dat-bs1b-br1r-2024.har --out .
 ```
 
 From an R session:
 
 ```r
 for (f in list.files("R", pattern = "[.]R$", full.names = TRUE)) source(f)
-res <- on_convert("C:/gtap-rd_db12/results", 2026:2030)   # reference = "Rerun"
-tb  <- on_tables(res)          # summary, gdp_sector, gdp_naics, jobs_group, ..., memo, checks
+res <- on_convert("C:/gtap-rd_db12/results/2533", 2025:2029)   # reference = "Rerun"
+tb  <- on_tables(res)          # summary, gdp_sector, gdp_naics, jobs_group, ..., memo (the GDP FYI), checks
 tb$summary
 on_write_results(res, "ontario_results.xlsx")
 ```
@@ -123,7 +123,7 @@ The method follows the deck. The notes below record the choices the deck leaves 
 
 ### GDP (deck slides 2-3)
 
-For each GTAP activity *a* in Canada, over the reporting window *t = 1..T* (2026-2030):
+For each GTAP activity *a* in Canada, over the reporting window *t = 1..T* (e.g. 2025-2029):
 
 ```
 Output(a,t)        = MAKB(a)      x  prod_{s<=t} (1 + qo(a,s)/100)       chained from the base year
@@ -145,11 +145,11 @@ These are summed to GTAP sectors and to the total (deck step 5). The Ontario tot
 cent is (sum of changes) / (sum of base GDP).
 
 * **Base-year levels** come from the updated database at the **end of the year before
-  the window**: for 2026-2030, `dat-bs1b-br1r-2025.har`. Policy and reference are
+  the window**: for 2025-2029, `dat-bs1b-br1r-2024.har`. Policy and reference are
   identical up to then.
 * **"Base GDP"** in deck step 2 is read as the reference run's GVA averaged over the
   same years, which matches the existing Sectoral GDP tab. It is a like-for-like ratio.
-  Dividing by the 2025 level instead would overstate the per cent by the reference
+  Dividing by the base-year level instead would overstate the per cent by the reference
   run's growth (around 5% relative over five years).
 * **GVA is at basic prices**: output at basic prices (`MAKB`) less intermediate inputs
   at purchasers' prices (`VDFP + VMFP`, the values `qint` is a change in). The same
@@ -160,7 +160,7 @@ cent is (sum of changes) / (sum of base GDP).
   used. They partition the economy exactly: checked in current dollars, where the
   series add up.
 * **Totals are GDP at basic prices** (the sum of industries). GTAP's `qgdp` is shown
-  as a memo. Why they differ, and why this is the right total, is in
+  as an FYI. Why they differ, and why this is the right total, is in
   [GDP_TOTALS.md](GDP_TOTALS.md).
 
 ### Jobs (deck slides 4-5)
@@ -254,10 +254,10 @@ template builder copies them into the workbook (column E of `GDP_by_NAICS` and
 
 | Industry | Mapped to | Why it is a judgement |
 |---|---|---|
-| 519 Web search portals, libraries, archives | `a_Accom_Rec` (as prototype) | Mixes web portals (GTAP `cmn`, ICT) with libraries (GTAP `ros`). |
-| 5615 Travel arrangement | `a_Accom_Rec` (as prototype) | GTAP puts travel agencies in `obs` (Business services). |
-| 811A / 811 Repair and maintenance | `a_Ret_Whl` (as prototype) | GTAP splits repair across trade, `ros` and manufacturing. |
-| 213 Support activities for mining and oil and gas (jobs) | `a_OtherExt` (as prototype) | SEPH does not split the two. Fine for Ontario; for Canada a large share is really oil and gas. |
+| 519 Web search portals, libraries, archives | `a_Accom_Rec` | Mixes web portals (GTAP `cmn`, ICT) with libraries (GTAP `ros`). |
+| 5615 Travel arrangement | `a_Accom_Rec` | GTAP puts travel agencies in `obs` (Business services). |
+| 811A / 811 Repair and maintenance | `a_Ret_Whl` | GTAP splits repair across trade, `ros` and manufacturing. |
+| 213 Support activities for mining and oil and gas (jobs) | `a_OtherExt` | SEPH does not split the two. Fine for Ontario; for Canada a large share is really oil and gas. |
 | 488 Support activities for transportation | `a_Warehouse` | GTAP `whs` covers warehousing and support activities. |
 | 491-492 Postal, couriers | `a_ICT` | GTAP `cmn` includes postal and courier services. |
 
@@ -285,11 +285,11 @@ The R checks report any activity in the database that is missing from the CSV.
 |---|---|
 | README | How to use it, the method, sources, limits |
 | Inputs | Scenario name, window, reference run, Statistics Canada years |
-| Results | Headline (Ontario and Canada), GDP memo, GDP by sector, jobs by sector |
+| Results | Headline (Ontario and Canada), GDP FYI comparison, GDP by sector, jobs by sector |
 | Checks | Every check, OK / CHECK / Info. The Results status line counts the CHECKs. |
 | GTAP_Base | Base-year levels for Canada (output, intermediates, labour, GDP) |
 | GTAP_Results | Paste area: 8 blocks of 34 activities × up to 15 years, plus qgdp |
-| Calc_GDP | Chained output, intermediates and GVA, per cent change by activity; the qgdp memo; index grids |
+| Calc_GDP | Chained output, intermediates and GVA, per cent change by activity; the qgdp FYI; index grids |
 | Calc_Jobs | Cumulative labour indexes, end-of-window labour, per cent change by activity |
 | GDP_by_NAICS | GDP concordance (editable) and the calculation for each industry |
 | Jobs_by_NAICS | Employment concordance (editable) and the calculation for each line |
@@ -364,4 +364,4 @@ Rscript tests/test_ontario.R
 | Dwellings and public administration labels swapped, matched by name | Matched by GTAP code |
 | Employment sheet mixing hierarchy levels, coverage depending on which lookups happened to succeed; finance jobs (336,000 in Ontario) left out of the totals | One line per StatCan industry used, explicit weights and pools, finance included |
 | Policy against **base** run | Policy against **rerun** by default (base selectable) |
-| Totals: unclear which GDP | Sum of industries (GDP at basic prices), with `qgdp` as a memo |
+| Totals: unclear which GDP | Sum of industries (GDP at basic prices), with `qgdp` as an FYI |

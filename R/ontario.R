@@ -445,7 +445,7 @@ on_group_order <- function(groups, acts = on_activities()) {
 #'
 #' @param d_base  updated database at the end of the year before the window
 #' @param sol,meta solutions (named list) and their Label / Case / Year table
-#' @param years   reporting window, e.g. 2026:2030
+#' @param years   reporting window, e.g. 2025:2029
 on_compute <- function(d_base, sol, meta, years, policy = "Policy",
                        reference = "Rerun", region = "Canada",
                        gdp_year = NULL, jobs_year = NULL, ag_year = NULL,
@@ -490,8 +490,8 @@ on_compute <- function(d_base, sol, meta, years, policy = "Policy",
 #' Everything, from a RunDynam results folder (used by the script).
 #'
 #' The base-year database defaults to the reference run's updated database
-#' for the year before the window opens (e.g. dat-bs1b-br1r-2025.har for a
-#' 2026-2030 window), falling back to the base run's.
+#' for the year before the window opens (e.g. dat-bs1b-br1r-2024.har for a
+#' 2025-2029 window), falling back to the base run's.
 on_convert <- function(run_dir, years, policy = "Policy", reference = "Rerun",
                        region = "Canada", base_har = NULL, ...) {
   years <- sort(as.integer(years))
@@ -683,7 +683,7 @@ on_write_results <- function(res, file) {
   put("Jobs by sector", tb$jobs_group, "Employment by GTAP sector")
   put("Jobs by NAICS", tb$jobs_lines, "Employment by NAICS line")
   put("Canada (GTAP)", tb$canada_gtap, "GTAP results for Canada that drive the conversion")
-  put("GDP memo", tb$memo, "Why the national GDP change differs from the sum of industries")
+  put("GDP FYI", tb$memo, "FYI: why the national GDP change differs from the sum of industries")
   put("Checks", tb$checks, "Checks")
   put("Settings", tb$settings, "Settings")
   openxlsx::saveWorkbook(wb, file, overwrite = TRUE)

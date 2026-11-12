@@ -94,40 +94,32 @@ note <- function(s, text, row, ncol, lines = 3) {
 sheet("README", TAB[["read"]])
 paras("README", row = 1, lines = c(
   "# Ontario conversion of GTAP results for Canada (GTAP Data Base 12)",
-  "Translates national GTAP-RD results for Canada into GDP and employment impacts for Ontario, following the Office of Economic Policy's explainer deck (August 2026).",
+  "Translates national GTAP-RD results for Canada into GDP and employment impacts for Ontario.",
   "",
   "## How to use it",
-  "1.  GTAP_Base: base-year levels for Canada from the updated database at the END of the year before the reporting window (for a 2026-2030 window: dat-bs1b-br1r-2025.har). Paste, or fill with scripts/ontario_conversion.R. Only needed once per database.",
+  "1.  GTAP_Base: base-year levels for Canada from the updated database at the END of the year before the reporting window (for a 2025-2029 window: dat-bs1b-br1r-2024.har). Paste, or fill with scripts/ontario_conversion.R. Only needed once.",
   "2.  Inputs: scenario name, first year and length of the reporting window, which run is the reference, and the Statistics Canada years to use.",
-  "3.  GTAP_Results: paste the year-on-year % changes for Canada, one block per variable and run: qo and qint (for GDP), qes for unskilled and skilled labour (for jobs), and qgdp (memo only). Activities down the rows, years across. These are the numbers ViewSOL shows for each year's solution file, or RunDynam's year-on-year export.",
-  "4.  Results: Ontario and Canada impacts. Check the status line at the top and the Checks sheet before quoting anything.",
+  "3.  GTAP_Results: paste the year-on-year % changes for Canada, one block per variable and run: qo and qint (for GDP), qes for unskilled and skilled labour (for jobs), and qgdp (FYI only). ",
+  "4.  Results: Ontario and Canada impacts. Check the status line at the top and the Checks sheet before using anything.",
   "",
   "## Colours",
-  "Blue text on a yellow background = an input you may change. Everything else is a formula or published data. Tab colours: yellow = inputs, green = results, grey = calculations, orange = Statistics Canada data.",
+  "Blue text on a yellow background = an input you may change. Everything else is a formula or published data. Tab colours: yellow = inputs, green = results, grey = calculations, orange = Statistics Canada data and GTAP parameters.",
   "",
-  "## The method in brief",
-  "GDP. GTAP gives each Canadian industry's change in gross value added (GVA = output at basic prices less intermediate inputs at purchasers' prices), averaged over the window, as a per cent of its average level in the reference run (Calc_GDP). Every detailed NAICS industry in Statistics Canada table 36-10-0711-01 takes the per cent of the GTAP sector it maps to (GDP_by_NAICS), so Ontario's change = Ontario's GDP in that industry x that per cent. Ontario's total differs from Canada's only because its mix of industries differs.",
+  "## Overview of method",
+  "GDP. GTAP gives each Canadian industry's change in gross value added (GVA = output at basic prices less intermediate inputs at purchasers' prices), averaged over the window, as a per cent of its average level in the reference run (Calc_GDP). Every detailed NAICS industry in Statistics Canada table 36-10-0711-01 takes the per cent of the GTAP sector it maps to (GDP_by_NAICS), so Ontario's change = Ontario's GDP in that industry * that per cent. Ontario's total differs from Canada's through its unique industrial composition.",
   "Jobs. For each labour type GTAP gives the policy-versus-reference difference in labour supplied (qes) at the END of the window. Skilled and unskilled are combined using the reference run's volumes of each (Calc_Jobs). Each industry's employees (table 14-10-0202-01, plus agricultural employees from 32-10-0216-01) take that per cent (Jobs_by_NAICS).",
-  "Totals. The Ontario and Canada GDP totals are the sum of the industries: GDP at basic prices, the same concept as table 36-10-0711-01. GTAP's own national real GDP (qgdp) is at market prices and is shown as a memo. They differ because GDP at market prices also counts taxes on products, which belong to no industry: see About_GDP_Totals.",
-  "",
-  "## Sheets",
-  "Inputs, GTAP_Base, GTAP_Results: what you enter.        Results, Checks: what you read.",
-  "Calc_GDP, Calc_Jobs: the GTAP side, Canada.        GDP_by_NAICS, Jobs_by_NAICS: the concordances (editable, column E) and the calculation for each industry.",
-  "Data_GDP, Data_Jobs: Statistics Canada extracts.        GTAP_Sectors: the 34 GTAP activities.        About_GDP_Totals: why the national GDP change differs from the sum of industries.",
+  "Totals. The Ontario and Canada GDP totals are the sum of the industries: GDP at basic prices, the same concept as table 36-10-0711-01. GTAP's own national real GDP (qgdp) is at market prices and is shown as a FYI. They differ because GDP at market prices also counts taxes on products, which belong to no industry: see About_GDP_Totals.",
   "",
   "## Sources",
   "Statistics Canada. Table 36-10-0711-01 Gross domestic product (GDP) at basic prices, by industry, provinces and territories (x 1,000,000). Chained (2017) dollars; current dollars are not published for the latest years. Canada = sum of the 13 provinces and territories.",
   "Statistics Canada. Table 14-10-0202-01 Employment by industry, annual (Survey of Employment, Payrolls and Hours, all employees). Excludes agriculture, fishing, private households, religious organisations and military personnel.",
   "Statistics Canada. Table 32-10-0216-01 Employees in the agriculture sector, by province (total number of employees).",
-  paste0("Data extracted ", on_cache_date(on_path("statcan-cache", "36100711.txt")),
-         " under the Statistics Canada Open Licence. GTAP data are licensed and are not distributed with the template."),
   "",
-  "## Known limits",
+  "## Assumptions and Limitations",
   "Every Ontario industry is assumed to move by the same per cent as its Canadian GTAP sector. Ontario's mix of industries is captured; differences within an industry (product mix, export exposure, trading partners) are not.",
   "Jobs apply a future per-cent change to the latest employment levels. Chained-dollar GDP is not additive, so the sum of the detailed industries differs slightly from StatCan's 'All industries' total (see Checks).",
   "Some employment cells are suppressed by Statistics Canada, so a few concordance lines use a coarser industry, a subtraction (weight -1), or a pool of GTAP sectors (e.g. all transport). See the notes in Jobs_by_NAICS.",
-  "",
-  paste0("Template built ", format(Sys.Date()), " by scripts/build_ontario_template.R in the GTAP-data-explorer repository.")))
+  ""))
 
 ## ===========================================================================
 ## Inputs
@@ -147,10 +139,10 @@ inp <- data.frame(
            "The first year with a policy shock. The base-year levels on GTAP_Base come from the end of the year before.",
            "The deck uses five years. GDP impacts are averaged over the window; job impacts are measured at its end.",
            "Calculated.",
-           "Rerun is RunDynam's convention (the rerun exists so that policy and reference share a closure). Base is what the earlier workbook used. Paste the matching run on GTAP_Results; this cell is a label only.",
+           "Rerun is the standard comparison base for RunDynam.",
            "Latest available by default. Only chained (2017) dollars are published for recent years.",
            "Latest available by default.",
-           "Published with a lag; use the latest year available."),
+           "Latest available by default."),
   stringsAsFactors = FALSE)
 writeData(wb, "Inputs", t(c("Setting", "Value", "Notes")), startRow = 3, colNames = FALSE)
 style("Inputs", st$head, 3, 1:3)
@@ -230,7 +222,7 @@ for (b in seq_len(nrow(blocks))) {
   name(RS, blocks$name[b], rows, YC:(YC + NY - 1))
 }
 QG <- max(blocks$start) + NA_ + 4L            # qgdp block
-put(RS, "Block 9. qgdp: real GDP of Canada (memo only: used to explain the GDP total)", 1, QG, st$sub)
+put(RS, "Block 9. qgdp: real GDP of Canada (FYI only: used to explain the GDP total)", 1, QG, st$sub)
 year_head(RS, QG + 1)
 writeData(wb, RS, c("Reference run", "Policy run"), startCol = 1, startRow = QG + 2)
 writeData(wb, RS, c("qgdp, Canada", "qgdp, Canada"), startCol = 2, startRow = QG + 2)
@@ -272,7 +264,7 @@ style(BS, st$total, BT, 1:8); style(BS, st$num1, BR, 3:7); style(BS, st$num1, BT
 style(BS, st$pct, c(BR, BT), 8)
 name(BS, "base_codes", BR, 1); name(BS, "base_output", BR, 3); name(BS, "base_int", BR, 4)
 name(BS, "base_lab1", BR, 6); name(BS, "base_lab2", BR, 7)
-setColWidths(wb, BS, 1:8, c(16, 44, 16, 18, 16, 16, 16, 12))
+setColWidths(wb, BS, 1:8, c(56.6, 44, 16, 18, 16, 16, 16, 12))   # A fits the GDP label
 freezePane(wb, BS, firstActiveRow = BH + 1)
 
 ## ===========================================================================
@@ -345,7 +337,7 @@ fml(CG, sprintf("IF(J%d<>0,100*L%d/J%d,0)", GT, GT, GT), 13, GT)
 style(CG, st$total, GT, 1:13); style(CG, st$num1, c(r, GT), 3:12); style(CG, st$pct, c(r, GT), 13)
 ## memo: qgdp
 M0 <- GT + 2L
-put(CG, "Memo: real GDP at market prices (qgdp), Canada", 1, M0, st$sub)
+put(CG, "FYI: real GDP at market prices (qgdp), Canada", 1, M0, st$sub)
 memo_lab <- c("Base-year GDP at market prices (US$ million)", "Average GDP, reference run",
               "Average GDP, policy run", "Change in real GDP at market prices (%)",
               "Sum of industry GVA: change (%)",
@@ -595,7 +587,7 @@ style(RE, st$num0, H0 + c(1, 3, 4, 6), 4:5); style(RE, st$pct, H0 + c(2, 5), 4:5
 style(RE, createStyle(textDecoration = "bold"), H0 + c(1, 2, 4, 5), 4:5)
 ## memo
 M1 <- H0 + 8L
-put(RE, "Memo: Canada in GTAP (model weights)", 1, M1, st$sub)
+put(RE, "FYI: Canada in GTAP (model weights)", 1, M1, st$sub)
 writeData(wb, RE, c("Real GDP at market prices (qgdp): average change",
                     "Sum of industry gross value added: average change",
                     "Gap: net taxes on products and items no industry owns"), startCol = 1, startRow = M1 + 1)
@@ -651,7 +643,7 @@ setColWidths(wb, RE, 1:8, c(30, 46, 22, 15, 15, 15, 15, 14))
 ## Checks
 ## ===========================================================================
 CK <- "Checks"
-put(CK, "Checks: resolve anything marked CHECK before quoting results", 1, 1, st$title)
+put(CK, "Checks", 1, 1, st$title)
 writeData(wb, CK, t(c("Check", "Result", "Status", "What to do")), startRow = 3, colNames = FALSE)
 style(CK, st$head, 3, 1:4)
 blk_count <- function(nm) sprintf("COUNT(OFFSET(%s,0,0,%d,NYears))", nm, NA_)
@@ -672,9 +664,9 @@ for (b in seq_len(nrow(blocks))) {
     "Paste the full block for every year in the window (blank cells count as zero).")
 }
 checks <- c(checks, list(
-  list("qgdp entered (memo only)", "COUNT(OFFSET(in_qgdp,0,0,2,NYears))&\" of \"&2*NYears",
+  list("qgdp entered (FYI only)", "COUNT(OFFSET(in_qgdp,0,0,2,NYears))&\" of \"&2*NYears",
        "IF(COUNT(OFFSET(in_qgdp,0,0,2,NYears))=2*NYears,\"OK\",\"Info\")",
-       "Only needed for the GDP memo on Results."),
+       "Only needed for the GDP comparison on Results."),
   list("Every detailed NAICS industry is mapped (GDP_by_NAICS)",
        sprintf("COUNTIFS(%s,\"detail\",%s,\"\")&\" unmapped\"", GN_COL("D"), GN_ACT),
        okif(sprintf("COUNTIFS(%s,\"detail\",%s,\"\")=0", GN_COL("D"), GN_ACT)),
@@ -731,7 +723,7 @@ setColWidths(wb, CK, 1:4, c(70, 40, 10, 70))
 ## GTAP_Sectors and About_GDP_Totals
 ## ===========================================================================
 sheet("GTAP_Sectors", TAB[["data"]])
-put("GTAP_Sectors", "The 34 GTAP activities in this aggregation", 1, 1, st$title)
+put("GTAP_Sectors", "GTAP activities ", 1, 1, st$title)
 writeData(wb, "GTAP_Sectors", data.frame(`GTAP activity` = acts$gtap_activity, Name = acts$name,
                                          `GTAP 65-sector codes included` = acts$gtap65_sectors,
                                          check.names = FALSE),

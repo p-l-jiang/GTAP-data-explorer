@@ -24,7 +24,7 @@ listed at the end and fixed in the new products.
 
 **What to report.** Report the **sum of the industries** (GDP at basic prices) as the
 total, for Ontario and for Canada. Show GTAP's `qgdp` as a separate, clearly labelled
-memo item, together with the gap. Both products do this.
+FYI item, together with the gap. Both products do this.
 
 ---
 
@@ -196,7 +196,7 @@ this second kind. Each is fixed in the new products.
    * adds up exactly to the industry table;
    * can be produced for Ontario at all, because the allocation works industry by
      industry.
-2. **Show `qgdp` for Canada as a memo**, next to GTAP's own sum of industry GVA and
+2. **Show `qgdp` for Canada as an FYI item**, next to GTAP's own sum of industry GVA and
    the gap in percentage points, labelled as net taxes on products and other items no
    industry owns. If it is quoted, call it "national real GDP at market prices". Never
    present it as the total of the industry table.
@@ -208,9 +208,9 @@ this second kind. Each is fixed in the new products.
 
 ### Where this appears in the products
 
-| Product | Headline total | Memo |
+| Product | Headline total | FYI comparison |
 |---|---|---|
-| Excel workbook | `Results`: GDP at basic prices, sum of industries | `Results`, "Memo: Canada in GTAP": qgdp, sum of GVA, gap. Explanation on `About_GDP_Totals`. |
+| Excel workbook | `Results`: GDP at basic prices, sum of industries | `Results`, "FYI: Canada in GTAP": qgdp, sum of GVA, gap. Explanation on `About_GDP_Totals`. |
 | R (`on_tables()`) | `summary`, `gdp_sector` (total row) | `memo` |
-| R script output | `ontario_results.xlsx`, sheets "Summary" and "GDP by sector" | sheet "GDP memo" |
+| R script output | `ontario_results.xlsx`, sheets "Summary" and "GDP by sector" | sheet "GDP FYI" |
 | Shiny app | Ontario conversion → Summary | same tab, "National GDP against the sum of industries" |
