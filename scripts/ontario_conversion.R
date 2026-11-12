@@ -1,10 +1,9 @@
 ## ---------------------------------------------------------------------------
-##  ontario_conversion.R -- GTAP results for Canada -> Ontario, in one command
+##  ontario_conversion.R -- GTAP results for Canada -> Ontario
 ##
 ##  From a RunDynam results folder:
 ##
-##      Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12/results" \
-##              --years 2026-2030 --out results/ontario
+##      Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12/results/2533" --years 2025-2029 --out results/2533
 ##
 ##  writes into the --out folder
 ##      ontario_results.xlsx     the R results: summary, sector and industry
@@ -16,7 +15,7 @@
 ##  Just the base-year data, no scenario (to prepare the workbook for a new
 ##  database before any results exist):
 ##
-##      Rscript scripts/ontario_conversion.R --base dat-bs1b-br1r-2025.har --out .
+##      Rscript scripts/ontario_conversion.R --base dat-bs1b-br1r-2024.har --out .
 ##
 ##  Options
 ##      --run DIR          RunDynam results folder (.sl4 and dat-*.har files)
