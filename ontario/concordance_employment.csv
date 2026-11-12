@@ -2,7 +2,7 @@ source_table,naics_code,industry,weight,gtap_activity,note
 14-10-0202-01,11N,"Forestry, logging and support",1,a_Frst_Fsh,
 14-10-0202-01,"211,2111",Oil and gas extraction,1,a_Oil_Gas,
 14-10-0202-01,212,Mining and quarrying (except oil and gas),1,a_OtherExt,
-14-10-0202-01,"213,2131","Support activities for mining, and oil and gas extraction",1,a_OtherExt,Judgement call (as prototype): SEPH does not split support for oil and gas from support for mining. Mostly mining in Ontario; for Canada as a whole a large share is really oil and gas.
+14-10-0202-01,"213,2131","Support activities for mining, and oil and gas extraction",1,a_OtherExt,Judgement call: SEPH does not split support for oil and gas from support for mining. Mostly mining in Ontario; for Canada as a whole a large share is really oil and gas.
 14-10-0202-01,2211,"Electric power generation, transmission and distribution",1,a_Electrcty,
 14-10-0202-01,"22,221",Utilities,1,a_OthUtil,Other utilities = Utilities less electric power (next row). Natural gas distribution (2212) and water (2213) are suppressed for Ontario.
 14-10-0202-01,2211,"Electric power generation, transmission and distribution",-1,a_OthUtil,Subtracted: see the row above.

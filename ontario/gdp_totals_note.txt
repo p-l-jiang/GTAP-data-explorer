@@ -1,5 +1,5 @@
 # Why GTAP's national GDP change is not the sum of the industry changes
-## Short answer
+## Summary
 GTAP's national real GDP (the variable qgdp) and the sum of the industries' value added measure two different things. qgdp is GDP at MARKET PRICES, measured from the expenditure side. The industry figures are gross value added (GVA) at BASIC PRICES. The difference is taxes less subsidies on products (sales taxes, import tariffs, taxes on intermediate and investment purchases, export taxes), plus a few model effects that belong to no industry. The gap is not a methodological error. It becomes one only when the two measures are mixed, e.g. quoting qgdp as the total of an industry table.
 ## Where it comes from in the model code (gtapv7-rd.tab)
 1. qgdp is defined by equation E_qgdp: purchases by households (VPP), government (VGP) and investment (VIP) valued at purchasers' prices, which include taxes, plus exports (FOB) and international margin services, less imports at CIF prices, which are before tariffs. That is GDP at market prices.
@@ -8,13 +8,7 @@ GTAP's national real GDP (the variable qgdp) and the sum of the industries' valu
 4. In changes: the welfare decomposition (equation E_EV_ALT, 'changes in allocative efficiency') lists what moves real GDP without moving any industry's value added. Each is a tax times the change in the quantity it is levied on: MTAX x qxs (tariffs on imports), DPTAX x qpd and MPTAX x qpm (sales taxes on household purchases), DFTAX x qfd and MFTAX x qfm (taxes on intermediate inputs), DITAX x qid and MITAX x qim (investment), DGTAX and MGTAX (government), XTAXD x qxs (export taxes). When a policy cuts the volume of heavily taxed purchases, for instance imports facing a new counter-tariff, real GDP at market prices falls by more than the sum of industry GVA.
 5. Two kinds of technical change also raise GDP without belonging to any domestic industry: import-augmenting technical change (ams, often used to represent non-tariff barriers) and efficiency in international transport (atmfsd).
 6. Smaller statistical differences: qgdp is re-weighted every year with that year's updated database, whereas the industry levels here are chained from fixed base-year values; and chained volume measures do not add up exactly (the same reason Statistics Canada's chained-dollar industries do not sum exactly to 'All industries').
-## Is it an error?
-No. The gap is real (it is the change in the volume of taxed spending) and expected. Errors come only from mixing the two concepts. The earlier prototype workbook had four errors of that kind, all corrected here:
-(a) it divided GVA changes calculated with intermediates at purchasers' prices by base-year GVA calculated with intermediates at basic prices, understating the per-cent change of industries that pay a lot of tax on their inputs (by about 10% for chemicals and land transport);
-(b) the finance industries were mapped to a 'Financial Sector' that does not exist in this GTAP aggregation (finance is in Business services), so they dropped out of every total;
-(c) the special aggregate 51A was counted alongside its own components, overstating Ontario's ICT GDP by about a third;
-(d) the labels of Dwellings and Public administration were swapped, so each received the other's per-cent change.
-## What this workbook reports, and why
+## What the mapping currently reports
 1. The headline totals for Ontario and Canada are the SUM OF THE INDUSTRIES: GDP at basic prices, with the per cent = total change / total base GDP. It is the only total that (i) is the same concept as Statistics Canada table 36-10-0711-01, (ii) adds up exactly to the industry detail, and (iii) can be built for Ontario at all, because the allocation works industry by industry.
-2. GTAP's qgdp for Canada is shown on Results as a memo, next to the GTAP sum of industries and the gap in percentage points (net taxes on products). Quote it, if needed, as national real GDP at market prices, never as the total of the industry table.
+2. GTAP's qgdp for Canada is shown on Results as a FYI, next to the GTAP sum of industries and the gap in percentage points (net taxes on products). Quote it, if needed, as national real GDP at market prices, never as the total of the industry table.
 3. If a market-price figure for Ontario is ever required, the simplest defensible approximation is Ontario's basic-price change plus Ontario's share of Canada's basic-price GDP times Canada's tax gap, clearly labelled as an approximation.

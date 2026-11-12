@@ -165,7 +165,7 @@ employees (14-10-0202-01, 32-10-0216-01) from Statistics Canada.
 * **Excel**: `ontario/Ontario_Conversion_Template.xlsx` does the whole conversion with
   plain formulas and needs no R. It ships without GTAP data. Paste the base-year levels
   and the year-on-year results, or let the script fill it.
-* **R**: `Rscript scripts/ontario_conversion.R --run <RunDynam folder> --years 2026-2030 --out <folder>`
+* **R**: `Rscript scripts/ontario_conversion.R --run <RunDynam folder> --years 2025-2029 --out <folder>`
   writes the results and a filled copy of the workbook.
 * **App**: *Scenario analysis → Ontario conversion*.
 

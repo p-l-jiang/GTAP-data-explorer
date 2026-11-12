@@ -309,6 +309,13 @@ on_gva_change <- function(d_base, sol, meta, region, years, policy, reference) {
 #'   100 x ( sum_l EVOS_l I_l(policy) / sum_l EVOS_l I_l(reference) - 1 )
 #' which is exactly the deck's weighted average of each type's cumulative
 #' difference, weighted by the reference run's volume of each type.
+#'
+#' Alternative measure (workbook: Calc_Jobs, columns N-Q): labour AVERAGED over
+#' the window instead of taken at its end, the same averaging used for GDP:
+#'   average labour = sum_l EVOS_l x mean over years of I_l(t)
+#'   jobs_avg_pct   = 100 x ( average labour, policy / average labour, reference - 1 )
+#' It is reported alongside for comparison; the Ontario job figures use the
+#' end-of-window measure, as the workbook does.
 on_labour_change <- function(base, sol, meta, region, years, policy, reference,
                              var = "qes") {
   lab  <- attr(base, "labour")
@@ -316,7 +323,8 @@ on_labour_change <- function(base, sol, meta, region, years, policy, reference,
   index <- function(case) {
     s <- on_sol_series(sol, meta, var, case, years, region)
     mats <- lapply(s, function(m) 1 + on_pick(m, lab, acts) / 100)
-    list(cum = Reduce(`*`, mats), yearly = s)
+    path <- Reduce(`*`, mats, accumulate = TRUE)        # cumulative index, year by year
+    list(cum = path[[length(path)]], avg = Reduce(`+`, path) / length(path), yearly = s)
   }
   ir <- index(reference); ip <- index(policy)
   q0 <- t(as.matrix(base[, paste0("labour_", lab), drop = FALSE]))   # lab x act
@@ -325,6 +333,10 @@ on_labour_change <- function(base, sol, meta, region, years, policy, reference,
                     labour_ref_end = q_ref, labour_pol_end = q_pol,
                     jobs_pct = ifelse(q_ref > 0, 100 * (q_pol / q_ref - 1), 0),
                     stringsAsFactors = FALSE)
+  out$labour_ref_avg <- colSums(q0 * ir$avg)
+  out$labour_pol_avg <- colSums(q0 * ip$avg)
+  out$jobs_avg_pct   <- ifelse(out$labour_ref_avg > 0,
+                               100 * (out$labour_pol_avg / out$labour_ref_avg - 1), 0)
   for (k in seq_along(lab)) {
     out[[paste0("pct_", lab[k])]] <- 100 * (ip$cum[k, ] / ir$cum[k, ] - 1)
   }
@@ -445,7 +457,7 @@ on_group_order <- function(groups, acts = on_activities()) {
 #'
 #' @param d_base  updated database at the end of the year before the window
 #' @param sol,meta solutions (named list) and their Label / Case / Year table
-#' @param years   reporting window, e.g. 2026:2030
+#' @param years   reporting window, e.g. 2025:2029
 on_compute <- function(d_base, sol, meta, years, policy = "Policy",
                        reference = "Rerun", region = "Canada",
                        gdp_year = NULL, jobs_year = NULL, ag_year = NULL,
@@ -490,8 +502,8 @@ on_compute <- function(d_base, sol, meta, years, policy = "Policy",
 #' Everything, from a RunDynam results folder (used by the script).
 #'
 #' The base-year database defaults to the reference run's updated database
-#' for the year before the window opens (e.g. dat-bs1b-br1r-2025.har for a
-#' 2026-2030 window), falling back to the base run's.
+#' for the year before the window opens (e.g. dat-bs1b-br1r-2024.har for a
+#' 2025-2029 window), falling back to the base run's.
 on_convert <- function(run_dir, years, policy = "Policy", reference = "Rerun",
                        region = "Canada", base_har = NULL, ...) {
   years <- sort(as.integer(years))
@@ -635,15 +647,26 @@ on_tables <- function(res) {
                j$total$canada_change, j$total$canada_pct, j$total$canada),
     stringsAsFactors = FALSE)
 
+  li <- match(on_key(res$gva$gtap_activity), on_key(res$labour$gtap_activity))
   canada_gtap <- data.frame(
     `GTAP activity` = res$gva$gtap_activity,
     Sector = on_activity_name(res$gva$gtap_activity),
     `Average GVA, reference (US$ million)` = res$gva$gva_ref,
     `Average change in GVA (US$ million)` = res$gva$gva_change,
     `GVA change (%)` = res$gva$gva_pct,
-    `Labour change at end of window (%)` =
-      res$labour$jobs_pct[match(on_key(res$gva$gtap_activity), on_key(res$labour$gtap_activity))],
+    `Labour change at end of window (%)` = res$labour$jobs_pct[li],
+    `Labour change, average over window (%)` = res$labour$jobs_avg_pct[li],
     check.names = FALSE)
+  ## total row, as on the workbook's Calc_GDP and Calc_Jobs sheets (row 39)
+  L <- res$labour
+  canada_gtap <- rbind(canada_gtap, data.frame(
+    `GTAP activity` = "Total", Sector = "Total, all activities",
+    `Average GVA, reference (US$ million)` = sum(res$gva$gva_ref),
+    `Average change in GVA (US$ million)` = sum(res$gva$gva_change),
+    `GVA change (%)` = 100 * sum(res$gva$gva_change) / sum(res$gva$gva_ref),
+    `Labour change at end of window (%)` = 100 * (sum(L$labour_pol_end) / sum(L$labour_ref_end) - 1),
+    `Labour change, average over window (%)` = 100 * (sum(L$labour_pol_avg) / sum(L$labour_ref_avg) - 1),
+    check.names = FALSE))
   memo <- NULL
   if (!is.null(res$qgdp)) {
     sec <- 100 * sum(res$gva$gva_change) / sum(res$gva$gva_ref)
@@ -683,7 +706,7 @@ on_write_results <- function(res, file) {
   put("Jobs by sector", tb$jobs_group, "Employment by GTAP sector")
   put("Jobs by NAICS", tb$jobs_lines, "Employment by NAICS line")
   put("Canada (GTAP)", tb$canada_gtap, "GTAP results for Canada that drive the conversion")
-  put("GDP memo", tb$memo, "Why the national GDP change differs from the sum of industries")
+  put("GDP FYI", tb$memo, "FYI: why the national GDP change differs from the sum of industries")
   put("Checks", tb$checks, "Checks")
   put("Settings", tb$settings, "Settings")
   openxlsx::saveWorkbook(wb, file, overwrite = TRUE)

@@ -73,7 +73,7 @@ res <- on_convert(run_dir, years,
 tb <- on_tables(res)
 cat("\n"); print(res$settings, row.names = FALSE, right = FALSE)
 cat("\nHeadline results\n"); print(tb$summary, row.names = FALSE, digits = 6)
-if (!is.null(tb$memo)) { cat("\nGDP memo (Canada, GTAP)\n"); print(tb$memo, row.names = FALSE, digits = 4) }
+if (!is.null(tb$memo)) { cat("\nGDP FYI (Canada, GTAP)\n"); print(tb$memo, row.names = FALSE, digits = 4) }
 cat("\nChecks\n"); print(tb$checks[, c("Check", "Result", "Status")], row.names = FALSE, right = FALSE)
 
 xl_out <- file.path(out_dir, "ontario_results.xlsx")
