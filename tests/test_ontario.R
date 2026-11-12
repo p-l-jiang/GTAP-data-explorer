@@ -85,6 +85,33 @@ ok("Deck jobs example: Ontario changes -238 and -215 (to within a job)",
 ok("Deck jobs example: Ontario total -453 jobs (to within a job), -12.9%",
    near(j$total$ontario_change, -453, tol = 1) && near(round(j$total$ontario_pct, 1), -12.9))
 
+## --- 2b. Jobs averaged over the window (workbook: Calc_Jobs, columns N-Q) -----
+## One activity, base EVOS 100 unskilled and 300 skilled, two years.
+##   reference: unskilled +2%, +2%  -> index 1.02, 1.0404 (average 1.0302)
+##              skilled   +1%, +1%  -> index 1.01, 1.0201 (average 1.01505)
+##   policy:    unskilled  0%,  0%  -> index 1, 1         (average 1)
+##              skilled   +1%, +1%  -> as reference
+## Average labour: reference 100 x 1.0302 + 300 x 1.01505 = 407.535
+##                 policy    100 x 1      + 300 x 1.01505 = 404.515
+## End of window:  reference 100 x 1.0404 + 300 x 1.0201  = 410.07
+##                 policy    100 x 1      + 300 x 1.0201  = 406.03
+base2 <- data.frame(gtap_activity = acts, output = 0, intermediates = 0, gva = 0,
+                    labour_unsklab = c(100, 100), labour_sklab = c(300, 300))
+attr(base2, "labour") <- c("unsklab", "sklab")
+sol  <- list(r1 = sol1(0, 0, c(2, 1, 2, 1)), r2 = sol1(0, 0, c(2, 1, 2, 1)),
+             p1 = sol1(0, 0, c(0, 1, 0, 1)), p2 = sol1(0, 0, c(0, 1, 0, 1)))
+meta <- data.frame(Label = names(sol), Case = rep(c("Rerun", "Policy"), each = 2),
+                   Year = rep(2026:2027, 2))
+lab2 <- on_labour_change(base2, sol, meta, "canada", 2026:2027, "Policy", "Rerun")
+ok("Average labour over the window: 407.535 (reference) and 404.515 (policy)",
+   near(lab2$labour_ref_avg[1], 407.535) && near(lab2$labour_pol_avg[1], 404.515))
+ok("Average employment change: 100 x (404.515 / 407.535 - 1)",
+   near(lab2$jobs_avg_pct[1], 100 * (404.515 / 407.535 - 1)))
+ok("End-of-window measure unchanged: 100 x (406.03 / 410.07 - 1)",
+   near(lab2$jobs_pct[1], 100 * (406.03 / 410.07 - 1)))
+ok("With a one-year window the two measures coincide",
+   near(lab$jobs_avg_pct, lab$jobs_pct))
+
 ## --- 3. Pooling and weights in the employment concordance -------------------
 ## Pooling adds labour volumes before taking the per cent; a weight of -1
 ## subtracts a line (here: "both" less "C" leaves M).

@@ -180,6 +180,29 @@ This is the deck's weighted average of each type's cumulative difference
 labour type: the deck's "base scenario's quantity supplied". `EVOS` is used because
 `qes` is defined as a percentage change in `EVOS` (`orig_level=EVOS` in the model code).
 
+**Alternative: jobs averaged over the window.** `Calc_Jobs` columns N-Q also show
+labour averaged over the window, the same averaging the GDP calculation uses, instead
+of labour at the window's end:
+
+```
+Lbar_run(a) = sum_l EVOS(l,a) x mean_{t=1..T} I_run(l,a,t)  average labour      (N: reference, O: policy)
+dLbar(a)    = Lbar_policy(a) - Lbar_reference(a)            average change      (P)
+%dLbar(a)   = dLbar(a) / Lbar_reference(a)                  average change (%)  (Q)
+```
+
+where `I_run(l,a,t)` is the cumulative index up to year *t*. With a one-year window
+the two measures coincide. With a longer window the average is smaller in size when the
+effect builds up over time, because the early years count as much as the last.
+
+* This measure is shown for comparison only: the Ontario job figures on `Results` use
+  the end-of-window change.
+* `P` is in GTAP's labour units (base-year wage bill, US$ million), not jobs.
+* `M` (end of window) and `Q` are displayed as percentages.
+* In R the same numbers are `labour_ref_avg`, `labour_pol_avg` and `jobs_avg_pct` in
+  `res$labour`, and the column "Labour change, average over window (%)" in
+  `on_tables(res)$canada_gtap`. That table has a total row matching row 39 of
+  `Calc_Jobs`.
+
 * **Employees** are table 14-10-0202-01 (SEPH, all employees, 2025). Agriculture comes
   from table 32-10-0216-01 (total employees, 2024, the latest published), because SEPH
   excludes crop and animal production.
@@ -290,7 +313,7 @@ The R checks report any activity in the database that is missing from the CSV.
 | GTAP_Base | Base-year levels for Canada (output, intermediates, labour, GDP) |
 | GTAP_Results | Paste area: 8 blocks of 34 activities × up to 15 years, plus qgdp |
 | Calc_GDP | Chained output, intermediates and GVA, per cent change by activity; the qgdp FYI; index grids |
-| Calc_Jobs | Cumulative labour indexes, end-of-window labour, per cent change by activity |
+| Calc_Jobs | Cumulative labour indexes, end-of-window labour and per cent change by activity (A-M); the alternative averaged over the window (N-Q) |
 | GDP_by_NAICS | GDP concordance (editable) and the calculation for each industry |
 | Jobs_by_NAICS | Employment concordance (editable) and the calculation for each line |
 | Data_GDP, Data_Jobs | Statistics Canada extracts, 2017 onwards |
@@ -337,7 +360,8 @@ Rscript tests/test_ontario.R
 * **Same per cent within an industry.** Ontario's industry mix is captured. Differences
   within an industry (product mix, export exposure, trading partners) are not.
 * **Two different time points.** GDP impacts are averages over the window. Job impacts
-  are at its end, as in the deck.
+  are at its end, as in the deck. `Calc_Jobs` columns N-Q show the job change averaged
+  over the window for comparison.
 * **Today's employment.** Jobs apply a future per-cent change to the latest
   employment levels.
 * **Employees only.** SEPH counts employees, not the self-employed, and excludes

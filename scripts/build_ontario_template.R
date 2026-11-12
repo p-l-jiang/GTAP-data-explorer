@@ -51,6 +51,8 @@ st <- list(
   num0  = createStyle(numFmt = "#,##0"),
   num1  = createStyle(numFmt = "#,##0.0"),
   pct   = createStyle(numFmt = "0.000"),
+  pct1  = createStyle(numFmt = "0.0%"),
+  acct  = createStyle(numFmt = "_-* #,##0.00_-;\\-* #,##0.00_-;_-* \"-\"??_-;_-@_-"),
   idx   = createStyle(numFmt = "0.00000", fontColour = "#595959"),
   ok    = createStyle(fontColour = "#006100", fgFill = "#C6EFCE"),
   bad   = createStyle(fontColour = "#9C0006", fgFill = "#FFC7CE"),
@@ -353,13 +355,13 @@ fml(CG, sprintf("IF(C%d<>0,100*(C%d-C%d)/C%d,0)", M0 + 2, M0 + 3, M0 + 2, M0 + 2
 fml(CG, sprintf("M%d", GT), 3, M0 + 5)
 fml(CG, sprintf("C%d-C%d", M0 + 4, M0 + 5), 3, M0 + 6)
 style(CG, st$num1, M0 + 1:3, 3); style(CG, st$pct, M0 + 4:6, 3)
-setColWidths(wb, CG, 1:17, c(16, 40, rep(13, 15)))
+setColWidths(wb, CG, 1:17, c(16, 40, 13, 13, 13, 13.15, 11, 19, 17, rep(13, 8)))
 freezePane(wb, CG, firstActiveRow = GH + 1, firstActiveCol = 3)
 MEMO <- list(qgdp = sprintf("Calc_GDP!$C$%d", M0 + 4), gva = sprintf("Calc_GDP!$C$%d", M0 + 5),
              gap = sprintf("Calc_GDP!$C$%d", M0 + 6))
 
 ## ===========================================================================
-## Calc_Jobs: labour at the end of the window, Canada (GTAP)
+## Calc_Jobs: labour at the end of the window (and averaged over it), Canada (GTAP)
 ## ===========================================================================
 CJ <- "Calc_Jobs"
 sheet(CJ, TAB[["calc"]])
@@ -373,8 +375,12 @@ writeData(wb, CJ, t(c("GTAP activity", "Name", "Base unskilled (EVOS)", "Base sk
                       "Skilled index at end, reference", "Skilled index at end, policy",
                       "Unskilled: cumulative difference (%)", "Skilled: cumulative difference (%)",
                       "Labour at end of window, reference", "Labour at end of window, policy",
-                      "Employment change (%)")), startRow = JH, colNames = FALSE)
-style(CJ, st$head, JH, 1:13)
+                      "Employment change (%)",
+                      ## alternative measure: labour averaged over the window, as for GDP
+                      "Average labour, reference", "Average labour, policy",
+                      "Average employment change", "Average employment change (%)")),
+          startRow = JH, colNames = FALSE)
+style(CJ, st$head, JH, 1:17)
 J1 <- JT + 3L
 grids_jobs <- data.frame(src = c("in_qes1_ref", "in_qes1_pol", "in_qes2_ref", "in_qes2_pol"),
                          title = c("Unskilled labour index, reference run", "Unskilled labour index, policy run",
@@ -397,13 +403,24 @@ fml(CJ, sprintf("IF(E%d>0,100*(F%d/E%d-1),0)", r, r, r), 9, min(r))
 fml(CJ, sprintf("IF(G%d>0,100*(H%d/G%d-1),0)", r, r, r), 10, min(r))
 fml(CJ, sprintf("C%d*E%d+D%d*G%d", r, r, r, r), 11, min(r))
 fml(CJ, sprintf("C%d*F%d+D%d*H%d", r, r, r, r), 12, min(r))
-fml(CJ, sprintf("IF(K%d>0,100*(L%d/K%d-1),0)", r, r, r), 13, min(r))
+fml(CJ, sprintf("IF(K%d>0,100*(L%d/K%d-1),0)/100", r, r, r), 13, min(r))   # shown as a percentage
+## Alternative measure (N-Q): labour averaged over the window rather than at its
+## end, i.e. the same averaging as GDP. Average labour = base EVOS x the average
+## of the cumulative index over the window, for each labour type.
+avg_sum <- function(rows_g) sprintf("SUM($%s%d:$%s%d)", yc(1), rows_g[i], yc(NY), rows_g[i])
+fml(CJ, sprintf("(C%d*%s/NYears)+(D%d*%s/NYears)", r, avg_sum(job_rows[[1]]), r, avg_sum(job_rows[[3]])), 14, min(r))
+fml(CJ, sprintf("(C%d*%s/NYears)+(D%d*%s/NYears)", r, avg_sum(job_rows[[2]]), r, avg_sum(job_rows[[4]])), 15, min(r))
+fml(CJ, sprintf("O%d-N%d", r, r), 16, min(r))
+fml(CJ, sprintf("IF(N%d>0,P%d/N%d,0)", r, r, r), 17, min(r))
 put(CJ, "Total", 1, JT)
-for (k in c(3, 4, 11, 12)) fml(CJ, sprintf("SUM(%s%d:%s%d)", int2col(k), min(r), int2col(k), max(r)), k, JT)
-fml(CJ, sprintf("IF(K%d>0,100*(L%d/K%d-1),0)", JT, JT, JT), 13, JT)
-style(CJ, st$total, JT, 1:13); style(CJ, st$num1, c(r, JT), c(3, 4, 11, 12))
-style(CJ, st$idx, r, 5:8); style(CJ, st$pct, c(r, JT), c(9, 10, 13))
-setColWidths(wb, CJ, 1:17, c(16, 40, rep(13, 15)))
+for (k in c(3, 4, 11, 12, 14, 15)) fml(CJ, sprintf("SUM(%s%d:%s%d)", int2col(k), min(r), int2col(k), max(r)), k, JT)
+fml(CJ, sprintf("IF(K%d>0,100*(L%d/K%d-1),0)/100", JT, JT, JT), 13, JT)
+fml(CJ, sprintf("O%d-N%d", JT, JT), 16, JT)
+fml(CJ, sprintf("IF(N%d>0,P%d/N%d,0)", JT, JT, JT), 17, JT)
+style(CJ, st$total, JT, 1:17); style(CJ, st$num1, c(r, JT), c(3, 4, 11, 12, 14, 15))
+style(CJ, st$idx, r, 5:8); style(CJ, st$pct, c(r, JT), c(9, 10))
+style(CJ, st$pct1, c(r, JT), c(13, 17)); style(CJ, st$acct, c(r, JT), 16)
+setColWidths(wb, CJ, 1:17, c(16, 40, rep(13, 11), 14.58, 13, 16.58, 17.58))
 freezePane(wb, CJ, firstActiveRow = JH + 1, firstActiveCol = 3)
 JOBS_ACT <- sprintf("Calc_Jobs!$A$%d:$A$%d", min(JR), max(JR))
 JOBS_REF <- sprintf("Calc_Jobs!$K$%d:$K$%d", min(JR), max(JR))
