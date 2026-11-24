@@ -42,3 +42,8 @@ data/*
 .DS_Store
 Thumbs.db
 rsconnect/
+
+# --- Tariff shocks: caches and outputs ----------------------------------------
+tariffs/*/cache/
+tariff_shocks/
+*.psh

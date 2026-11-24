@@ -19,6 +19,7 @@ sits.
 
 ```r
 install.packages(c("shiny", "DT", "ggplot2", "plotly", "openxlsx", "cansim"))
+install.packages(c("yaml", "data.table"))     # tariff shocks: --spec files, fast reads (optional)
 install.packages("HARr")                       # or:
 # remotes::install_github("mivanic/HARr")
 ```
@@ -52,13 +53,19 @@ gtap-explorer/
 ├── R/rundynam.R           # run-folder indexing, levels panel, policy deviation
 ├── R/workbook.R           # chained-level engine reproducing the Excel workbook
 ├── R/ontario.R            # GTAP results for Canada -> Ontario (GDP and jobs)
+├── R/tariff_shocks.R      # tariff schedule -> trade-weighted rates -> tms shocks (.PSH)
+├── R/tariff_canada.R      # Canada: CBSA Customs Tariff + Statistics Canada weights
+├── R/tariff_us.R          # U.S.: Budget Lab tariff-rate-tracker snapshots
 ├── scripts/verify_sectoral.R  # checks the sectoral table against the workbook
 ├── scripts/extract.R      # batch conversion of a run directory to tidy CSV
 ├── scripts/ontario_conversion.R     # Ontario conversion in one command
 ├── scripts/build_ontario_template.R # rebuilds the Ontario Excel workbook
+├── scripts/make_tariff_shocks.R     # tariff schedule(s) -> RunDynam .PSH files
 ├── tests/test_ontario.R   # tests for the Ontario conversion
+├── tests/test_tariff_shocks.R # tests for the tariff shocks
 ├── ontario/               # concordances, Statistics Canada cache, Excel template
-├── docs/                  # ONTARIO_CONVERSION.md, GDP_TOTALS.md
+├── tariffs/               # HS6->GTAP, country->GTAP region, Canada treatments
+├── docs/                  # ONTARIO_CONVERSION.md, GDP_TOTALS.md, TARIFF_SHOCKS.md
 └── data/                  # put basedata.har, sets.har, default.prm here
 ```
 
@@ -176,6 +183,35 @@ CSV files in `ontario/`.
 Why GTAP's national GDP change is not the sum of the industries, and which total to
 report: [docs/GDP_TOTALS.md](docs/GDP_TOTALS.md). Full guide:
 [docs/ONTARIO_CONVERSION.md](docs/ONTARIO_CONVERSION.md).
+
+---
+
+## Tariff shocks
+
+`scripts/make_tariff_shocks.R` builds the **policy shock files RunDynam reads
+(`.PSH`)** from a tariff schedule: the applied rate on every tariff line x
+exporting country that traded, weighted by import value, rolled up to the
+model's own commodities and regions (from `sets.har`), and written as
+
+```
+ashock tms("mvh","usa","can") = 2.5000;
+```
+
+one file per year. It follows the Budget Lab at Yale's method for U.S. tariffs
+(and reads their tariff-rate-tracker output), and adds Canada: the CBSA Customs
+Tariff database with all 26 tariff treatments, specific duties valued at
+Statistics Canada unit values, and surtaxes layered on as overlays.
+
+```bash
+Rscript scripts/make_tariff_shocks.R --country canada \
+    --weights CIMT-CICM_Imp_2024.zip \
+    --from 01-99-2025-0-eng.accdb --from-date 2025-01-01 \
+    --to   01-99-2026-2-eng.accdb --to-date 2026-09-01 --label 2026 \
+    --sets data/sets.har --out shocks/ca_2026
+```
+
+How the Budget Lab does it, what is done differently here and why, and the
+Canadian details: [docs/TARIFF_SHOCKS.md](docs/TARIFF_SHOCKS.md).
 
 ---
 

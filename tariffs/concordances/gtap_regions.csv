@@ -1,0 +1,496 @@
+gtap_version,gtap_region,region_name,member_name,iso3,iso2
+10,aus,Australia,Australia,AUS,AU
+10,aus,Australia,Christmas Island,CXR,CX
+10,aus,Australia,Cocos (Keeling) Islands,CCK,CC
+10,aus,Australia,Heard Island and McDonald Islands,HMD,HM
+10,aus,Australia,Norfolk Island,NFK,NF
+10,nzl,New Zealand,New Zealand,NZL,NZ
+10,xoc,Rest of Oceania,American Samoa,ASM,AS
+10,xoc,Rest of Oceania,Cook Islands,COK,CK
+10,xoc,Rest of Oceania,Fiji,FJI,FJ
+10,xoc,Rest of Oceania,French Polynesia,PYF,PF
+10,xoc,Rest of Oceania,Guam,GUM,GU
+10,xoc,Rest of Oceania,Kiribati,KIR,KI
+10,xoc,Rest of Oceania,Marshall Islands,MHL,MH
+10,xoc,Rest of Oceania,"Micronesia, Federated States of",FSM,FM
+10,xoc,Rest of Oceania,Nauru,NRU,NR
+10,xoc,Rest of Oceania,New Caledonia,NCL,NC
+10,xoc,Rest of Oceania,Niue,NIU,NU
+10,xoc,Rest of Oceania,Northern Mariana Islands,MNP,MP
+10,xoc,Rest of Oceania,Palau,PLW,PW
+10,xoc,Rest of Oceania,Papua New Guinea,PNG,PG
+10,xoc,Rest of Oceania,Pitcairn,PCN,PN
+10,xoc,Rest of Oceania,Samoa,WSM,WS
+10,xoc,Rest of Oceania,Solomon Islands,SLB,SB
+10,xoc,Rest of Oceania,Tokelau,TKL,TK
+10,xoc,Rest of Oceania,Tonga,TON,TO
+10,xoc,Rest of Oceania,Tuvalu,TUV,TV
+10,xoc,Rest of Oceania,United States Minor Outlying Islands,UMI,UM
+10,xoc,Rest of Oceania,Vanuatu,VUT,VU
+10,xoc,Rest of Oceania,Wallis and Futuna Islands,WLF,WF
+10,chn,China,China,CHN,CN
+10,hkg,"Hong Kong, Special Administrative Region of China","Hong Kong, Special Administrative Region of China",HKG,HK
+10,jpn,Japan,Japan,JPN,JP
+10,kor,"Korea, Republic of","Korea, Republic of",KOR,KR
+10,mng,Mongolia,Mongolia,MNG,MN
+10,twn,Chinese Taipei,Chinese Taipei,TWN,TW
+10,xea,Rest of East Asia,"Korea, Democratic People's Republic of",PRK,KP
+10,xea,Rest of East Asia,"Macao, Special Administrative Region of China",MAC,MO
+10,brn,Brunei Darussalam,Brunei Darussalam,BRN,BN
+10,khm,Cambodia,Cambodia,KHM,KH
+10,idn,Indonesia,Indonesia,IDN,ID
+10,lao,Lao PDR,Lao PDR,LAO,LA
+10,mys,Malaysia,Malaysia,MYS,MY
+10,phl,Philippines,Philippines,PHL,PH
+10,sgp,Singapore,Singapore,SGP,SG
+10,tha,Thailand,Thailand,THA,TH
+10,vnm,Viet Nam,Viet Nam,VNM,VN
+10,xse,Rest of Southeast Asia,Myanmar,MMR,MM
+10,xse,Rest of Southeast Asia,Timor-Leste,TLS,TL
+10,bgd,Bangladesh,Bangladesh,BGD,BD
+10,ind,India,India,IND,IN
+10,npl,Nepal,Nepal,NPL,NP
+10,pak,Pakistan,Pakistan,PAK,PK
+10,lka,Sri Lanka,Sri Lanka,LKA,LK
+10,xsa,Rest of South Asia,Afghanistan,AFG,AF
+10,xsa,Rest of South Asia,Bhutan,BTN,BT
+10,xsa,Rest of South Asia,Maldives,MDV,MV
+10,can,Canada,Canada,CAN,CA
+10,usa,United States of America,United States of America,USA,US
+10,mex,Mexico,Mexico,MEX,MX
+10,xna,Rest of North America,Bermuda,BMU,BM
+10,xna,Rest of North America,Greenland,GRL,GL
+10,xna,Rest of North America,Saint Pierre and Miquelon,SPM,PM
+10,arg,Argentina,Argentina,ARG,AR
+10,bol,Bolivia,Bolivia,BOL,BO
+10,bra,Brazil,Brazil,BRA,BR
+10,chl,Chile,Chile,CHL,CL
+10,col,Colombia,Colombia,COL,CO
+10,ecu,Ecuador,Ecuador,ECU,EC
+10,pry,Paraguay,Paraguay,PRY,PY
+10,per,Peru,Peru,PER,PE
+10,ury,Uruguay,Uruguay,URY,UY
+10,ven,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),VEN,VE
+10,xsm,Rest of South America,Falkland Islands (Malvinas),FLK,FK
+10,xsm,Rest of South America,French Guiana,GUF,GF
+10,xsm,Rest of South America,Guyana,GUY,GY
+10,xsm,Rest of South America,South Georgia and the South Sandwich Islands,SGS,GS
+10,xsm,Rest of South America,Suriname,SUR,SR
+10,cri,Costa Rica,Costa Rica,CRI,CR
+10,gtm,Guatemala,Guatemala,GTM,GT
+10,hnd,Honduras,Honduras,HND,HN
+10,nic,Nicaragua,Nicaragua,NIC,NI
+10,pan,Panama,Panama,PAN,PA
+10,slv,El Salvador,El Salvador,SLV,SV
+10,xca,Rest of Central America,Belize,BLZ,BZ
+10,dom,Dominican Republic,Dominican Republic,DOM,DO
+10,jam,Jamaica,Jamaica,JAM,JM
+10,pri,Puerto Rico,Puerto Rico,PRI,PR
+10,tto,Trinidad and Tobago,Trinidad and Tobago,TTO,TT
+10,xcb,Rest of Caribbean,Anguilla,AIA,AI
+10,xcb,Rest of Caribbean,Antigua and Barbuda,ATG,AG
+10,xcb,Rest of Caribbean,Aruba,ABW,AW
+10,xcb,Rest of Caribbean,Bahamas,BHS,BS
+10,xcb,Rest of Caribbean,Barbados,BRB,BB
+10,xcb,Rest of Caribbean,British Virgin Islands,VGB,VG
+10,xcb,Rest of Caribbean,Cayman Islands,CYM,KY
+10,xcb,Rest of Caribbean,Cuba,CUB,CU
+10,xcb,Rest of Caribbean,Dominica,DMA,DM
+10,xcb,Rest of Caribbean,Grenada,GRD,GD
+10,xcb,Rest of Caribbean,Haiti,HTI,HT
+10,xcb,Rest of Caribbean,Montserrat,MSR,MS
+10,xcb,Rest of Caribbean,Netherlands Antilles,ANT,AN
+10,xcb,Rest of Caribbean,Saint Kitts and Nevis,KNA,KN
+10,xcb,Rest of Caribbean,Saint Lucia,LCA,LC
+10,xcb,Rest of Caribbean,Saint Vincent and Grenadines,VCT,VC
+10,xcb,Rest of Caribbean,Turks and Caicos Islands,TCA,TC
+10,xcb,Rest of Caribbean,"Virgin Islands, US",VIR,VI
+10,aut,Austria,Austria,AUT,AT
+10,bel,Belgium,Belgium,BEL,BE
+10,bgr,Bulgaria,Bulgaria,BGR,BG
+10,hrv,Croatia,Croatia,HRV,HR
+10,cyp,Cyprus,Cyprus,CYP,CY
+10,cze,Czech Republic,Czech Republic,CZE,CZ
+10,dnk,Denmark,Denmark,DNK,DK
+10,est,Estonia,Estonia,EST,EE
+10,fin,Finland,Aland Islands,ALA,AX
+10,fin,Finland,Finland,FIN,FI
+10,fra,France,France,FRA,FR
+10,fra,France,Guadeloupe,GLP,GP
+10,fra,France,Martinique,MTQ,MQ
+10,fra,France,Réunion,REU,RE
+10,deu,Germany,Germany,DEU,DE
+10,grc,Greece,Greece,GRC,GR
+10,hun,Hungary,Hungary,HUN,HU
+10,irl,Ireland,Ireland,IRL,IE
+10,ita,Italy,Italy,ITA,IT
+10,lva,Latvia,Latvia,LVA,LV
+10,ltu,Lithuania,Lithuania,LTU,LT
+10,lux,Luxembourg,Luxembourg,LUX,LU
+10,mlt,Malta,Malta,MLT,MT
+10,nld,Netherlands,Netherlands,NLD,NL
+10,pol,Poland,Poland,POL,PL
+10,prt,Portugal,Portugal,PRT,PT
+10,rou,Romania,Romania,ROU,RO
+10,svk,Slovakia,Slovakia,SVK,SK
+10,svn,Slovenia,Slovenia,SVN,SI
+10,esp,Spain,Spain,ESP,ES
+10,swe,Sweden,Sweden,SWE,SE
+10,gbr,United Kingdom,United Kingdom,GBR,GB
+10,che,Switzerland,Switzerland,CHE,CH
+10,nor,Norway,Norway,NOR,NO
+10,nor,Norway,Svalbard and Jan Mayen Islands,SJM,SJ
+10,xef,Rest of European Free Trade Association,Iceland,ISL,IS
+10,xef,Rest of European Free Trade Association,Liechtenstein,LIE,LI
+10,alb,Albania,Albania,ALB,AL
+10,blr,Belarus,Belarus,BLR,BY
+10,rus,Russian Federation,Russian Federation,RUS,RU
+10,ukr,Ukraine,Ukraine,UKR,UA
+10,xee,Rest of Eastern Europe,Moldova,MDA,MD
+10,xer,Rest of Europe,Andorra,AND,AD
+10,xer,Rest of Europe,Bosnia and Herzegovina,BIH,BA
+10,xer,Rest of Europe,Faroe Islands,FRO,FO
+10,xer,Rest of Europe,Gibraltar,GIB,GI
+10,xer,Rest of Europe,Guernsey,GGY,GG
+10,xer,Rest of Europe,Holy See (Vatican City State),VAT,VA
+10,xer,Rest of Europe,Isle of Man,IMN,IM
+10,xer,Rest of Europe,Jersey,JEY,JE
+10,xer,Rest of Europe,Monaco,MCO,MC
+10,xer,Rest of Europe,Montenegro,MNE,ME
+10,xer,Rest of Europe,North Macedonia,MKD,MK
+10,xer,Rest of Europe,San Marino,SMR,SM
+10,xer,Rest of Europe,Serbia,SRB,RS
+10,kaz,Kazakhstan,Kazakhstan,KAZ,KZ
+10,kgz,Kyrgyzstan,Kyrgyzstan,KGZ,KG
+10,tjk,Tajikistan,Tajikistan,TJK,TJ
+10,xsu,Rest of Former Soviet Union,Turkmenistan,TKM,TM
+10,xsu,Rest of Former Soviet Union,Uzbekistan,UZB,UZ
+10,arm,Armenia,Armenia,ARM,AM
+10,aze,Azerbaijan,Azerbaijan,AZE,AZ
+10,geo,Georgia,Georgia,GEO,GE
+10,bhr,Bahrain,Bahrain,BHR,BH
+10,irn,"Iran, Islamic Republic of","Iran, Islamic Republic of",IRN,IR
+10,isr,Israel,Israel,ISR,IL
+10,jor,Jordan,Jordan,JOR,JO
+10,kwt,Kuwait,Kuwait,KWT,KW
+10,omn,Oman,Oman,OMN,OM
+10,qat,Qatar,Qatar,QAT,QA
+10,sau,Saudi Arabia,Saudi Arabia,SAU,SA
+10,tur,Türkiye,Türkiye,TUR,TR
+10,are,United Arab Emirates,United Arab Emirates,ARE,AE
+10,xws,Rest of Western Asia,Iraq,IRQ,IQ
+10,xws,Rest of Western Asia,Lebanon,LBN,LB
+10,xws,Rest of Western Asia,"Palestinian Territory, Occupied",PSE,PS
+10,xws,Rest of Western Asia,Syrian Arab Republic (Syria),SYR,SY
+10,xws,Rest of Western Asia,Yemen,YEM,YE
+10,egy,Egypt,Egypt,EGY,EG
+10,mar,Morocco,Morocco,MAR,MA
+10,tun,Tunisia,Tunisia,TUN,TN
+10,xnf,Rest of North Africa,Algeria,DZA,DZ
+10,xnf,Rest of North Africa,Libya,LBY,LY
+10,xnf,Rest of North Africa,Western Sahara,ESH,EH
+10,ben,Benin,Benin,BEN,BJ
+10,bfa,Burkina Faso,Burkina Faso,BFA,BF
+10,cmr,Cameroon,Cameroon,CMR,CM
+10,civ,Côte d'Ivoire,Côte d'Ivoire,CIV,CI
+10,gha,Ghana,Ghana,GHA,GH
+10,gin,Guinea,Guinea,GIN,GN
+10,nga,Nigeria,Nigeria,NGA,NG
+10,sen,Senegal,Senegal,SEN,SN
+10,tgo,Togo,Togo,TGO,TG
+10,xwf,Rest of Western Africa,Cape Verde,CPV,CV
+10,xwf,Rest of Western Africa,Gambia,GMB,GM
+10,xwf,Rest of Western Africa,Guinea-Bissau,GNB,GW
+10,xwf,Rest of Western Africa,Liberia,LBR,LR
+10,xwf,Rest of Western Africa,Mali,MLI,ML
+10,xwf,Rest of Western Africa,Mauritania,MRT,MR
+10,xwf,Rest of Western Africa,Niger,NER,NE
+10,xwf,Rest of Western Africa,Saint Helena,SHN,SH
+10,xwf,Rest of Western Africa,Sierra Leone,SLE,SL
+10,xcf,Rest of Central Africa,Central African Republic,CAF,CF
+10,xcf,Rest of Central Africa,Chad,TCD,TD
+10,xcf,Rest of Central Africa,Congo,COG,CG
+10,xcf,Rest of Central Africa,Equatorial Guinea,GNQ,GQ
+10,xcf,Rest of Central Africa,Gabon,GAB,GA
+10,xcf,Rest of Central Africa,Sao Tome and Principe,STP,ST
+10,xac,South Central Africa,Angola,AGO,AO
+10,xac,South Central Africa,"Congo, Democratic Republic of the",COD,CD
+10,eth,Ethiopia,Ethiopia,ETH,ET
+10,ken,Kenya,Kenya,KEN,KE
+10,mdg,Madagascar,Madagascar,MDG,MG
+10,mwi,Malawi,Malawi,MWI,MW
+10,mus,Mauritius,Mauritius,MUS,MU
+10,moz,Mozambique,Mozambique,MOZ,MZ
+10,rwa,Rwanda,Rwanda,RWA,RW
+10,tza,"Tanzania, United Republic of","Tanzania, United Republic of",TZA,TZ
+10,uga,Uganda,Uganda,UGA,UG
+10,zmb,Zambia,Zambia,ZMB,ZM
+10,zwe,Zimbabwe,Zimbabwe,ZWE,ZW
+10,xec,Rest of Eastern Africa,Burundi,BDI,BI
+10,xec,Rest of Eastern Africa,Comoros,COM,KM
+10,xec,Rest of Eastern Africa,Djibouti,DJI,DJ
+10,xec,Rest of Eastern Africa,Eritrea,ERI,ER
+10,xec,Rest of Eastern Africa,Mayotte,MYT,YT
+10,xec,Rest of Eastern Africa,Seychelles,SYC,SC
+10,xec,Rest of Eastern Africa,Somalia,SOM,SO
+10,xec,Rest of Eastern Africa,Sudan,SDN,SD
+10,bwa,Botswana,Botswana,BWA,BW
+10,nam,Namibia,Namibia,NAM,NA
+10,zaf,South Africa,South Africa,ZAF,ZA
+10,xsc,Rest of South African Customs Union,Eswatini,SWZ,SZ
+10,xsc,Rest of South African Customs Union,Lesotho,LSO,LS
+10,xtw,Rest of the World,Antarctica,ATA,AQ
+10,xtw,Rest of the World,Bouvet Island,BVT,BV
+10,xtw,Rest of the World,British Indian Ocean Territory,IOT,IO
+10,xtw,Rest of the World,French Southern Territories,ATF,TF
+11,aus,Australia,Australia,AUS,AU
+11,aus,Australia,Christmas Island,CXR,CX
+11,aus,Australia,Cocos (Keeling) Islands,CCK,CC
+11,aus,Australia,Heard Island and McDonald Islands,HMD,HM
+11,aus,Australia,Norfolk Island,NFK,NF
+11,nzl,New Zealand,New Zealand,NZL,NZ
+11,xoc,Rest of Oceania,American Samoa,ASM,AS
+11,xoc,Rest of Oceania,Cook Islands,COK,CK
+11,xoc,Rest of Oceania,Fiji,FJI,FJ
+11,xoc,Rest of Oceania,French Polynesia,PYF,PF
+11,xoc,Rest of Oceania,Guam,GUM,GU
+11,xoc,Rest of Oceania,Kiribati,KIR,KI
+11,xoc,Rest of Oceania,Marshall Islands,MHL,MH
+11,xoc,Rest of Oceania,Micronesia (Federated States of),FSM,FM
+11,xoc,Rest of Oceania,Nauru,NRU,NR
+11,xoc,Rest of Oceania,New Caledonia,NCL,NC
+11,xoc,Rest of Oceania,Niue,NIU,NU
+11,xoc,Rest of Oceania,Northern Mariana Islands,MNP,MP
+11,xoc,Rest of Oceania,Palau,PLW,PW
+11,xoc,Rest of Oceania,Papua New Guinea,PNG,PG
+11,xoc,Rest of Oceania,Pitcairn,PCN,PN
+11,xoc,Rest of Oceania,Samoa,WSM,WS
+11,xoc,Rest of Oceania,Solomon Islands,SLB,SB
+11,xoc,Rest of Oceania,Tokelau,TKL,TK
+11,xoc,Rest of Oceania,Tonga,TON,TO
+11,xoc,Rest of Oceania,Tuvalu,TUV,TV
+11,xoc,Rest of Oceania,United States Minor Outlying Islands,UMI,UM
+11,xoc,Rest of Oceania,Vanuatu,VUT,VU
+11,xoc,Rest of Oceania,Wallis and Futuna Islands,WLF,WF
+11,chn,China,China,CHN,CN
+11,hkg,"Hong Kong, Special Administrative Region of China","Hong Kong, Special Administrative Region of China",HKG,HK
+11,jpn,Japan,Japan,JPN,JP
+11,kor,"Korea, Republic of","Korea, Republic of",KOR,KR
+11,mng,Mongolia,Mongolia,MNG,MN
+11,twn,Chinese Taipei,Chinese Taipei,TWN,TW
+11,xea,Rest of East Asia,"China, Macao Special Administrative Region",MAC,MO
+11,xea,Rest of East Asia,Democratic People's Republic of Korea,PRK,KP
+11,brn,Brunei Darussalam,Brunei Darussalam,BRN,BN
+11,khm,Cambodia,Cambodia,KHM,KH
+11,idn,Indonesia,Indonesia,IDN,ID
+11,lao,Lao PDR,Lao PDR,LAO,LA
+11,mys,Malaysia,Malaysia,MYS,MY
+11,phl,Philippines,Philippines,PHL,PH
+11,sgp,Singapore,Singapore,SGP,SG
+11,tha,Thailand,Thailand,THA,TH
+11,vnm,Viet Nam,Viet Nam,VNM,VN
+11,xse,Rest of Southeast Asia,Myanmar,MMR,MM
+11,xse,Rest of Southeast Asia,Timor-Leste,TLS,TL
+11,afg,Afghanistan,Afghanistan,AFG,AF
+11,bgd,Bangladesh,Bangladesh,BGD,BD
+11,ind,India,India,IND,IN
+11,npl,Nepal,Nepal,NPL,NP
+11,pak,Pakistan,Pakistan,PAK,PK
+11,lka,Sri Lanka,Sri Lanka,LKA,LK
+11,xsa,Rest of South Asia,Bhutan,BTN,BT
+11,xsa,Rest of South Asia,Maldives,MDV,MV
+11,can,Canada,Canada,CAN,CA
+11,usa,United States of America,United States of America,USA,US
+11,mex,Mexico,Mexico,MEX,MX
+11,xna,Rest of North America,Bermuda,BMU,BM
+11,xna,Rest of North America,Greenland,GRL,GL
+11,xna,Rest of North America,Saint Pierre and Miquelon,SPM,PM
+11,arg,Argentina,Argentina,ARG,AR
+11,bol,Bolivia,Bolivia,BOL,BO
+11,bra,Brazil,Brazil,BRA,BR
+11,chl,Chile,Chile,CHL,CL
+11,col,Colombia,Colombia,COL,CO
+11,ecu,Ecuador,Ecuador,ECU,EC
+11,pry,Paraguay,Paraguay,PRY,PY
+11,per,Peru,Peru,PER,PE
+11,ury,Uruguay,Uruguay,URY,UY
+11,ven,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),VEN,VE
+11,xsm,Rest of South America,Falkland Islands (Malvinas),FLK,FK
+11,xsm,Rest of South America,French Guiana,GUF,GF
+11,xsm,Rest of South America,Guyana,GUY,GY
+11,xsm,Rest of South America,South Georgia and the South Sandwich Islands,SGS,GS
+11,xsm,Rest of South America,Suriname,SUR,SR
+11,cri,Costa Rica,Costa Rica,CRI,CR
+11,gtm,Guatemala,Guatemala,GTM,GT
+11,hnd,Honduras,Honduras,HND,HN
+11,nic,Nicaragua,Nicaragua,NIC,NI
+11,pan,Panama,Panama,PAN,PA
+11,slv,El Salvador,El Salvador,SLV,SV
+11,xca,Rest of Central America,Belize,BLZ,BZ
+11,dom,Dominican Republic,Dominican Republic,DOM,DO
+11,hti,Haiti,Haiti,HTI,HT
+11,jam,Jamaica,Jamaica,JAM,JM
+11,pri,Puerto Rico,Puerto Rico,PRI,PR
+11,tto,Trinidad and Tobago,Trinidad and Tobago,TTO,TT
+11,xcb,Rest of Caribbean,Anguilla,AIA,AI
+11,xcb,Rest of Caribbean,Antigua and Barbuda,ATG,AG
+11,xcb,Rest of Caribbean,Aruba,ABW,AW
+11,xcb,Rest of Caribbean,Bahamas,BHS,BS
+11,xcb,Rest of Caribbean,Barbados,BRB,BB
+11,xcb,Rest of Caribbean,"Bonaire, Sint Eustatius and Saba",BES,BQ
+11,xcb,Rest of Caribbean,British Virgin Islands,VGB,VG
+11,xcb,Rest of Caribbean,Cayman Islands,CYM,KY
+11,xcb,Rest of Caribbean,Cuba,CUB,CU
+11,xcb,Rest of Caribbean,Curaçao,CUW,CW
+11,xcb,Rest of Caribbean,Dominica,DMA,DM
+11,xcb,Rest of Caribbean,Grenada,GRD,GD
+11,xcb,Rest of Caribbean,Montserrat,MSR,MS
+11,xcb,Rest of Caribbean,Saint Barthélemy,BLM,BL
+11,xcb,Rest of Caribbean,Saint Kitts and Nevis,KNA,KN
+11,xcb,Rest of Caribbean,Saint Lucia,LCA,LC
+11,xcb,Rest of Caribbean,Saint Martin (French Part),MAF,MF
+11,xcb,Rest of Caribbean,Saint Vincent and the Grenadines,VCT,VC
+11,xcb,Rest of Caribbean,Sint Maarten (Dutch part),SXM,SX
+11,xcb,Rest of Caribbean,Turks and Caicos Islands,TCA,TC
+11,xcb,Rest of Caribbean,United States Virgin Islands,VIR,VI
+11,aut,Austria,Austria,AUT,AT
+11,bel,Belgium,Belgium,BEL,BE
+11,bgr,Bulgaria,Bulgaria,BGR,BG
+11,hrv,Croatia,Croatia,HRV,HR
+11,cyp,Cyprus,Cyprus,CYP,CY
+11,cze,Czech Republic,Czech Republic,CZE,CZ
+11,dnk,Denmark,Denmark,DNK,DK
+11,est,Estonia,Estonia,EST,EE
+11,fin,Finland,Åland Islands,ALA,AX
+11,fin,Finland,Finland,FIN,FI
+11,fra,France,France,FRA,FR
+11,fra,France,Guadeloupe,GLP,GP
+11,fra,France,Martinique,MTQ,MQ
+11,fra,France,Réunion,REU,RE
+11,deu,Germany,Germany,DEU,DE
+11,grc,Greece,Greece,GRC,GR
+11,hun,Hungary,Hungary,HUN,HU
+11,irl,Ireland,Ireland,IRL,IE
+11,ita,Italy,Italy,ITA,IT
+11,lva,Latvia,Latvia,LVA,LV
+11,ltu,Lithuania,Lithuania,LTU,LT
+11,lux,Luxembourg,Luxembourg,LUX,LU
+11,mlt,Malta,Malta,MLT,MT
+11,nld,Netherlands,Netherlands,NLD,NL
+11,pol,Poland,Poland,POL,PL
+11,prt,Portugal,Portugal,PRT,PT
+11,rou,Romania,Romania,ROU,RO
+11,svk,Slovakia,Slovakia,SVK,SK
+11,svn,Slovenia,Slovenia,SVN,SI
+11,esp,Spain,Spain,ESP,ES
+11,swe,Sweden,Sweden,SWE,SE
+11,gbr,United Kingdom,United Kingdom,GBR,GB
+11,che,Switzerland,Switzerland,CHE,CH
+11,nor,Norway,Norway,NOR,NO
+11,nor,Norway,Svalbard and Jan Mayen Islands,SJM,SJ
+11,xef,Rest of European Free Trade Association,Iceland,ISL,IS
+11,xef,Rest of European Free Trade Association,Liechtenstein,LIE,LI
+11,alb,Albania,Albania,ALB,AL
+11,srb,Serbia,Serbia,SRB,RS
+11,blr,Belarus,Belarus,BLR,BY
+11,rus,Russian Federation,Russian Federation,RUS,RU
+11,ukr,Ukraine,Ukraine,UKR,UA
+11,xee,Rest of Eastern Europe,Republic of Moldova,MDA,MD
+11,xer,Rest of Europe,Andorra,AND,AD
+11,xer,Rest of Europe,Bosnia and Herzegovina,BIH,BA
+11,xer,Rest of Europe,Faroe Islands,FRO,FO
+11,xer,Rest of Europe,Gibraltar,GIB,GI
+11,xer,Rest of Europe,Guernsey,GGY,GG
+11,xer,Rest of Europe,Holy See,VAT,VA
+11,xer,Rest of Europe,Isle of Man,IMN,IM
+11,xer,Rest of Europe,Jersey,JEY,JE
+11,xer,Rest of Europe,Kosovo,XKX,XK
+11,xer,Rest of Europe,Monaco,MCO,MC
+11,xer,Rest of Europe,Montenegro,MNE,ME
+11,xer,Rest of Europe,North Macedonia,MKD,MK
+11,xer,Rest of Europe,San Marino,SMR,SM
+11,xer,Rest of Europe,Sark,,
+11,kaz,Kazakhstan,Kazakhstan,KAZ,KZ
+11,kgz,Kyrgyzstan,Kyrgyzstan,KGZ,KG
+11,tjk,Tajikistan,Tajikistan,TJK,TJ
+11,uzb,Uzbekistan,Uzbekistan,UZB,UZ
+11,xsu,Rest of Former Soviet Union,Turkmenistan,TKM,TM
+11,arm,Armenia,Armenia,ARM,AM
+11,aze,Azerbaijan,Azerbaijan,AZE,AZ
+11,geo,Georgia,Georgia,GEO,GE
+11,bhr,Bahrain,Bahrain,BHR,BH
+11,irn,"Iran, Islamic Republic of","Iran, Islamic Republic of",IRN,IR
+11,irq,Iraq,Iraq,IRQ,IQ
+11,isr,Israel,Israel,ISR,IL
+11,jor,Jordan,Jordan,JOR,JO
+11,kwt,Kuwait,Kuwait,KWT,KW
+11,lbn,Lebanon,Lebanon,LBN,LB
+11,omn,Oman,Oman,OMN,OM
+11,pse,"Palestinian Territory, Occupied","Palestinian Territory, Occupied",PSE,PS
+11,qat,Qatar,Qatar,QAT,QA
+11,sau,Saudi Arabia,Saudi Arabia,SAU,SA
+11,syr,Syrian Arab Republic,Syrian Arab Republic,SYR,SY
+11,tur,Turkey,Turkey,TUR,TR
+11,are,United Arab Emirates,United Arab Emirates,ARE,AE
+11,xws,Rest of Western Asia,Yemen,YEM,YE
+11,dza,Algeria,Algeria,DZA,DZ
+11,egy,Egypt,Egypt,EGY,EG
+11,mar,Morocco,Morocco,MAR,MA
+11,tun,Tunisia,Tunisia,TUN,TN
+11,xnf,Rest of North Africa,Libya,LBY,LY
+11,xnf,Rest of North Africa,Western Sahara,ESH,EH
+11,ben,Benin,Benin,BEN,BJ
+11,bfa,Burkina Faso,Burkina Faso,BFA,BF
+11,cmr,Cameroon,Cameroon,CMR,CM
+11,civ,Côte d'Ivoire,Côte d'Ivoire,CIV,CI
+11,gha,Ghana,Ghana,GHA,GH
+11,gin,Guinea,Guinea,GIN,GN
+11,mli,Mali,Mali,MLI,ML
+11,ner,Niger,Niger,NER,NE
+11,nga,Nigeria,Nigeria,NGA,NG
+11,sen,Senegal,Senegal,SEN,SN
+11,tgo,Togo,Togo,TGO,TG
+11,xwf,Rest of Western Africa,Cabo Verde,CPV,CV
+11,xwf,Rest of Western Africa,Gambia,GMB,GM
+11,xwf,Rest of Western Africa,Guinea-Bissau,GNB,GW
+11,xwf,Rest of Western Africa,Liberia,LBR,LR
+11,xwf,Rest of Western Africa,Mauritania,MRT,MR
+11,xwf,Rest of Western Africa,Saint Helena,SHN,SH
+11,xwf,Rest of Western Africa,Sierra Leone,SLE,SL
+11,caf,Central African Republic,Central African Republic,CAF,CF
+11,tcd,Chad,Chad,TCD,TD
+11,cog,Congo,Congo,COG,CG
+11,cod,Democratic Republic of the Congo,Democratic Republic of the Congo,COD,CD
+11,gnq,Equatorial Guinea,Equatorial Guinea,GNQ,GQ
+11,gab,Gabon,Gabon,GAB,GA
+11,xac,Rest of South and Central Africa,Angola,AGO,AO
+11,xac,Rest of South and Central Africa,Sao Tome and Principe,STP,ST
+11,com,Comoros,Comoros,COM,KM
+11,eth,Ethiopia,Ethiopia,ETH,ET
+11,ken,Kenya,Kenya,KEN,KE
+11,mdg,Madagascar,Madagascar,MDG,MG
+11,mwi,Malawi,Malawi,MWI,MW
+11,mus,Mauritius,Mauritius,MUS,MU
+11,moz,Mozambique,Mozambique,MOZ,MZ
+11,rwa,Rwanda,Rwanda,RWA,RW
+11,sdn,Sudan,Sudan,SDN,SD
+11,tza,"Tanzania, United Republic of","Tanzania, United Republic of",TZA,TZ
+11,uga,Uganda,Uganda,UGA,UG
+11,zmb,Zambia,Zambia,ZMB,ZM
+11,zwe,Zimbabwe,Zimbabwe,ZWE,ZW
+11,xec,Rest of Eastern Africa,Burundi,BDI,BI
+11,xec,Rest of Eastern Africa,Djibouti,DJI,DJ
+11,xec,Rest of Eastern Africa,Eritrea,ERI,ER
+11,xec,Rest of Eastern Africa,Mayotte,MYT,YT
+11,xec,Rest of Eastern Africa,Seychelles,SYC,SC
+11,xec,Rest of Eastern Africa,Somalia,SOM,SO
+11,xec,Rest of Eastern Africa,South Sudan,SSD,SS
+11,bwa,Botswana,Botswana,BWA,BW
+11,swz,Eswatini,Eswatini,SWZ,SZ
+11,nam,Namibia,Namibia,NAM,NA
+11,zaf,South Africa,South Africa,ZAF,ZA
+11,xsc,Rest of South African Customs Union,Lesotho,LSO,LS
+11,xtw,Rest of the World,Antarctica,ATA,AQ
+11,xtw,Rest of the World,Bouvet Island,BVT,BV
+11,xtw,Rest of the World,British Indian Ocean Territory,IOT,IO
+11,xtw,Rest of the World,French Southern Territories,ATF,TF
