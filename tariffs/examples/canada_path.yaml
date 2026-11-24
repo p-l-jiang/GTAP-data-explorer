@@ -1,0 +1,38 @@
+# A Canada tariff path for RunDynam: one .PSH per year after the anchor.
+# Copy this file, change the paths, then:
+#     Rscript scripts/make_tariff_shocks.R --spec my_path.yaml
+#
+# Paths are relative to where you run the script (the repository root) or
+# absolute. Keep the output outside the repository if it describes an internal
+# scenario.
+
+country: canada
+weights: C:/data/statcan/CIMT-CICM_Imp_2024.zip      # StatCan CIMT open data
+sets: C:/gtap-rd_db12/data/sets.har                  # the model's aggregation
+# importer: can          # default: whatever region "can" maps to in sets.har
+method: power            # power (exact) | pp (Budget Lab convention)
+statement: ashock        # ashock | shock | tshock
+pref_utilization: 1      # share of preference-eligible trade that claims it
+out: C:/gtap-rd_db12/shocks/ca_path
+prefix: ca_tariffs
+
+path:
+  # The anchor: the tariffs already in the database at the start of the
+  # policy. No PSH is written for it.
+  - label: "2024"
+    schedule: C:/data/cbsa/01-99-2025-0-eng.accdb
+    date: "2025-01-01"
+  # 2025: the 2025 schedule plus the year's surtaxes, time-weighted
+  - label: "2025"
+    schedule: C:/data/cbsa/01-99-2025-0-eng.accdb
+    date: "2025-01-01"
+    overlays:
+      - tariffs/canada/my_2025_surtaxes.csv
+    overlay_mode: annual   # annual (share of the year in force) | point (on date)
+  # 2026: the 2026 schedule, countries as of the CPUKT start
+  - label: "2026"
+    schedule: C:/data/cbsa/01-99-2026-2-eng.accdb
+    date: "2026-09-01"
+    overlays:
+      - tariffs/canada/my_2025_surtaxes.csv
+    overlay_mode: annual

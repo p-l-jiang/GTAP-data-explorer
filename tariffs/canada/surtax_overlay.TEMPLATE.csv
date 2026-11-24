@@ -1,0 +1,21 @@
+# Surtaxes and other additional duties on top of the Customs Tariff schedule.
+# Copy this file, fill one row per covered tariff line (or prefix) and partner,
+# and list it under `overlays:` in a path spec (or --to-overlay).
+#
+#   measure      name of the measure; rows of the same measure do not stack
+#                (the highest matching row applies), different measures add up
+#   line_prefix  tariff line or prefix it covers, any length; dots are ignored;
+#                blank = every line
+#   partner      ISO2 code(s) separated by spaces or ";", or * for every origin
+#   surtax_pct   additional ad valorem duty in per cent (25 = 25%)
+#   valid_from   first day in force (ISO date); blank = always
+#   valid_to     first day NO LONGER in force (exclusive); blank = open-ended
+#   note         the order, the annex, the source
+#
+# Lines starting with # are ignored. The commented rows below show the format
+# only; they are not a list of actual measures.
+#
+# us_countermeasures,8703.23,US,25,2025-04-09,,example: one tariff item, one partner
+# china_surtax,8703.80,CN,100,2024-10-01,,example: a subheading
+# steel_trq,72,*,50,2025-07-01,,example: a chapter, every origin
+measure,line_prefix,partner,surtax_pct,valid_from,valid_to,note
