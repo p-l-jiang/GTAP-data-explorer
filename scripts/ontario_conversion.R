@@ -3,7 +3,7 @@
 ##
 ##  From a RunDynam results folder:
 ##
-##      Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12/results/2533" --years 2025-2029 --out results/2533
+##     Rscript scripts/ontario_conversion.R --run "C:/gtap-rd_db12b/results/2851" --years 2025-2029 --out results/2851
 ##
 ##  writes into the --out folder
 ##      ontario_results.xlsx     the R results: summary, sector and industry
